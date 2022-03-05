@@ -1,12 +1,12 @@
 **Meetings Notes**
 
-* [Meeting 1 - 05.03.2022]()
+* [Meeting 1 - 05.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-1---05.03.2022)
 
 
 **Research**
 
-* [Git Research]()
-* [Github Repository Examples]()
+* [Git Research](https://github.com/bounswe/bounswe2022group4/wiki/Git-Research)
+* [Github Repository Examples](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples)
 
 
 **Contributors**
@@ -15,8 +15,8 @@
 
 **Contributor Manuals**
 
-* [Communication Plan]()
+* [Communication Plan](https://github.com/bounswe/bounswe2022group4/wiki/Communication-Plan)
 * Templates
   * [Contributor Page](https://github.com/bounswe/bounswe2022group4/wiki/Contributor-Page)
   * [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-Notes)
-  * [Personal Effort]()
+  * [Personal Effort](https://github.com/bounswe/bounswe2022group4/wiki/Personal-Effort)
