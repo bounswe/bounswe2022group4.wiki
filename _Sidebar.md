@@ -1,19 +1,19 @@
-**Meetings Notes**
+### Meetings Notes
 
 * [Meeting 1 - 05.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-1---05.03.2022)
 
 
-**Research**
+### Research
 
 * [Git Research](https://github.com/bounswe/bounswe2022group4/wiki/Git-Research)
 * [Github Repository Examples](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples)
 
 
-**Contributors**
+### Contributors 
 
 * [Emre Yılmaz](https://github.com/bounswe/bounswe2022group4/wiki/Emre-Y%C4%B1lmaz)
 
-**Contributor Manuals**
+### Contributor Manuals
 
 * [Communication Plan](https://github.com/bounswe/bounswe2022group4/wiki/Communication-Plan)
 * Templates
