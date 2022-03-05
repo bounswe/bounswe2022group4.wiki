@@ -34,10 +34,10 @@
 | Task | Assignees | Deadline | Reviewers | Review Deadline |
 |-|-|-|-|-|
 | Create Personal Page | | 00.00, 00.00.000 | | 00.00, 00.00.000 |
+| Create Personal Page | | 00.00, 00.00.000 | - | - |
 | Create Personal Page | | 00.00, 00.00.000 | | 00.00, 00.00.000 |
-| Create Personal Page | | 00.00, 00.00.000 | | 00.00, 00.00.000 |
-| Create Personal Page | | 00.00, 00.00.000 | | 00.00, 00.00.000 |
-| Create Personal Page | | 00.00, 00.00.000 | | 00.00, 00.00.000 |
+| Create Personal Page | | 00.00, 00.00.000 | - | - |
+| Create Personal Page | | 00.00, 00.00.000 | - | - |
 | Create Personal Page | | 00.00, 00.00.000 | | 00.00, 00.00.000 |
 | Create Personal Page | | 00.00, 00.00.000 | | 00.00, 00.00.000 |
 
