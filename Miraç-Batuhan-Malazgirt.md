@@ -1,11 +1,19 @@
 ## About
-.....
 
-## Programming Languages
-.....
+*brief info*
+
+## Tech Stack
+
+* 
+* 
+* 
 
 ## Interests
-...
 
-## Contact
-...
+* 
+
+## Contacts
+
+* **E-Mail:** 
+
+* **Github:** [ *github username* ]( *link* )
