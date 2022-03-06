@@ -18,6 +18,6 @@
 
 * [Communication Plan](https://github.com/bounswe/bounswe2022group4/wiki/Communication-Plan)
 * Templates
-  * [Contributor Page](https://github.com/bounswe/bounswe2022group4/wiki/Contributor-Page)
-  * [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-Notes)
-  * [Personal Effort](https://github.com/bounswe/bounswe2022group4/wiki/Personal-Effort)
+  * [Contributor Page Template](https://github.com/bounswe/bounswe2022group4/wiki/Contributor-Page)
+  * [Meeting Notes Template](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-Notes)
+  * [Personal Effort Template](https://github.com/bounswe/bounswe2022group4/wiki/Personal-Effort)
