@@ -1,19 +1,15 @@
 ## About
 
-*brief info*
+Pursuing B.Sc. in Computer Engineering&Physics at Boğaziçi University.
 
-## Tech Stack
 
-* 
-* 
-* 
+## Skills
 
-## Interests
+*  C++, Python, Java
 
-* 
 
 ## Contacts
 
-* **E-Mail:** 
+* **E-Mail: yusufbayindir90@gmail.com** 
 
-* **Github:** [ *github username* ]( *link* )
+* **Github:** [ bayndrysf ]( *link* )
