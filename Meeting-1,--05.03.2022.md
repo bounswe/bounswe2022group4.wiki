@@ -29,7 +29,7 @@
 ## Notes/Highlights
 
 *  Team members met each other. 
-*  All tasks for the first week determined and assigned. 
+*  All tasks for the first week were determined and assigned. 
 *  Reviewed the first assignment. 
 
 
