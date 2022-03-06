@@ -9,9 +9,10 @@
 * [Github Repository Examples](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples)
 
 
-### Contributors 
+### Team Members
 
 * [Emre Yılmaz](https://github.com/bounswe/bounswe2022group4/wiki/Emre-Y%C4%B1lmaz)
+* [Miraç Batuhan Malazgirt](https://github.com/bounswe/bounswe2022group4/wiki/Mira%C3%A7-Batuhan-Malazgirt)
 
 ### Contributor Manuals
 
