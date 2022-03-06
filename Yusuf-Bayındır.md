@@ -1,6 +1,6 @@
 ## About
 
-Pursuing B.Sc. in Computer Engineering&Physics at Boğaziçi University.
+Pursuing B.Sc. in Computer Engineering & Physics at Boğaziçi University.
 
 
 ## Skills
