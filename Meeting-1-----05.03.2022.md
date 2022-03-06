@@ -1,8 +1,8 @@
 ## Agenda
 
 * Getting to know each other.
+* Sharing our knowledge and past experience which can be helpful for future work with other teammates.
 * Going through the first assignment.
-* 
 
 ## Meeting Details
 
@@ -29,7 +29,7 @@
 ## Notes/Highlights
 
 *  Team members met each other. 
-*  All tasks for the first week determined and assigned.
+*  All tasks for the first week determined and assigned. 
 *  Reviewed the first assignment. 
 
 
