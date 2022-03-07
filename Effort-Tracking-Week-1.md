@@ -73,6 +73,7 @@ Date: 07.03.2022
 | Create personal wiki page    | 15 min    | Documentation   | [Personal Wiki Page](https://github.com/bounswe/bounswe2022group4/wiki/Yusuf-Bay%C4%B1nd%C4%B1r)|
 
 <details>
+<details>
 <summary>
 Sanberk Serbest
 </summary>
