@@ -32,5 +32,11 @@
          <td>Any Time</td>
          <td>All Group Members</td>
       </tr>
+      <tr>
+         <td>Whatsapp</td>
+         <td>It will be used for instant and fast communication</td>
+         <td>Any Time</td>
+         <td>All Group Members</td>
+      </tr>
    </tbody>
 </table>
