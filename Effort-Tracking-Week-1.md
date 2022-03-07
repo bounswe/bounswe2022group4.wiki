@@ -29,4 +29,7 @@ Date: 00.00.0000
 | Researched some GitHub repositories and selected my favorites   | 1h 15 min    | Research  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/9)|
 | Created the personal wiki page    | 1h    | Documentation   | [Personal Wiki Page](https://github.com/bounswe/bounswe2022group4/wiki/Berat-Damar)|
 | Made communication plan and creating pool for meeting time     | 1h    |  Research  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/11)|
+| Filled home Wiki Page     | 45 min    | Documentation   | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/14)|
+
+
 </details>
