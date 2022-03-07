@@ -14,6 +14,6 @@
 
 ## Contacts
 
-* **E-Mail:** 
+* **E-Mail: oguzhan.tok@boun.edu.tr** 
 
-* **Github:** [ *github username* ]( *link* )
+* **Github:** [ *oguzhantok* ]( *https://github.com/oguzhantok* )
