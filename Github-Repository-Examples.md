@@ -26,3 +26,9 @@
 * It is a repository that contains the code used for finding domains and subdomains potentially related to a given domain.
 * Readme file of the repository is very useful and easy to understand.
 * I also like tomnomnom's other projects about the cyber security topic. 
+
+### 6. [Coding-Interview-University](https://github.com/jwasham/coding-interview-university) ###
+* It is my multi-month study plan for becoming a software engineer for people who have little code knowledge and do not have a degree in computer science. 
+* I think that this repository is also very useful for people who have a degree because the repo offers you a very concise path in terms of refreshing your knowledge about data structures and algorithms and competitive programming.
+* It does not have a Wiki page but it has an extremely well-organized Readme.md file.
+
