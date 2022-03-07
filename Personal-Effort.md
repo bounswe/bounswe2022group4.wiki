@@ -1,4 +1,4 @@
-| Task        | Duration    | Details |
-| ----------- | ----------- | ----------- | 
-| writehere   | writehere     | writehere  |
-| writehere     | writehere    | writehere   |
+| Task        | Duration    | Task Type| Task Description |
+| ----------- | ----------- | ----------- | ----------- |
+| writehere   | writehere     | writehere  | writehere |
+| writehere     | writehere    | writehere   | writehere|
