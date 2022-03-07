@@ -1,6 +1,6 @@
 <details>
 <summary>
-EXAMPLE
+EXAMPLE NAME
 </summary>
 
 Date: 00.00.0000
