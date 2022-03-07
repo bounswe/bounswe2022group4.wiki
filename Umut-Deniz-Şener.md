@@ -18,4 +18,4 @@
 
 * **E-Mail: senerumutdeniz@gmail.com** 
 
-* **Github:** [ umutdenizsenerr ]( *link* )
+* **Github:** [ umutdenizsenerr ](https://github.com/umutdenizsenerr)
