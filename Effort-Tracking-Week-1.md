@@ -41,7 +41,6 @@ Umut Deniz Şener
 
 Date: 07.03.2022
 
-*brief words*
 
 | Task        | Duration    | Type of Work | Link (if any)|
 | ----------- | ----------- | ----------- | ----------- |
@@ -49,6 +48,7 @@ Date: 07.03.2022
 | Researched some GitHub repositories and selected my favorites   | 1h 15 min    | Research  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/9)|
 | Created the personal wiki page    | 1h    | Documentation   | [Personal Wiki Page](https://github.com/bounswe/bounswe2022group4/wiki/Umut-Deniz-Şener)|
 | Researching creative labels and add them to our label list     | 2h    |  Research  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/4)|
+| Adding new labels to the issues     | 30 min    |  Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/16)|
 
 
 
