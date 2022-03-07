@@ -1,3 +1,4 @@
+<!---
 <details>
 <summary>
 EXAMPLE NAME
@@ -13,6 +14,8 @@ Date: 00.00.0000
 | writehere     | writehere    | writehere   | writehere|
 
 </details>
+
+-->
 
 <details>
 <summary>
