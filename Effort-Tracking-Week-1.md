@@ -72,7 +72,7 @@ Date: 07.03.2022
 | Research VSCs, Git, and GitHub  | 1h 45 min    | Research  | [Git Research]( https://github.com/bounswe/bounswe2022group4/wiki/Git-Research)|
 | Create personal wiki page    | 15 min    | Documentation   | [Personal Wiki Page](https://github.com/bounswe/bounswe2022group4/wiki/Yusuf-Bay%C4%B1nd%C4%B1r)|
 
-<details>
+</details>
 <details>
 <summary>
 Sanberk Serbest
