@@ -90,6 +90,23 @@ First issues are created. Personal wiki page is created and a research on differ
 | Attended to the meeting for communication planning     | 20 min| Meeting| [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/7)|
 | Prepared Trello and Teams platforms   | 1h| Platform setup| [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/10)|
 </details>
+<details>
+<summary>
+Oğuzhan Tok
+</summary>
+
+Date: 07.03.2022
+
+First issues are created. Personal wiki page is created and a research on different GitHub repos is done. Communication plan table is prepared.
+
+| Task        | Duration    | Type of Work | Link(if any) |
+| ----------- | ----------- | ----------- | ----------- |
+| Attended to the first meeting with the team | 1h | Meeting  | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022)|
+| Created my personal wiki page     | 30 min| Documentation| [Personal wiki page](https://github.com/bounswe/bounswe2022group4/wiki/Oğuzhan-Tok)|
+| Research on GitHub repositories and selecting one     | 1h 30 min| Research| [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/9)|
+| Attended to the meeting for communication planning     | 20 min| Meeting| [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/7)|
+| Prepared Communication Plan Table | 45 min| Platform setup| [Related Issue](https://github.com/bounswe/bounswe2022group4/wiki/Communication-Plan)|
+</details>
 
 
 
