@@ -1,16 +1,18 @@
 ## About
 
-*brief info*
+Hello, I am Oğuzhan Tok and this is my personal wiki page for CMPE352 course. I'm a computer engineering student at Bogazici University. I'm interested in Cyber Security, Penetration Testing, and Web Development.
 
 ## Tech Stack
 
-* 
-* 
-* 
+* Python
+* C/C++
+* Java
 
 ## Interests
 
-* C
+* Cyber Security
+* Web Development
+* Web Application Penetration Testing
 
 ## Contacts
 
