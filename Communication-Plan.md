@@ -26,5 +26,11 @@
          <td>Any Time</td>
          <td>All Group Members</td>
       </tr>
+      <tr>
+         <td>Github</td>
+         <td>To follow and record the progress in the project via wiki and issues</td>
+         <td>Any Time</td>
+         <td>All Group Members</td>
+      </tr>
    </tbody>
 </table>
