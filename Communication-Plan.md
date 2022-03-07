@@ -2,20 +2,23 @@
    <thead>
       <tr>
          <th>Platform</th>
+         <th>Purpose</th>
          <th>Time</th>
          <th>Participants</th>
       </tr>
    </thead>
    <tbody>
       <tr>
-         <td>Zoom</td>
+         <td>Teams</td>
+         <td>Talking about weekly progresses, discussing about new researches, sharing tasks among group members</td>
          <td>To be determined</td>
-         <td>All members</td>
+         <td>All Group Members</td>
       </tr>
       <tr>
-         <td>data11</td>
-         <td>data12</td>
-         <td>data13</td>
+         <td>Trello</td>
+         <td>...</td>
+         <td>Any Time</td>
+         <td>All Group Members</td>
       </tr>
    </tbody>
 </table>
