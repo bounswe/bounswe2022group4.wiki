@@ -19,3 +19,10 @@
 * Networks are trained with different training budgets and the metrics are provided.
 * Although ıin terms of issue labelling and wiki page, the repo is not very successful, its Readme contains a dataset overview, which is supported by illustrations and simplifies the dataset handling.
 * A setup guide and testing procedure are provided.
+
+### 5. [assetfinder](https://github.com/tomnomnom/assetfinder) ###
+* Assetfinder is a Golang language-based tool used to get potential subdomains of our target domain.
+* Suppose the scope of the target is large, then rather than testing the main domain every researcher should go with associated subdomains, as sometimes these subdomains can be vulnerable to many new vulnerabilities like XSS, SQL, CSRF, etc.
+* It is a repository that contains the code used for finding domains and subdomains potentially related to a given domain.
+* Readme file of the repository is very useful and easy to understand.
+* I also like tomnomnom's other projects about the cyber security topic. 
