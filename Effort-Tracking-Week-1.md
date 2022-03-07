@@ -22,9 +22,9 @@ Date: 00.00.0000
 Berat Damar
 </summary>
 
-Date: 00.00.0000
+Date: 07.03.2022
 
-*brief words*
+
 
 | Task        | Duration    | Type of Work | Link (if any)|
 | ----------- | ----------- | ----------- | ----------- |
