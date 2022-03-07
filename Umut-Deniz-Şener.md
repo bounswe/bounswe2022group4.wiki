@@ -4,16 +4,18 @@
 
 ## Tech Stack
 
-* 
-* 
-* 
+* Java
+* Solidity
+* Javascript
+* Python
 
 ## Interests
 
-* 
+* Web Development
+* Blockchain Programming 
 
 ## Contacts
 
-* **E-Mail:** 
+* **E-Mail: senerumutdeniz@gmail.com** 
 
 * **Github:** [ *github username* ]( *link* )
