@@ -1,3 +1,8 @@
+<details>
+<summary>
+*name here*
+</summary>
+
 Date: 00.00.0000
 
 *brief words*
@@ -6,3 +11,5 @@ Date: 00.00.0000
 | ----------- | ----------- | ----------- | ----------- |
 | writehere   | writehere     | writehere  | writehere |
 | writehere     | writehere    | writehere   | writehere|
+
+</details>
