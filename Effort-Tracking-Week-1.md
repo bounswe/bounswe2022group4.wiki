@@ -90,5 +90,5 @@ First issues are created. Personal wiki page is created and a research on differ
 | Prepared Trello and Teams platforms   | 1h| Platform setup| [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/10)|
 </details>
 
--->
+
 
