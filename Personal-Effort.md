@@ -7,7 +7,7 @@ Date: 00.00.0000
 
 *brief words*
 
-| Task        | Duration    | Task Type| Task Description |
+| Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
 | writehere   | writehere     | writehere  | writehere |
 | writehere     | writehere    | writehere   | writehere|
