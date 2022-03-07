@@ -20,5 +20,11 @@
          <td>Any Time</td>
          <td>All Group Members</td>
       </tr>
+      <tr>
+         <td>Slack</td>
+         <td>Communicating with Instructors/TAs</td>
+         <td>Any Time</td>
+         <td>All Group Members</td>
+      </tr>
    </tbody>
 </table>
