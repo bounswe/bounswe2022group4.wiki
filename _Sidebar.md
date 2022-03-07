@@ -14,6 +14,7 @@
 * [Emre Yılmaz](https://github.com/bounswe/bounswe2022group4/wiki/Emre-Y%C4%B1lmaz)
 * [Miraç Batuhan Malazgirt](https://github.com/bounswe/bounswe2022group4/wiki/Mira%C3%A7-Batuhan-Malazgirt)
 * [Yusuf Bayındır](https://github.com/bounswe/bounswe2022group4/wiki/Yusuf-Bay%C4%B1nd%C4%B1r)
+* [Berat Damar](https://github.com/bounswe/bounswe2022group4/wiki/Berat-Damar)
 
 ### Contributor Manuals
 
