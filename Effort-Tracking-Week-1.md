@@ -35,10 +35,10 @@ Date: 00.00.0000
 
 <details>
 <summary>
-Berat Damar
+Umut Deniz Şener
 </summary>
 
-Date: 00.00.0000
+Date: 07.03.2022
 
 *brief words*
 
