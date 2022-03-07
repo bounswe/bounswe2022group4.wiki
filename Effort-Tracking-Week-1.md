@@ -72,4 +72,23 @@ Date: 07.03.2022
 | Research VSCs, Git, and GitHub  | 1h 45 min    | Research  | [Git Research]( https://github.com/bounswe/bounswe2022group4/wiki/Git-Research)|
 | Create personal wiki page    | 15 min    | Documentation   | [Personal Wiki Page](https://github.com/bounswe/bounswe2022group4/wiki/Yusuf-Bay%C4%B1nd%C4%B1r)|
 
+<details>
+<summary>
+Sanberk Serbest
+</summary>
+
+Date: 07.03.2022
+
+First issues are created. Personal wiki page is created and a research on different GitHub repos is done. Trello and Teams are prepared to be used for project management and team communication.
+
+| Task        | Duration    | Type of Work | Link(if any) |
+| ----------- | ----------- | ----------- | ----------- |
+| Attended to the first meeting with the team | 1h | Meeting  | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022)|
+| Created my personal wiki page     | 30 min| Documentation| [Personal wiki page](https://github.com/bounswe/bounswe2022group4/wiki/Sanberk-Serbest)|
+| Research on GitHub repositories and selecting one     | 1h 30 min| Research| [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/9)|
+| Attended to the meeting for communication planning     | 20 min| Meeting| [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/7)|
+| Prepared Trello and Teams platforms   | 1h| Platform setup| [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/10)|
+</details>
+
+-->
 
