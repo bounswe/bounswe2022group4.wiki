@@ -23,3 +23,7 @@
   * [Contributor Page Template](https://github.com/bounswe/bounswe2022group4/wiki/Contributor-Page)
   * [Meeting Notes Template](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-Notes)
   * [Personal Effort Template](https://github.com/bounswe/bounswe2022group4/wiki/Personal-Effort)
+
+### Effort Tracking
+
+* [Week 1](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-1)
