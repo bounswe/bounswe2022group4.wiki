@@ -142,3 +142,22 @@ Date: 08.03.2022  04.00 AM
 | Researched some GitHub repositories and selected my favorites   | 1h    | Research  | [The Art of Command Line](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples)|
 | Created the personal wiki page    | 1h    | Documentation   | [Personal Wiki Page](https://github.com/bounswe/bounswe2022group4/wiki/Elif-Tokluo%C4%9Flu)|
 | Git Research  | 1h 40min   | Research   |  |
+
+</details>
+
+<details>
+<summary>
+Emre Yılmaz
+</summary>
+
+Date: 08.03.2022
+
+| Task        | Duration    | Type of Work | Link(if any) |
+| ----------- | ----------- | ----------- | ----------- |
+Attended to the group meeting | 1h | Communication | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022) |
+| Created template pages for Contributor Manuals | 1h | Organization, Documentation | [issue #1](https://github.com/bounswe/bounswe2022group4/issues/1)|
+| Created the personal contributor page | 10m | Organization | [Personal Contributor Page](https://github.com/bounswe/bounswe2022group4/wiki/Emre-Yılmaz)-[issue #3](https://github.com/bounswe/bounswe2022group4/issues/3)|
+| Added repository to github repository resarch | 15m | Research | [Repository Example](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples#lichess)|
+| Updated readme and sidebar according to updates on wiki pages | 1.5h | Documentation | [issue #2](https://github.com/bounswe/bounswe2022group4/issues/2)|
+
+</details>
