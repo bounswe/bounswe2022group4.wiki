@@ -164,7 +164,7 @@ Date: 08.03.2022
 
 <details>
 <summary>
-Yusuf Bayındır
+Erdinç Günaydın
 </summary>
 
 
