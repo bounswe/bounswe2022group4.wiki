@@ -7,6 +7,7 @@ This is Emre, studying Computer Engineering Department at Boğaziçi University.
 * Java (Spring Boot, Hibernate, Jackson, Hazelcast...)
 * JS (React)
 * DB (PostgreSql, MongoDb)
+* Dev (Git, Docker, Kubernets)
 
 ## Interests
 
