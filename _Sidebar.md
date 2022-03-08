@@ -18,6 +18,7 @@
 * [Umut Deniz Şener](https://github.com/bounswe/bounswe2022group4/wiki/Umut-Deniz-%C5%9Eener)
 * [Oğuzhan Tok](https://github.com/bounswe/bounswe2022group4/wiki/Oğuzhan-Tok)
 * [Sanberk Serbest](https://github.com/bounswe/bounswe2022group4/wiki/Sanberk-Serbest)
+* [Erdinç Günaydın](https://github.com/bounswe/bounswe2022group4/wiki/Erdinç-Günaydın)
 ### Contributor Manuals
 
 * [Communication Plan](https://github.com/bounswe/bounswe2022group4/wiki/Communication-Plan)
