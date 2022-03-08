@@ -32,3 +32,8 @@
 * I think that this repository is also very useful for people who have a degree because the repo offers you a very concise path in terms of refreshing your knowledge about data structures and algorithms and competitive programming.
 * It does not have a Wiki page but it has an extremely well-organized Readme.md file.
 
+### 7. [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line) ###
+* This repository contains useful notes and tips on using the command line on Linux.
+* There are brief sections for Windows and macOS.
+* Readme file includes all essential information and very well organised.
+* Both beginners and experienced users can learn from this repository.
