@@ -161,3 +161,20 @@ Date: 08.03.2022
 | Updated readme and sidebar according to updates on wiki pages | 1.5h | Documentation | [issue #2](https://github.com/bounswe/bounswe2022group4/issues/2)|
 
 </details>
+
+<details>
+<summary>
+Yusuf Bayındır
+</summary>
+
+
+Date: 08.03.2022
+
+
+| Task        | Duration    | Type of Work | Link (if any)|
+| ----------- | ----------- | ----------- | ----------- |
+| Attended to the first meeting with the team  | 1h     | Meeting | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022) |
+| Create personal wiki page    | 15 min    | Documentation   | [Personal Wiki Page](https://github.com/bounswe/bounswe2022group4/wiki/Yusuf-Bay%C4%B1nd%C4%B1r)|
+| Research Definitions and Basic Commands of Git  | 3h     | Research  | [Git Research]( https://github.com/bounswe/bounswe2022group4/wiki/Git-Research)|
+
+</details>
