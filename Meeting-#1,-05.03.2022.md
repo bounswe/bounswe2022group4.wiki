@@ -26,7 +26,7 @@
 - [ ] Hatice Kübra Aksu
 - [ ] Yiğit Can Özkaya
 
-## Notes/Highlights
+## Discussion
 
 *  Team members met each other. 
 *  All tasks for the first week were determined and assigned. 
