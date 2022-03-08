@@ -12,18 +12,21 @@
 | Location | *ex: zoom meeting* |
 | Note Taker | *note takers name* |
 
-## Attendees
+## Attendees/Highlights
 
-1. Emre Yılmaz
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
+- [X] Emre Yılmaz
+- [X] Yusuf Bayındır
+- [X] Berat Damar
+- [X] Erdinç Günaydın
+- [X] Miraç Batuhan Malazgirt
+- [X] Umut Deniz Şener
+- [X] Oğuzhan Tok
+- [X] Sanberk Serbest
+- [X] Elif Tokluoğlu
+- [X] Hatice Kübra Aksu
+- [X] Yiğit Can Özkaya
 
-## Notes
+## Notes/Highlights
 
 *
 *
@@ -33,12 +36,12 @@
 
 | Task | Assignees | Deadline | Reviewers | Review Deadline |
 |-|-|-|-|-|
-| Create Personal Page | | 00.00, 00.00.000 | | 00.00, 00.00.000 |
-| Create Personal Page | | 00.00, 00.00.000 | - | - |
-| Create Personal Page | | 00.00, 00.00.000 | | 00.00, 00.00.000 |
-| Create Personal Page | | 00.00, 00.00.000 | - | - |
-| Create Personal Page | | 00.00, 00.00.000 | - | - |
-| Create Personal Page | | 00.00, 00.00.000 | | 00.00, 00.00.000 |
-| Create Personal Page | | 00.00, 00.00.000 | | 00.00, 00.00.000 |
+| task #1 | | 00.00, 00.00.000 | | 00.00, 00.00.000 |
+| task #2 | | 00.00, 00.00.000 | - | - |
+| task #3 | | 00.00, 00.00.000 | | 00.00, 00.00.000 |
+| task #4 | | 00.00, 00.00.000 | - | - |
+| task #5 | | 00.00, 00.00.000 | - | - |
+| task #6 | | 00.00, 00.00.000 | | 00.00, 00.00.000 |
+| task #7 | | 00.00, 00.00.000 | | 00.00, 00.00.000 |
 
 
