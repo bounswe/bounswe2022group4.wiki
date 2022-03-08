@@ -154,7 +154,7 @@ Date: 08.03.2022
 
 | Task        | Duration    | Type of Work | Link(if any) |
 | ----------- | ----------- | ----------- | ----------- |
-Attended to the group meeting | 1h | Communication | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022) |
+| Attended to the group meeting | 1h | Communication | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022) |
 | Created template pages for Contributor Manuals | 1h | Organization, Documentation | [issue #1](https://github.com/bounswe/bounswe2022group4/issues/1)|
 | Created the personal contributor page | 10m | Organization | [Personal Contributor Page](https://github.com/bounswe/bounswe2022group4/wiki/Emre-Yılmaz)-[issue #3](https://github.com/bounswe/bounswe2022group4/issues/3)|
 | Added repository to github repository resarch | 15m | Research | [Repository Example](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples#lichess)|
