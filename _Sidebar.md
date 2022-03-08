@@ -1,15 +1,15 @@
-### Meetings Notes
+## Meetings Notes
 
 * [Meeting #1 - 05.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022)
 
 
-### Research
+## Research
 
 * [Git Research](https://github.com/bounswe/bounswe2022group4/wiki/Git-Research)
 * [Github Repository Examples](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples)
 
 
-### Team Members
+## Team Members
 
 * [Emre Yılmaz](https://github.com/bounswe/bounswe2022group4/wiki/Emre-Y%C4%B1lmaz)
 * [Miraç Batuhan Malazgirt](https://github.com/bounswe/bounswe2022group4/wiki/Mira%C3%A7-Batuhan-Malazgirt)
@@ -21,7 +21,7 @@
 * [Erdinç Günaydın](https://github.com/bounswe/bounswe2022group4/wiki/Erdinç-Günaydın)
 * [Elif Tokluoğlu](https://github.com/bounswe/bounswe2022group4/wiki/Elif-Tokluo%C4%9Flu)
 
-### Contributor Manuals
+## Contributor Manuals
 
 * [Communication Plan](https://github.com/bounswe/bounswe2022group4/wiki/Communication-Plan)
 * **Templates**
@@ -29,6 +29,6 @@
   * [Meeting Notes Template](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-Notes)
   * [Personal Effort Template](https://github.com/bounswe/bounswe2022group4/wiki/Personal-Effort)
 
-### Effort Tracking
+## Effort Tracking
 
 * [Week 1](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-1)
