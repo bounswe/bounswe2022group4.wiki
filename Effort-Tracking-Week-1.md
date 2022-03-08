@@ -108,5 +108,24 @@ First issues are created. Personal wiki page is created and a research on differ
 | Prepared Communication Plan Table | 45 min| Platform setup| [Related Issue](https://github.com/bounswe/bounswe2022group4/wiki/Communication-Plan)|
 </details>
 
+<details>
+<summary>
+Miraç Batuhan Malazgirt
+</summary>
+
+Date: 08.03.2022, 03.00 AM
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Researching Creative Labels and Editing Built-in Labels   | 1 h.    | Documentation and Research | [Label List](https://github.com/bounswe/bounswe2022group4/labels)  [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/4) |
+| Creating my own personal wiki page    | 30 min.    | Documentation   | [My personal page](https://github.com/bounswe/bounswe2022group4/wiki/Mira%C3%A7-Batuhan-Malazgirt)|
+| Researching for an interesting Github repo and writing my thoughts about repo | 1.5h | Research | [Example # 6](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples) |
+| Attended to the first meeting with the team | 1 h. | Meeting  | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022)|
+| Documented my own weekly effort and opened related issue about week #1 reports  | 45min | Documentation | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/18) |
+| Created version one template for effort tracking  | 10 min. | Documentation | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/1#issuecomment-1060055606) |
+| Created version one template for effort tracking  | 10 min. | Documentation | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/1#issuecomment-1060055606) |
+| Prepared and Submitted Assignment #0 and #1 on Moodle | 30 min. | Assignment | on Moodle |
+</details>
 
 
