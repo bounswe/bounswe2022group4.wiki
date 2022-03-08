@@ -139,6 +139,6 @@ Date: 08.03.2022  04.00 AM
 | Task        | Duration    | Type of Work | Link (if any)|
 | ----------- | ----------- | ----------- | ----------- |
 | Attended to the first meeting with the team   | 1h     | Meeting  | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022) |
-| Researched some GitHub repositories and selected my favorites   | 2h     | Research  | [The Art of Command Line](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples)|
+| Researched some GitHub repositories and selected my favorites   | 1h 30 min    | Research  | [The Art of Command Line](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples)|
 | Created the personal wiki page    | 1h    | Documentation   | [Personal Wiki Page](https://github.com/bounswe/bounswe2022group4/wiki/Elif-Tokluo%C4%9Flu)|
 
