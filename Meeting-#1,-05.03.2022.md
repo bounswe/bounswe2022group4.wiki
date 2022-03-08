@@ -35,13 +35,13 @@
 
 ## Tasks
 
-| Task | Assignees | Deadline |
-|-|-|-|
-| Create Personal Page | Everyone | 11.00, 08.02.2022 (GMT+3) | 
-| Discover for a Repo | Everyone | 11.00, 08.02.2022 (GMT+3)  | 
-| Create Templates | Emre Yılmaz | 11.00, 08.02.2022 (GMT+3)  |
-| Create Git Research Page | Yusuf Bayındır, Erdinç Günaydın | 11.00, 08.02.2022 (GMT+3) |
-| Communication Plan | Sanberk Serbest, Oğuzhan Tok, Berat Damar | 11.00, 08.02.2022 (GMT+3) |
-| Create Issue Labels|  Miraç Batuhan Malazgirt, Umut Deniz Şener, Elif Tokluoğlu | 11.00, 08.02.2022 (GMT+3) |
+| Task | Assignees | Deadline | Reviewers | Review Deadline |
+|-|-|-|-|-|
+| Creating Personal Page | Everyone | 11.00, 08.02.2022 (GMT+3) | Miraç Batuhan Malazgirt, Erdinç Günaydın | 12.00, 10.02.2022 (GMT+3) |
+| Discovering Github Repositories | Everyone | 11.00, 08.02.2022 (GMT+3)  | Sanberk Serbest, Oğuzhan Tok | 12.00, 10.02.2022 (GMT+3) |
+| Creating Page Templates | Emre Yılmaz | 11.00, 08.02.2022 (GMT+3)  | Yusuf Bayındır | 12.00, 10.02.2022 (GMT+3) |
+| Creating Git Research Page | Yusuf Bayındır, Erdinç Günaydın | 11.00, 08.02.2022 (GMT+3) | Berat Damar, Umut Deniz Şener | 12.00, 10.02.2022 (GMT+3) |
+| Communication Plan | Sanberk Serbest, Oğuzhan Tok, Berat Damar | 11.00, 08.02.2022 (GMT+3) | Elif Tokluoğlu | 12.00, 10.02.2022 (GMT+3) |
+| Creating First Template of Issue Labels |  Miraç Batuhan Malazgirt, Umut Deniz Şener, Elif Tokluoğlu | 11.00, 08.02.2022 (GMT+3) | Emre Yılmaz | 12.00, 10.02.2022 (GMT+3) |
 
 
