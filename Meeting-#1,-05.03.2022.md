@@ -39,6 +39,7 @@
 |-|-|-|-|-|
 | Creating Personal Page | Everyone | 11.00, 08.03.2022 (GMT+3) | Miraç Batuhan Malazgirt, Erdinç Günaydın | 12.00, 10.03.2022 (GMT+3) |
 | Discovering Github Repositories | Everyone | 11.00, 08.03.2022 (GMT+3)  | Sanberk Serbest, Oğuzhan Tok | 12.00, 10.03.2022 (GMT+3) |
+| Research on VSCs, Git, and GitHub | Everyone | 11.00, 08.03.2022 (GMT+3)  | Yusuf Bayındır | 12.00, 10.03.2022 (GMT+3) |
 | Creating Page Templates | Emre Yılmaz | 11.00, 08.03.2022 (GMT+3)  | Yusuf Bayındır | 12.00, 10.03.2022 (GMT+3) |
 | Creating Git Research Page | Yusuf Bayındır, Erdinç Günaydın | 11.00, 08.03.2022 (GMT+3) | Berat Damar, Umut Deniz Şener | 12.00, 10.03.2022 (GMT+3) |
 | Communication Plan | Sanberk Serbest, Oğuzhan Tok, Berat Damar | 11.00, 08.03.2022 (GMT+3) | Elif Tokluoğlu | 12.00, 10.03.2022 (GMT+3) |
