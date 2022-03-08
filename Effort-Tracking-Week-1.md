@@ -72,6 +72,7 @@ Date: 07.03.2022
 | Research VSCs, Git, and GitHub  | 1h 45 min    | Research  | [Git Research]( https://github.com/bounswe/bounswe2022group4/wiki/Git-Research)|
 | Create personal wiki page    | 15 min    | Documentation   | [Personal Wiki Page](https://github.com/bounswe/bounswe2022group4/wiki/Yusuf-Bay%C4%B1nd%C4%B1r)|
 | Group Meeting   |   1h    | Communication   | [Meeting Notes #1](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022)|
+| Research on GitHub repositories  |   30min    | Research   | [Repository Example](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples#Awesome-Linux-Software) |
 
 </details>
 <details>
