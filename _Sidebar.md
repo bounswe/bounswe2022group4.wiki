@@ -24,6 +24,7 @@
 ## Contributor Manuals
 
 * [Communication Plan](https://github.com/bounswe/bounswe2022group4/wiki/Communication-Plan)
+* [Pre-meeting Resources](https://github.com/bounswe/bounswe2022group4/wiki/Pre_meeting-Resources)
 * **Templates**
   * [Contributor Page Template](https://github.com/bounswe/bounswe2022group4/wiki/Contributor-Page)
   * [Meeting Notes Template](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-Notes)
