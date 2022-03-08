@@ -49,3 +49,9 @@
 * I have worked in development of a chess-related website, so main reason i love this repository is that it gives everything you need to learn if you are up to work anything related chess.
 * It is open-source in any sense. Even their databases are open-source and anybody can access the data of millions of chess games and puzzles.
 * Readme of the repository is clean, references to both individual contributors and dependency projects are not missed out.
+
+
+
+## [Awesome-Linux-Software](https://github.com/luong-komorebi/Awesome-Linux-Software)
+
+It is an open-source collection of useful Linux applications and tools. There are many applications for different purposes listed on a well-organized index page. 
