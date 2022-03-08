@@ -19,6 +19,7 @@
 * [Oğuzhan Tok](https://github.com/bounswe/bounswe2022group4/wiki/Oğuzhan-Tok)
 * [Sanberk Serbest](https://github.com/bounswe/bounswe2022group4/wiki/Sanberk-Serbest)
 * [Erdinç Günaydın](https://github.com/bounswe/bounswe2022group4/wiki/Erdinç-Günaydın)
+* [Elif Tokluoğlu](https://github.com/bounswe/bounswe2022group4/wiki/Elif-Tokluo%C4%9Flu)
 ### Contributor Manuals
 
 * [Communication Plan](https://github.com/bounswe/bounswe2022group4/wiki/Communication-Plan)
