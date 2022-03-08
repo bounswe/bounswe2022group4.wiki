@@ -127,4 +127,18 @@ Date: 08.03.2022, 03.00 AM
 | Prepared and Submitted Assignment #0 and #1 on Moodle | 30 min. | Assignment | on Moodle |
 </details>
 
+<details>
+<summary>
+Elif Tokluoğlu
+</summary>
+
+
+Date: 08.03.2022  04.00 AM
+
+
+| Task        | Duration    | Type of Work | Link (if any)|
+| ----------- | ----------- | ----------- | ----------- |
+| Attended to the first meeting with the team   | 1h     | Meeting  | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022) |
+| Researched some GitHub repositories and selected my favorites   | 2h     | Research  | [The Art of Command Line](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples)|
+| Created the personal wiki page    | 1h    | Documentation   | [Personal Wiki Page](https://github.com/bounswe/bounswe2022group4/wiki/Elif-Tokluo%C4%9Flu)|
 
