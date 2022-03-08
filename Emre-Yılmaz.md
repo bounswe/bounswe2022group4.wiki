@@ -4,7 +4,7 @@ This is Emre, studying Computer Engineering Department at Boğaziçi University.
 
 ## Tech Stack
 
-* Java (Spring Boot, Hibernate, Hazelcast...)
+* Java (Spring Boot, Hibernate, Jackson, Hazelcast...)
 * JS (React)
 * DB (PostgreSql, MongoDb)
 
