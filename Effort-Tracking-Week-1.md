@@ -68,7 +68,7 @@ Date: 07.03.2022
 
 | Task        | Duration    | Type of Work | Link (if any)|
 | ----------- | ----------- | ----------- | ----------- |
-| Make Meeting Notes #1 Available  | 1h     | Documentation | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022) |
+| Make Meeting Notes #1 Available  | 1h     | Documentation | [Issue #6](https://github.com/bounswe/bounswe2022group4/issues/6) |
 | Research VSCs, Git, and GitHub  | 1h 45 min    | Research  | [Git Research]( https://github.com/bounswe/bounswe2022group4/wiki/Git-Research)|
 | Create personal wiki page    | 15 min    | Documentation   | [Personal Wiki Page](https://github.com/bounswe/bounswe2022group4/wiki/Yusuf-Bay%C4%B1nd%C4%B1r)|
 | Group Meeting   |   1h    | Communication   | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022)|
