@@ -116,7 +116,7 @@ Miraç Batuhan Malazgirt
 Date: 08.03.2022, 03.00 AM
 
 
-| Task        | Duration    | Type of Work| Related Issues |
+| Task        | Duration    | Type of Work| Link(s) |
 | ----------- | ----------- | ----------- | ----------- |
 | Researching Creative Labels and Editing Built-in Labels   | 1 h.    | Documentation and Research | [Label List](https://github.com/bounswe/bounswe2022group4/labels)  [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/4) |
 | Creating my own personal wiki page    | 30 min.    | Documentation   | [My personal page](https://github.com/bounswe/bounswe2022group4/wiki/Mira%C3%A7-Batuhan-Malazgirt)|
