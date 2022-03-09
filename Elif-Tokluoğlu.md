@@ -11,4 +11,4 @@ Hi! My name is Elif and I am a computer engineering student at Bogazici Universi
 
 * **E-Mail:**  elif.toklu76@gmail.com
 
-* **Github:** [ *eliftoklu* ]( *https://github.com/eliftoklu* )
+* **Github:** [ *eliftoklu* ](https://github.com/eliftoklu)
