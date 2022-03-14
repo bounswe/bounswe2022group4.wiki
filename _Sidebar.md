@@ -2,6 +2,10 @@
 
 * [Meeting #1 - 05.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022)
 
+## Project
+* [Requirements](https://github.com/bounswe/bounswe2022group4/wiki/Requirements)
+* [Questions](https://github.com/bounswe/bounswe2022group4/wiki/Questions)
+
 
 ## Research
 
