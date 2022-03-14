@@ -1,16 +1,16 @@
 ## Agenda
 
-* Getting to know each other.
-* Sharing our knowledge and past experience which can be helpful for future work with other teammates.
-* Going through the first assignment.
+* Minor adjustments regarding communication tools.
+* Project description.
+* Going through the requirements in a how-to manner.
 
 ## Meeting Details
 
 | | |
 |-|-|
-| Meeting Time | *16.00 - 17.00, 05.03.2022 (GMT+3)* |
-| Location | *Zoom* |
-| Note Taker | *Yusuf Bayındır* |
+| Meeting Time | *22.00 - 23.15, 14.03.2022 (GMT+3)* |
+| Location | *Teams* |
+| Note Taker | *Sanberk Serbest* |
 
 ## Attendees
 
