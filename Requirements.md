@@ -14,12 +14,16 @@
 
 * **1.1.1. Sign Up**
 
-  * **1.1.1.1** *temp*
-  * **1.1.1.2** *temp*
+  * *Users should use their official name, surname and date of birth.*
+  * *Users should share identity information for verification.*
+  * *Users should register with their email accounts and phone numbers.*
+  * *Verification codes should be sent to the email accounts and phone numbers.*
+  * *Users should set secure password.* 
+
 * **1.1.2. Sign In**
 
-  * **1.1.2.1** *temp*
-  * **1.1.2.2** *temp*
+  * *Users should use their phone numbers and passwords to sign in to application.*
+  * *Users should be able to reset their passwords when they forgot.*
 
 </details>
 
