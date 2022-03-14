@@ -48,11 +48,21 @@
 <details>
 <summary><strong>1.3. User Types</strong></summary>
 
-* **1.3.1. Sign Up**
+* **1.3.1. Admins**
 
-  * **1.3.1.1** *temp*
-  * **1.3.1.2** *temp*
+  * **1.3.1.1** *Admins shall be able to monitor content and respond to the user-reported inappropriate posts.*
+  * **1.3.1.2** *Admins shall be able to ban users from the system.*
 
+* **1.3.1. Doctors**
+
+  * **1.3.1.1** *Doctors shall be able to verify their identities on the system.*
+
+* **1.3.1. Users**
+
+  * **1.3.1.1** *Users shall be able to describe symptoms according to anatomic references*
+  * **1.3.1.2** *Users shall be able to post text, images, and videos related to medical issues*
+  * **1.3.1.3** *Users shall be able to provide semantic tags in posts.*
+  * **1.3.1.4** *Users shall be able to post locations.*
 </details>
 
 </ul>
