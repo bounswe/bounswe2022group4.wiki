@@ -11,7 +11,7 @@
       <tr>
          <td>Teams</td>
          <td>Talking about weekly progresses, discussing about new researches, sharing tasks among group members</td>
-         <td>Friday,21:00</td>
+         <td>Thursday, 18:00 (GMT+3)</td>
          <td>All Group Members</td>
       </tr>
       <tr>
