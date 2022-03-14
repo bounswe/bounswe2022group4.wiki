@@ -30,10 +30,18 @@
 <details>
 <summary><strong>1.2. Communication / Messaging</strong></summary>
 
-* **1.2.1. Sign Up**
+* **1.2.1. Forum**
 
-  * **1.2.1.1** *temp*
-  * **1.2.1.2** *temp*
+  * **1.2.1.1** *A User shall be able to post text, images, and videos related to medical issues*
+  * **1.2.1.2** *A User shall be able to comment other users post and discuss with each other*
+  * **1.2.1.3** *A User shall be able to ask questions to doctors publicly*
+  * **1.2.1.4** *A User shall be able to share location in their post*
+  * **1.2.1.5** *A User shall be able to provide semantic tags*
+
+* **1.2.2. Chatting**
+
+  * **1.2.2.1** *A User shall be able to communicate with other users*
+
 
 </details>
 
