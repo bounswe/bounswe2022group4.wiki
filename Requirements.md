@@ -147,30 +147,22 @@
 <ul>
 
 <details>
-<summary><strong>1. Reliability Requirements </strong></summary>
+<summary><strong>1. Reliability Requirements(Subject to Further Discussion) </strong></summary>
 
-* **1.1 The system shall have a Web application that supports:**
-  * **1.1.1.** Chrome ...
-  * **1.1.2.** Firefox ...
-  * **1.1.3.** Opera ...
- 
-* **1.2 The system shall have an Android application.**
-  * **1.2.1.** *temp*
+* **1.1.** **
+</details>
+
+<details>
+<summary><strong>2. Accessibility Requirements(Subject to Further Discussion) </strong></summary>
+
+* **2.1.** **
 
 </details>
 
 <details>
-<summary><strong>2. Accessibility Requirements </strong></summary>
+<summary><strong>3. Security Requirements(Subject to Further Discussion) </strong></summary>
 
-* **2.1.** *temp*
-* **2.2.** *temp*
-
-
-</details>
-
-<details>
-<summary><strong>3. Security Requirements(Subject to Further Analysis) </strong></summary>
-  * **3.1** *temp*
+* **3.1** **
  
 </details>
 
