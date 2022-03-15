@@ -25,7 +25,7 @@ Date: 15.03.2000
 
 | Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
-| Attended to the team meeting    | 1h 20min     | Meeting  | |
+| Attended to the team meeting    | 1h 20min     | Meeting  |[meeting notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022) |
 | Listed some requirements and questions    | 1h    | Documentation   | [issue](https://github.com/bounswe/bounswe2022group4/issues/21)|
 
 </details>
