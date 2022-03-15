@@ -17,7 +17,7 @@
 
 <summary><strong>1.1.1. Authentication</strong></summary>
 
-* **1.1.1.1 Sign Up**
+* **1.1.1.1. Sign Up**
 
   * *Users should use their official name, surname and date of birth.*
   * *Users should share identity information for verification.*
@@ -60,8 +60,8 @@
 <details>
 <summary><strong>1.1.3. Admin Requirements</strong></summary>
 
-  * **1.1.3.1** *Admins shall be able to monitor content and respond to the user-reported inappropriate posts.*
-  * **1.1.3.2** *Admins shall be able to ban users from the system.*
+  * **1.1.3.1.** *Admins shall be able to monitor content and respond to the user-reported inappropriate posts.*
+  * **1.1.3.2.** *Admins shall be able to ban users from the system.*
 
 
 </details>
