@@ -105,9 +105,19 @@
 <details>
 <summary><strong>2.4. Chatbot</strong></summary>
 
-* **2.4.1.** *temp*
+* **2.4.1.** *Chatbot shall understand the general topic of the message.*
 
-* **2.4.2.** *temp*
+* **2.4.2.** *Chatbot shall lead to the most relevant page.*
+
+* **2.4.3.** *Chatbot shall be available in the language that is used in the overall app.*
+
+* **2.4.4.** *Chatbot shall not produce a wrong information.*
+
+* **2.4.5.** *Chatbot shall understand the context even if the message is too complex.*
+
+* **2.4.6.** *Chatbot shall be easy to use.*
+
+* **2.4.7.** *Chatbot shall record some statistics in order to improve the chatbot performance.*
 
 </details>
 
