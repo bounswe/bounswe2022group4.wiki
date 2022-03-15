@@ -74,9 +74,9 @@
 <details>
 <summary><strong>2.1. Search</strong></summary>
 
-* **2.1.1.** *temp*
+* **2.1.1.** *The system should accept a list of keywords and return a list of posts whose header, semantic tags or descriptions contain any of the given keywords*
 
-* **2.1.2.** *temp*
+* **2.1.2.** *The system should provide a filtering mechanism by considering the semantic tags and radius of a given geolocation.*
 
 </details>
 
