@@ -149,20 +149,20 @@
 <details>
 <summary><strong>1. Reliability Requirements(Subject to Further Discussion) </strong></summary>
 
-* **1.1.** **
+
 </details>
 
 <details>
 <summary><strong>2. Accessibility Requirements(Subject to Further Discussion) </strong></summary>
 
-* **2.1.** **
+
 
 </details>
 
 <details>
 <summary><strong>3. Security Requirements(Subject to Further Discussion) </strong></summary>
 
-* **3.1** **
+
  
 </details>
 
