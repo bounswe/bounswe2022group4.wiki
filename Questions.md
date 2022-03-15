@@ -9,3 +9,7 @@
 **5. What are the administrative powers of the doctors? Can doctors delete a comment that is from a user or can doctors ban users from the forum?**
 
 **6. What can guests ( non-registered users of the platform ) do within the application?**
+
+**7. Are there any time limitations for chatbot to respond?**
+
+**8. Is there a confidence threshold before chatbot leads to a page or provides an information?**
