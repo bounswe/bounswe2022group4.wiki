@@ -10,7 +10,7 @@
 <ul>
 
 <details>
-<summary><strong>1.1.1. General User Requirements</strong></summary>
+<summary><strong>1.1. General User Requirements</strong></summary>
 
 <ul>
 <details>
@@ -52,16 +52,16 @@
 <\ul>
 </details>
 <details>
-<summary><strong>1.1.2. Doctor Requirements</strong></summary>
+<summary><strong>1.2. Doctor Requirements</strong></summary>
 
-* **1.1.2.1**  *Doctors shall be able to verify their identities on the system.*
+* **1.2.1**  *Doctors shall be able to verify their identities on the system.*
 
 </details>
 <details>
-<summary><strong>1.1.3. Admin Requirements</strong></summary>
+<summary><strong>1.3. Admin Requirements</strong></summary>
 
-  * **1.1.3.1.** *Admins shall be able to monitor content and respond to the user-reported inappropriate posts.*
-  * **1.1.3.2.** *Admins shall be able to ban users from the system.*
+  * **1.3.1.** *Admins shall be able to monitor content and respond to the user-reported inappropriate posts.*
+  * **1.3.2.** *Admins shall be able to ban users from the system.*
 
 
 </details>
