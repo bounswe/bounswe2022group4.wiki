@@ -75,5 +75,5 @@ Date: 15.03.2022
 | ----------- | ----------- | ----------- | ----------- |
 | Examining Project Paper   | 20 min    | Research   | |
 | Attending Weekly Meeting     | 1.5 h.   | Meeting   | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022) |
-| Research and documentation about security requirements | 1 h.   | Documentation and Research    | [Requirements Page](https://github.com/bounswe/bounswe2022group4/wiki/Requirements) |
+| Research and documentation about security requirements | 1 h.   | Documentation and Research    | [Requirements Page](https://github.com/bounswe/bounswe2022group4/wiki/Requirements), [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/20)|
 </details>
