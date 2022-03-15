@@ -16,6 +16,6 @@
 
 **9. Can users/doctors search doctors/users ?**
 
-**10. Should recommendation system suggest doctors/users who have replied specific tag when user history stack full of the specific tag?
+**10. Should recommendation system suggest doctors/users who have replied specific tag when user history stack full of the specific tag?**
 
-**11. Should notification system have options about who replied this post like doctor or user or both?
+**11. Should notification system have options about who replied this post like doctor or user or both?**
