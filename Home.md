@@ -1,14 +1,16 @@
 ## About ##
-We are a group of Boğaziçi University Computer Engineering students, who are currently taking CMPE352 course. This page is the wiki index page of our group which includes links to team members
+We're developing a medical experience-sharing platform where users can search for information, share experiences, and read about the experiences of others as a group of Boğaziçi University Computer Engineering students. Here is the wiki index page of our group which includes links to team members.
+<!--
+# Cmpe 352-451 Group 4
 
-# Cmpe 352 Group 4
 
-Project information will be described here on update. Stay tuned.
+-->
+
 
 ## Publishments
 
-* [Git Research](https://github.com/bounswe/bounswe2022group4/wiki/Git-Research) - Research on version control systems focused on Git as a distrubuted vcs.
-* [Github Repository Examples](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples) - Several github repositories to get perspectives on github repositories, group contributed software development, open-source projects.
+* [Git Research](https://github.com/bounswe/bounswe2022group4/wiki/Git-Research) - Research on version control systems focused on Git as a distributed VCS.
+* [Github Repository Examples](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples) - Several GitHub repositories to get perspectives on Github repositories, group contributed software development, open-source projects.
 
 ## How to Use
 
