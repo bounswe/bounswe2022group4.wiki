@@ -207,10 +207,9 @@
 <summary><strong>5. Legal Requirements </strong></summary>
 
 * **5.1:** *The system should contain a comprehensive, clear, and accessible privacy policy.*
-  
-<!---* **5.1.1.** *temp*
-  * **6.1.2.** *temp*
-  * **6.1.3.** *temp*
+  * **5.1.1.** *The system shall comply with the Law on the Protection of Personal Data No. 6698 (KVKK).*
+<!--
+  * **5.1.2.** *temp*
 * **6.2 temp.**
   * **6.2.1.** *temp*
  -->
