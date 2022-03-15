@@ -83,10 +83,12 @@
 <details>
 <summary><strong>2.2. Recommendation</strong></summary>
 
-* **2.2.1.** *temp*
+* **2.2.1.** *The system should give recommendations to doctor:*
+  * **2.2.1.1.** *Recommended posts should be relevant to the doctoral field*
+  * **2.2.1.2.** *Recommended posts should be relevant to recently replied post tags by this doctor.*
 
-* **2.2.2.** *temp*
-
+* **2.2.2.** *The system should give recommendations to user:*
+  * **2.2.2.1.** *Recommended posts should be relevant to recently viewed and created post tags by this user.*
 </details>
 
 <details>
