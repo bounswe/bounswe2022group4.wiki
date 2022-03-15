@@ -29,3 +29,19 @@ Date: 15.03.2000
 | Listed some requirements and questions    | 1h    | Documentation   | [issue](https://github.com/bounswe/bounswe2022group4/issues/21)|
 
 </details>
+
+<details>
+<summary>
+Erdinç Günaydın
+</summary>
+
+Date: 15.03.2022
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Examining Project Paper   | 20 min    | Research   | |
+| Attending Weekly Meeting     | 1.5 h.   | Meeting   | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022) |
+| Examine old repos to understand requirements more precise | 30 min   | Research   |  |
+| Research and documentation about Search, Recommendation and Notification Requirements | 1.5 h.   | Documentation and Research    | [Requirements Page](https://github.com/bounswe/bounswe2022group4/wiki/Requirements) |
+</details>
