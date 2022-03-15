@@ -10,9 +10,14 @@
 <ul>
 
 <details>
-<summary><strong>1.1. Authentication</strong></summary>
+<summary><strong>1.1. General User Requirements</strong></summary>
 
-* **1.1.1. Sign Up**
+<ul>
+<details>
+
+<summary><strong>1.1.1. Authentication</strong></summary>
+
+* **1.1.1.1 Sign Up**
 
   * *Users should use their official name, surname and date of birth.*
   * *Users should share identity information for verification.*
@@ -20,7 +25,7 @@
   * *Verification codes should be sent to the email accounts and phone numbers.*
   * *Users should set secure password.* 
 
-* **1.1.2. Sign In**
+* **1.1.1.2. Sign In**
 
   * *Users should use their phone numbers and passwords to sign in to application.*
   * *Users should be able to reset their passwords when they forgot.*
@@ -28,9 +33,9 @@
 </details>
 
 <details>
-<summary><strong>1.2. Communication / Messaging</strong></summary>
+<summary><strong>1.1.2. Communication / Messaging</strong></summary>
 
-* **1.2.1. Forum**
+* **1.2.2.1. Forum**
 
   * **1.2.1.1** *A User shall be able to post text, images, and videos related to medical issues*
   * **1.2.1.2** *A User shall be able to comment other users post and discuss with each other*
@@ -38,33 +43,28 @@
   * **1.2.1.4** *A User shall be able to share location in their post*
   * **1.2.1.5** *A User shall be able to provide semantic tags*
 
-* **1.2.2. Chatting**
+* **1.2.2.2. Chatting**
 
   * **1.2.2.1** *A User shall be able to communicate with other users*
 
 
 </details>
-
-<details>
-<summary><strong>1.3. User Types</strong></summary>
-
-* **1.3.1. Admins**
-
-  * **1.3.1.1** *Admins shall be able to monitor content and respond to the user-reported inappropriate posts.*
-  * **1.3.1.2** *Admins shall be able to ban users from the system.*
-
-* **1.3.1. Doctors**
-
-  * **1.3.1.1** *Doctors shall be able to verify their identities on the system.*
-
-* **1.3.1. Users**
-
-  * **1.3.1.1** *Users shall be able to describe symptoms according to anatomic references*
-  * **1.3.1.2** *Users shall be able to post text, images, and videos related to medical issues*
-  * **1.3.1.3** *Users shall be able to provide semantic tags in posts.*
-  * **1.3.1.4** *Users shall be able to post locations.*
+<\ul>
 </details>
+<details>
+<summary><strong>1.1.2. Doctor Requirements</strong></summary>
 
+* **1.1.2.1**  *Doctors shall be able to verify their identities on the system.*
+
+</details>
+<details>
+<summary><strong>1.1.3. Admin Requirements</strong></summary>
+
+  * **1.1.3.1** *Admins shall be able to monitor content and respond to the user-reported inappropriate posts.*
+  * **1.1.3.2** *Admins shall be able to ban users from the system.*
+
+
+</details>
 </ul>
 
 ### 2. System Requirements
