@@ -10,7 +10,7 @@
 <ul>
 
 <details>
-<summary><strong>1.1. General User Requirements</strong></summary>
+<summary><strong>1.1.1. General User Requirements</strong></summary>
 
 <ul>
 <details>
