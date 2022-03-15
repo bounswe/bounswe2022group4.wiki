@@ -119,6 +119,8 @@
 
 * **2.4.7.** *Chatbot shall record some statistics in order to improve the chatbot performance.*
 
+* **2.4.8.** *Chatbot shall ask right questions in order to lead the user to be more understandable.*
+
 </details>
 
 <details>
