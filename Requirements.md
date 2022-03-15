@@ -188,7 +188,7 @@
 <details>
 <summary><strong>4. Standards</strong></summary>
 
-* **4.1.** *The annotations should be compliant with the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/)*
+* **4.1.** *The annotations should be compliant with the [W3C Web Annotation Data Model.](https://www.w3.org/TR/annotation-model/)*
 
 <!---
 
