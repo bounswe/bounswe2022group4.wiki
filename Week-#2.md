@@ -3,15 +3,16 @@
 Miraç Batuhan Malazgirt
 </summary>
 
-Date: 00.00.0000
+Date: 15.03.2022
 
-*brief words*
 
 | Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
-| writehere   | writehere     | writehere  | writehere |
-| writehere     | writehere    | writehere   | writehere|
-
+| Examining Project Paper, Researching Past Repos and Listing Admin and Doctor Requirements   | 1.5 h    | Research and Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/24)|
+| Attending Weekly Meeting     | 1.5 h   | Meeting   | [Related Issue](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022) |
+| Researching Customer Meeting Questions Related to Admin and Doctor Requirements     | 30 min.   | Research and Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/26) |
+| Preparing Weekly Effort Page    | 10 min.   | Documentation  |  |
+| Writing subsections of our requirements to the template    | 10 min.   | Documentation    | [Link](https://github.com/bounswe/bounswe2022group4/wiki/Requirements) |
 </details>
 
 <details>
