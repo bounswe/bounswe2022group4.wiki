@@ -162,27 +162,16 @@
 <details>
 <summary><strong>2. Accessibility Requirements </strong></summary>
 
-* **2.1:*The system shall be compliant with Web Content Accessibility Guidelines proposed by W3C.*
-  * **2.1.1.** *temp*
-  * **2.1.2.** *temp*
-  * **2.1.3.** *temp*
- 
-* **2.2 temp.**
-  * **2.2.1.** *temp*
+* **2.1.** *temp*
+* **2.2.** *temp*
+
 
 </details>
 
 <details>
-<summary><strong>3. Security Requirements </strong></summary>
-
-* **2.1 temp:**
-  * **2.1.1.** *temp*
-  * **2.1.2.** *temp*
-  * **2.1.3.** *temp*
+<summary><strong>3. Security Requirements(Subject to Further Analysis) </strong></summary>
+  * **3.1** *temp*
  
-* **2.2 temp.**
-  * **2.2.1.** *temp*
-
 </details>
 
 <details>
