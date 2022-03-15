@@ -62,3 +62,18 @@ Date: 15.03.2022
 | Prepared personal weekly effort page    | 30 min   | Documentation   | here |
 |Did research about websites similar to our projects. We will talk about these websites at next meeting.| 1h |Research| [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/23)|
 </details>
+
+<details>
+<summary>
+Oğuzhan Tok
+</summary>
+
+Date: 15.03.2022
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Examining Project Paper   | 20 min    | Research   | |
+| Attending Weekly Meeting     | 1.5 h.   | Meeting   | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022) |
+| Research and documentation about security requirements | 1 h.   | Documentation and Research    | [Requirements Page](https://github.com/bounswe/bounswe2022group4/wiki/Requirements) |
+</details>
