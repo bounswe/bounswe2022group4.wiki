@@ -16,7 +16,7 @@
       </tr>
       <tr>
          <td>Trello</td>
-         <td>...</td>
+         <td>Project management and easy communication about a task in progess</td>
          <td>Any Time</td>
          <td>All Group Members</td>
       </tr>
