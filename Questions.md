@@ -8,3 +8,4 @@
 
 **5. What are the administrative powers of the doctors? Can doctors delete a comment that is from a user or can doctors ban users from the forum?**
 
+**6. What can guests ( non-registered users of the platform ) do within the application?**
