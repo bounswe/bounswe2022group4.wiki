@@ -3,6 +3,7 @@
 * Minor adjustments regarding communication tools.
 * Project description.
 * Going through the requirements in a how-to manner.
+* Questions related to the project.
 
 ## Meeting Details
 
@@ -23,26 +24,26 @@
 - [X] Oğuzhan Tok
 - [X] Sanberk Serbest
 - [X] Elif Tokluoğlu
-- [ ] Hatice Kübra Aksu
+- [X] Hatice Kübra Aksu
 - [ ] Yiğit Can Özkaya
 
 ## Discussion
 
-*  Team members met each other. 
-*  All tasks for the first week were determined and assigned. 
-*  Reviewed the first assignment. 
-
+*  Communication related issues are investigated.
+*  The requirements are inspected at a more general level .
+*  The requirements are distributed among three groups, namely user requirements, system requirements and non-functional requirements. 
+*  All tasks for the second week are determined and assigned. 
+*  Glossary is determined to be discussed next week.
 
 ## Tasks
 
 | Task | Assignees | Deadline | Reviewers | Review Deadline |
 |-|-|-|-|-|
-| Creating Personal Page | Everyone | 11.00, 08.03.2022 (GMT+3) | Miraç Batuhan Malazgirt, Erdinç Günaydın | 12.00, 10.03.2022 (GMT+3) |
-| Discovering Github Repositories | Everyone | 11.00, 08.03.2022 (GMT+3)  | Sanberk Serbest, Oğuzhan Tok | 12.00, 10.03.2022 (GMT+3) |
-| Research on VSCs, Git, and GitHub | Everyone | 11.00, 08.03.2022 (GMT+3)  | Yusuf Bayındır | 12.00, 10.03.2022 (GMT+3) |
-| Creating Page Templates | Emre Yılmaz | 11.00, 08.03.2022 (GMT+3)  | Yusuf Bayındır | 12.00, 10.03.2022 (GMT+3) |
-| Creating Git Research Page | Yusuf Bayındır, Erdinç Günaydın | 11.00, 08.03.2022 (GMT+3) | Berat Damar, Umut Deniz Şener | 12.00, 10.03.2022 (GMT+3) |
-| Communication Plan | Sanberk Serbest, Oğuzhan Tok, Berat Damar | 11.00, 08.03.2022 (GMT+3) | Elif Tokluoğlu | 12.00, 10.03.2022 (GMT+3) |
-| Creating First Template of Issue Labels |  Miraç Batuhan Malazgirt, Umut Deniz Şener, Elif Tokluoğlu | 11.00, 08.03.2022 (GMT+3) | Emre Yılmaz | 12.00, 10.03.2022 (GMT+3) |
+| User requirements | Miraç Batuhan Malazgirt, Berat Damar, Umut Deniz Şener, Elif Tokluoğlu | 09.00, 15.03.2022 (GMT+3) | Miraç Batuhan Malazgirt, Umut Deniz Şener | 12.00, 17.03.2022 (GMT+3) |
+| System requirements | Sanberk Serbest, Erdinç Günaydın, Oğuzhan Tok, Emre Yılmaz | 09.00, 15.03.2022 (GMT+3)  | Sanberk Serbest, Emre Yılmaz | 12.00, 17.03.2022 (GMT+3) |
+| Non-functional requirements| Yusuf Bayındır, Hatice Kübra Aksu | 09.00, 15.03.2022 (GMT+3)  | Erdinç Günaydın, Hatice Kübra Aksu | 12.00, 17.03.2022 (GMT+3) |
+| Questions | Everyone | 09.00, 15.03.2022 (GMT+3)  | Yusuf Bayındır, Berat Damar | 12.00, 17.03.2022 (GMT+3) |
+| Requirements page update | Miraç Batuhan Malazgirt | 09.00, 15.03.2022 (GMT+3) | Elif Tokluoğlu, Oğuzhan Tok | 12.00, 17.03.2022 (GMT+3) |
+
 
 
