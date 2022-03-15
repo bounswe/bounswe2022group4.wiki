@@ -128,7 +128,7 @@
 <details>
 <summary><strong>2.5. Notification</strong></summary>
 
-* **2.5.1.** *The system should enable/disable users and doctors to use the notification system.*
+* **2.5.1.** *The system should give users and doctors the option to enable/disable the notification system for themselves.*
 
 * **2.5.2.** *The system should send a notification to the user/doctor when new post created with followed tags.*
 
