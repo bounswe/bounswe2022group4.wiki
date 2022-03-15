@@ -1,7 +1,9 @@
 ## Glossary
 
-* **_User:_** *A person uses or interacts with the application.*
-* **_Account:_** *temp*
+* **User:_** *A person uses or interacts with the application.*
+* **Doctor:_** *Health care professionals from different specialties. *
+* **Patient:_** *An individual under certain medical care *
+
 
 ## Functional Requirements
 
@@ -171,7 +173,7 @@
 </details>
 
 <details>
-<summary><strong>3. Security Requirements</strong></summary>
+<summary><strong>3. Security Requirements </strong></summary>
 
 * **2.1 temp:**
   * **2.1.1.** *temp*
@@ -204,7 +206,7 @@
 <details>
 <summary><strong>5. Legal Requirements </strong></summary>
 
-* **5.1:** *The system should contain a comprehensive, clear and accessible privacy policy.*
+* **5.1:** *The system should contain a comprehensive, clear, and accessible privacy policy.*
   
 <!---* **5.1.1.** *temp*
   * **6.1.2.** *temp*
