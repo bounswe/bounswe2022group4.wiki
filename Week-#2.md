@@ -45,3 +45,20 @@ Date: 15.03.2022
 | Examine old repos to understand requirements more precise | 30 min   | Research   |  |
 | Research and documentation about Search, Recommendation and Notification Requirements | 1.5 h.   | Documentation and Research    | [Requirements Page](https://github.com/bounswe/bounswe2022group4/wiki/Requirements) |
 </details>
+
+<details>
+<summary>
+Berat Damar
+</summary>
+
+Date: 15.03.2022
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Studied on project description and researching what we can do on the project   | 1h 15min     | Research  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/23)|
+| Attended weekly meeting    | 1h 20min   | Meeting   | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022)|
+| Determined communication requirements of the project and listed some questions related to communication between users    | 1h   | Research and Documentation   | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/21)|
+| Prepared personal weekly effort page    | 30 min   | Documentation   | here |
+|Did research about websites similar to our projects. We will talk about these websites at next meeting.| 1h |Research| [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/23)|
+</details>
