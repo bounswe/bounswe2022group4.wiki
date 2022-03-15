@@ -21,16 +21,16 @@
 
 * **1.1.1.1. Sign Up**
 
-  * *Users should use their official name, surname and date of birth.*
-  * *Users should share identity information for verification.*
-  * *Users should register with their email accounts and phone numbers.*
-  * *Verification codes should be sent to the email accounts and phone numbers.*
-  * *Users should set secure password.* 
+  * **1.1.1.1.1** *Users should use their official name, surname and date of birth.*
+  * **1.1.1.1.2** *Users should share identity information for verification.*
+  * **1.1.1.1.3** *Users should register with their email accounts and phone numbers.*
+  * **1.1.1.1.4** *Verification codes should be sent to the email accounts and phone numbers.*
+  * **1.1.1.1.5** *Users should set secure password.* 
 
 * **1.1.1.2. Sign In**
 
-  * *Users should use their phone numbers and passwords to sign in to application.*
-  * *Users should be able to reset their passwords when they forgot.*
+  * **1.1.1.2.1** *Users should use their phone numbers and passwords to sign in to application.*
+  * **1.1.1.2.1** *Users should be able to reset their passwords when they forgot.*
 
 </details>
 
