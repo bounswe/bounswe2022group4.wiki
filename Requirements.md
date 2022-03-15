@@ -1,8 +1,8 @@
 ## Glossary
 
-* **User:_** *A person uses or interacts with the application.*
-* **Doctor:_** *Health care professionals from different specialties. *
-* **Patient:_** *An individual under certain medical care *
+* **User:** *A person who uses or interacts with the application.*
+* **Doctor:** *Health care professionals from different specialties. *
+* **Patient:** *An individual under certain medical care *
 
 
 ## Functional Requirements
