@@ -128,9 +128,14 @@
 <details>
 <summary><strong>2.5. Notification</strong></summary>
 
-* **2.5.1.** *temp*
+* **2.5.1.** *The system should enable/disable users and doctors to use the notification system.*
 
-* **2.5.2.** *temp*
+* **2.5.2.** *The system should send a notification to the user/doctor when new post created with followed tags.*
+
+* **2.5.2.** *The system should have a notification settings about created, replied and followed posts.*
+  * **2.5.2.1.** *Notification settings should include notify only a doctor replied and notify when any person replied conditions.*
+  * **2.5.2.2.** *Notification settings should have a option about stop getting notifications from that post*
+
 
 </details>
 </ul>
