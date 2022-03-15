@@ -145,7 +145,7 @@
 <ul>
 
 <details>
-<summary><strong>1. Performance / Reliability</strong></summary>
+<summary><strong>1. Reliability Requirements </strong></summary>
 
 * **1.1 The system shall have a Web application that supports:**
   * **1.1.1.** Chrome ...
@@ -158,7 +158,20 @@
 </details>
 
 <details>
-<summary><strong>2. Accessibility / Availability</strong></summary>
+<summary><strong>2. Accessibility Requirements </strong></summary>
+
+* **2.1:*The system shall be compliant with Web Content Accessibility Guidelines proposed by W3C.*
+  * **2.1.1.** *temp*
+  * **2.1.2.** *temp*
+  * **2.1.3.** *temp*
+ 
+* **2.2 temp.**
+  * **2.2.1.** *temp*
+
+</details>
+
+<details>
+<summary><strong>3. Security Requirements</strong></summary>
 
 * **2.1 temp:**
   * **2.1.1.** *temp*
@@ -171,54 +184,35 @@
 </details>
 
 <details>
-<summary><strong>3. Privacy</strong></summary>
+<summary><strong>4. Standards</strong></summary>
 
-* **2.1 temp:**
+* **4.1.** *The annotations should be compliant with the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/)*
+
+<!---
+
   * **2.1.1.** *temp*
   * **2.1.2.** *temp*
   * **2.1.3.** *temp*
- 
-* **2.2 temp.**
+ * **2.2 temp.**
   * **2.2.1.** *temp*
+
+-->
+
 
 </details>
 
 <details>
-<summary><strong>4. Security</strong></summary>
+<summary><strong>5. Legal Requirements </strong></summary>
 
-* **2.1 temp:**
-  * **2.1.1.** *temp*
-  * **2.1.2.** *temp*
-  * **2.1.3.** *temp*
- 
-* **2.2 temp.**
-  * **2.2.1.** *temp*
+* **5.1:** *The system should contain a comprehensive, clear and accessible privacy policy.*
+  
+<!---* **5.1.1.** *temp*
+  * **6.1.2.** *temp*
+  * **6.1.3.** *temp*
+* **6.2 temp.**
+  * **6.2.1.** *temp*
+ -->
 
-</details>
-
-<details>
-<summary><strong>5. Standards</strong></summary>
-
-* **2.1 temp:**
-  * **2.1.1.** *temp*
-  * **2.1.2.** *temp*
-  * **2.1.3.** *temp*
- 
-* **2.2 temp.**
-  * **2.2.1.** *temp*
-
-</details>
-
-<details>
-<summary><strong>6. Legal / Ethical</strong></summary>
-
-* **2.1 temp:**
-  * **2.1.1.** *temp*
-  * **2.1.2.** *temp*
-  * **2.1.3.** *temp*
- 
-* **2.2 temp.**
-  * **2.2.1.** *temp*
 
 </details>
 
