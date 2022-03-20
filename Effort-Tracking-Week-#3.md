@@ -23,7 +23,7 @@ Date: 21.03.2022
 
 | Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
-| Preparing Weekly Notes #3 Page  | 1.5 hours     | Documentation  | [https://github.com/bounswe/bounswe2022group4/issues/32](Related Issue) |
+| Preparing Weekly Notes #3 Page  | 1.5 hours     | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/32) |
 | writehere     | writehere    | writehere   | writehere|
 
 </details>
