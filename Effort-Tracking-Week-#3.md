@@ -10,5 +10,5 @@ Date: 15.03.2022
 | ----------- | ----------- | ----------- | ----------- |
 | Weekly Meeting     | 1h30min   | Meeting   | [Meeting Notes]  |
 | Some Contributions to *Glossary* section of [Requirements](https://github.com/bounswe/bounswe2022group4/wiki/Requirements)| 25min   | Documentation    |      -       |
-| Editing the sidebar | 20min   | Wiki Design    |   [related issue]   (https://github.com/bounswe/bounswe2022group4/issues/2) |
+| Editing the sidebar | 20min   | Wiki Design    |   [related issue](https://github.com/bounswe/bounswe2022group4/issues/2) |
 </details>
