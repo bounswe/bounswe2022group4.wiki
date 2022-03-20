@@ -3,7 +3,12 @@
 * **User:** *A person who uses or interacts with the application.*
 * **Doctor:** *Health care professionals from different specialties.*
 * **Patient:** *An individual under certain medical care.*
+* **Disease:** *A pathological process, deviation from a biological norm.*
+* **Illness:** *A feeling or an experience of unhealth which is entirely personal, interior to the person of the patient (No disease can be found.).*
+* **Symptom:** *Any indication of disease perceived by the patient.*
+* **Drug:** *Any substance, other than food, used in the prevention, diagnosis, alleviation, treatment, or cure of disease.*
 * **KVKK:** *The Law on the Protection of Personal Data No. 6698 in Turkey*
+illnesses, symptoms, and drugs
 
 ## Functional Requirements
 
