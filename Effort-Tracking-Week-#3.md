@@ -8,6 +8,6 @@ Date: 15.03.2022
 
 | Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
-| Weekly Meeting     | 1h30min   | Meeting   | [Meeting Notes](*) |
-| Research on nonfunctional requirements ([Requirements](https://github.com/bounswe/bounswe2022group4/wiki/Requirements)) | 1h30min   | Documentation and Research    | [*related issue*](https://github.com/bounswe/bounswe2022group4/issues/31)|
+| Weekly Meeting     | 1h30min   | Meeting   | [Meeting Notes]  |
+| Some editing on Wiki  | 15min   |    -      | -             |
 </details>
