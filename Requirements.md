@@ -7,7 +7,7 @@
 * **Illness:** *A feeling or an experience of unhealth which is entirely personal, interior to the person of the patient (No disease can be found.).*
 * **Symptom:** *Any indication of disease perceived by the patient.*
 * **Drug:** *Any substance, other than food, used in the prevention, diagnosis, alleviation, treatment, or cure of disease.*
-* **Identity Authentication:** *The ability to prove that a user who that person claims to be.*
+* **Authentication:** *The ability to prove that a user is who that person claims to be.*
 * **KVKK:** *The Law on the Protection of Personal Data No. 6698 in Turkey*
 
 
