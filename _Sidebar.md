@@ -6,7 +6,8 @@
 ## Project
 * [Requirements](https://github.com/bounswe/bounswe2022group4/wiki/Requirements)
 * [Questions](https://github.com/bounswe/bounswe2022group4/wiki/Questions)
-
+* [User Scenarios](https://github.com/bounswe/bounswe2022group4/wiki/User-Scenarios)
+* [Mockups](https://github.com/bounswe/bounswe2022group4/wiki/Mockups)
 
 ## Research
 
