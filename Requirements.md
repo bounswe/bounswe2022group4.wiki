@@ -3,7 +3,7 @@
 * **User:** *A person who uses or interacts with the application.*
 * **Doctor:** *Health care professionals from different specialties.*
 * **Patient:** *An individual under certain medical care.*
-
+* **KVKK:** *The Law on the Protection of Personal Data No. 6698 in Turkey*
 
 ## Functional Requirements
 
