@@ -45,8 +45,8 @@
 | Preparing Scenario and Mock-up for Doctor Role | | Wednesday, 23 March 2022, 12:00 AM | YİĞİT CAN ÖZKAYA | Friday, 25 March 2022, 12:00 AM |
 | Preparing Scenario and Mock-up for regular User Role | | Wednesday, 23 March 2022, 12:00 AM| UMUT DENİZ ŞENER | Friday, 25 March 2022, 12:00 AM |
 | Preparing Drawing for Mockups and Researching Related Tools | HATİCE KÜBRA AKSU, ABDURRAHMAN EMRE YILMAZ | Wednesday, 23 March 2022, 12:00 AM |  YUSUF BAYINDIR | Friday, 25 March 2022, 12:00 AM |
-| Improving Glossary | Everyone | Wednesday, 23 March 2022, 12:00 AM | HATİCE KÜBRA AKSU, ABDURRAHMAN EMRE YILMAZ | Friday, 25 March 2022, 12:00 AM |
-| Improving their assigned requirements sections | Everyone | Wednesday, 23 March 2022, 12:00 AM | [Week #2 Reviewers](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022) | Friday, 25 March 2022, 12:00 AM |
+| Improving Glossary | EVERYONE | Wednesday, 23 March 2022, 12:00 AM | HATİCE KÜBRA AKSU, ABDURRAHMAN EMRE YILMAZ | Friday, 25 March 2022, 12:00 AM |
+| Improving their assigned requirements sections | EVERYONE | Wednesday, 23 March 2022, 12:00 AM | [Week #2 Reviewers](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022) | Friday, 25 March 2022, 12:00 AM |
 | Improving wiki sidebar appearance | BERAT DAMAR | Friday, 1 April 2022, 12:00 AM | MİRAÇ BATUHAN MALAZGİRT, SANBERK SERBEST, OĞUZHAN TOK | Sunday, 3 April 2022, 12:00 AM |
 
 
