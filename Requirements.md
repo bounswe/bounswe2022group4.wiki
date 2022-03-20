@@ -8,6 +8,7 @@
 * **Symptom:** *Any indication of disease perceived by the patient.*
 * **Drug:** *Any substance, other than food, used in the prevention, diagnosis, alleviation, treatment, or cure of disease.*
 * **Authentication:** *The ability to prove that a user is who that person claims to be.*
+* **Forum:** *A medium of open discussion or expression of ideas.*
 * **KVKK:** *The Law on the Protection of Personal Data No. 6698 in Turkey*
 
 
