@@ -38,5 +38,6 @@
 
 ## Effort Tracking
 
-* [Week 1](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-1)
-* [Week 2](https://github.com/bounswe/bounswe2022group4/wiki/Week-%232)
+* [Week 1](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%231)
+* [Week 2](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%232)
+* [Week 3](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%233)
