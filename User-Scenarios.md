@@ -61,4 +61,6 @@
 
 <img src="https://cdn.pixabay.com/photo/2021/02/09/06/44/doctor-5997500_1280.jpg" width="550" height="400">
 
-
+***
+* **Age:** 30
+* **Job:** Medical Doctor / Orthopedist
