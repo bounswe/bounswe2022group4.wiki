@@ -101,4 +101,8 @@
 
 * He has created his profile with necessary information that is public to the other users (age, area of expertise, schools etc.).
 
+### Goals
 
+* Hagen would like to examine the comments made by his colleagues in the field of orthopedics.
+
+* He also wants to communicate with patients and comment on their posts about their problems.
