@@ -59,6 +59,6 @@
 
 ### SCENARIO III - , Hagen Loris
 
-<img src="https://cdn.pixabay.com/photo/2021/02/09/06/46/doctor-5997514_1280.jpg">
+<img src="https://cdn.pixabay.com/photo/2021/02/09/06/46/doctor-5997514_1280.jpg" width="550" height="550">
 
 
