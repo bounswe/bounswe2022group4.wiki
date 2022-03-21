@@ -42,8 +42,8 @@
 | Task | Assignees | Deadline | Reviewers | Review Deadline |
 |-|-|-|-|-|
 | Preparing Scenario and Mock-up for Admin Role | Miraç Batuhan Malazgirt, Sanberk Serbest, Oğuzhan Tok | Wednesday, 23 March 2022, 12:00 AM | Erdinç Günaydın | Friday, 25 March 2022, 12:00 AM  |
-| Preparing Scenario and Mock-up for Doctor Role | | Wednesday, 23 March 2022, 12:00 AM | Yiğit Can Özkaya | Friday, 25 March 2022, 12:00 AM |
-| Preparing Scenario and Mock-up for regular User Role | | Wednesday, 23 March 2022, 12:00 AM| Umut Deniz Şener| Friday, 25 March 2022, 12:00 AM |
+| Preparing Scenario and Mock-up for Doctor Role | Umut Deniz Şener, Erdinç Günaydın, Yiğit Can Özkaya| Wednesday, 23 March 2022, 12:00 AM | Yiğit Can Özkaya | Friday, 25 March 2022, 12:00 AM |
+| Preparing Scenario and Mock-up for regular User Role | Yusuf Bayındır, Berat Damar, Elif Tokluoğlu | Wednesday, 23 March 2022, 12:00 AM| Umut Deniz Şener| Friday, 25 March 2022, 12:00 AM |
 | Preparing Drawing for Mockups and Researching Related Tools | Hatice Kübra Aksu, Abdurrahman Emre Yılmaz | Wednesday, 23 March 2022, 12:00 AM |  Yusuf Bayındır | Friday, 25 March 2022, 12:00 AM |
 | Improving Glossary | Everyone | Wednesday, 23 March 2022, 12:00 AM | Hatice Kübra Aksu, Abdurrahman Emre Yılmaz | Friday, 25 March 2022, 12:00 AM |
 | Improving their assigned requirements sections | Everyone | Wednesday, 23 March 2022, 12:00 AM | [Week #2 Reviewers](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022) | Friday, 25 March 2022, 12:00 AM |
