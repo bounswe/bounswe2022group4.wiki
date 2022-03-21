@@ -7,7 +7,7 @@
 
 <details>
 <summary>
-Admin Scenario and Mockup
+Admin Scenario
 </summary>
 
 
@@ -44,8 +44,5 @@ Admin Scenario and Mockup
 # Acceptance criteria:
 1.3.1. Admins shall be able to monitor content and respond to the user-reported inappropriate posts.
 
-# Mockup:
-
-!! MOCKUP HERE !!
 
 </details>
