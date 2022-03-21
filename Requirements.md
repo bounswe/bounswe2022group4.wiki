@@ -71,7 +71,7 @@
 
   * **1.3.1.** *Admins shall be able to monitor content and respond to the user-reported inappropriate posts.*
   * **1.3.2.** *Admins shall be able to ban users from the system.*
-
+  * **1.3.3.** *Admins shall be able to remove a post from the system.*
 
 </details>
 </ul>
@@ -141,10 +141,11 @@
 
 * **2.5.2.** *The system should send a notification to the user/doctor when new post created with followed tags.*
 
-* **2.5.2.** *The system should have a notification settings about created, replied and followed posts.*
-  * **2.5.2.1.** *Notification settings should include notify only a doctor replied and notify when any person replied conditions.*
-  * **2.5.2.2.** *Notification settings should have a option about stop getting notifications from that post*
+* **2.5.3.** *The system should have a notification settings about created, replied and followed posts.*
+  * **2.5.3.1.** *Notification settings should include notify only a doctor replied and notify when any person replied conditions.*
+  * **2.5.3.2.** *Notification settings should have a option about stop getting notifications from that post*
 
+* **2.5.4.** *The system shall send a notification when a user reports an inappropriate post*
 
 </details>
 </ul>
