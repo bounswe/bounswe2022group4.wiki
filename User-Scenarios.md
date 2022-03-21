@@ -4,16 +4,16 @@
 
 ***
 
-
-<details>
-<summary>
-Admin Scenario
-</summary>
+### SCENARIO II - Removing an Inappropriate Content(Admin Scenario), Henry David
 
 
-![](https://i.ibb.co/KqKnQT8/Avatar-14c453312382f4e0d349c81c30ab0938.jpg)
 
-* **Name:** Henry David
+
+<img src="https://i.ibb.co/KqKnQT8/Avatar-14c453312382f4e0d349c81c30ab0938.jpg" width="450" height="250">
+
+***
+
+
 * **Age:** 40
 * **Job:** Software developer
 
@@ -45,4 +45,3 @@ Admin Scenario
 1.3.1. Admins shall be able to monitor content and respond to the user-reported inappropriate posts.
 
 
-</details>
