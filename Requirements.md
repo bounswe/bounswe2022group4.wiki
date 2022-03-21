@@ -44,17 +44,28 @@
 <details>
 <summary><strong>1.1.2. Communication / Messaging</strong></summary>
 
-* **1.2.2.1. Forum**
+* **1.1.2.1 Forum**
 
-  * **1.2.1.1** *A User shall be able to post text, images, and videos related to medical issues*
-  * **1.2.1.2** *A User shall be able to comment other users post and discuss with each other*
-  * **1.2.1.3** *A User shall be able to ask questions to doctors publicly*
-  * **1.2.1.4** *A User shall be able to share location in their post*
-  * **1.2.1.5** *A User shall be able to provide semantic tags*
+  * **1.1.2.1.1** *A User shall be able to post text, images, and videos related to medical issues.*
+  * **1.1.2.1.2** *A User shall be able to comment other users post and discuss with each other.*
+  * **1.1.2.1.3** *A User shall be able to ask questions to doctors publicly.*
+  * **1.1.2.1.4** *A User shall be able to share location in their post.*
+  * **1.1.2.1.5** *A User shall be able to read a post shared by another user.*
+  * **1.1.2.1.6** *A User should be able to rate a comment out of 10.*
+  * **1.1.2.1.7** *A User should be able to edit their posts.*
+  * **1.1.2.1.7** *A User should be able to delete their posts.*
+  * **1.1.2.1.8** *A User should be able to edit their comments.*
+  * **1.1.2.1.9** *A User should be able to delete their comments.*
 
-* **1.2.2.2. Chatting**
+* **1.1.2.2 Chatting?**
 
-  * **1.2.2.1** *A User shall be able to communicate with other users*
+  * **1.1.2.2.1** *A User should be able to communicate with other users*
+
+* **1.1.2.3 Chat Bot**
+  
+  * **1.1.2.3.1** *A User shall be able to ask a question to the chatbot at any time.*
+  * **1.1.2.3.2** *A User shall be able to ask pre-determined questions suggested by chat bot.*
+
 
 
 </details>
