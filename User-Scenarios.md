@@ -46,7 +46,7 @@
 # Acceptance criteria:
 * 1.3.1. Admins shall be able to monitor content and respond to the user-reported inappropriate posts.
 * 1.3.3. Admins shall be able to remove a post from the system.
-
+* 2.5.4. The system shall send a notification when a user reports an inappropriate post
 
 
 
