@@ -36,6 +36,8 @@
   * [Contributor Page Template](https://github.com/bounswe/bounswe2022group4/wiki/Contributor-Page)
   * [Meeting Notes Template](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-Notes)
   * [Personal Effort Template](https://github.com/bounswe/bounswe2022group4/wiki/Personal-Effort)
+  * [User Scenarios Template](https://github.com/bounswe/bounswe2022group4/wiki/User-Scenarios-Template)
+
 
 ## Effort Tracking
 
