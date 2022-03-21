@@ -94,3 +94,19 @@ Date: 15.03.2022
 | Weekly Meeting     | 1h30min   | Meeting   | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022) |
 | Research on nonfunctional requirements ([Requirements](https://github.com/bounswe/bounswe2022group4/wiki/Requirements)) | 1h30min   | Documentation and Research    | [*related issue*](https://github.com/bounswe/bounswe2022group4/issues/31)|
 </details>
+
+<details>
+<summary>
+Umut Deniz Şener
+</summary>
+
+Date: 15.03.2022
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Reading Project Description, Make Research For Requirements and Listing Authentication Requirements for User Requirements  | 2 h    | Research and Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/22)|
+| Attending Weekly Meeting     | 1.5 h   | Meeting   | [Related Issue](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022) |
+| Adding Some Questions   | 30 min.   | Research and Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/wiki/Questions) |
+| Preparing Weekly Effort Page    | 15 min.   | Documentation  |  |
+</details>
