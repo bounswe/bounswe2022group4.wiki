@@ -17,7 +17,7 @@
 2. He is logged in to the applcation with admin priviliges.
 3. He can access all additional features of the application, which are not open to non-admin users.
 
-
+### SCENARIO II - , Gözde Öztürkoğlu
 
 <img src="https://i.ibb.co/KqKnQT8/Avatar-14c453312382f4e0d349c81c30ab0938.jpg" width="450" height="250">
 
