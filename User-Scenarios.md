@@ -6,8 +6,16 @@
 * **Age:** 36
 * **Job:** Human Resources Specialist
 
-### SCENARIO II - Removing an Inappropriate Content (Admin Scenario), Henry David
+# History:
+* Gözde has been working as a human resources specialist for 12 years in the industry. 
+* She has a remarkably high emotional intelligence, which makes her successful in her professional career.
+* She loves traveling to new places, exploring new tastes from different food cultures and trying them on her own, and night walks with her friends.
+* However, there is something she wants to change in her lifestyle. In contrast to 
 
+# Pre-conditions:
+1. Henry is an admin of the application.
+2. He is logged in to the applcation with admin priviliges.
+3. He can access all additional features of the application, which are not open to non-admin users.
 
 
 
