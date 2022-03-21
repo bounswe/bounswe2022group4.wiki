@@ -99,4 +99,6 @@
 
 * He is able to sign in to the system and can comment on the discussions.
 
+* He has created his profile with necessary information that is public to the other users (age, area of expertise, schools etc.).
+
 
