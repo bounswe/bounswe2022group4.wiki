@@ -34,3 +34,23 @@ Date: 21.03.2022
 | Preparing Weekly Effort Page | 10 min. | Documentation | |
 
 </details>
+
+
+<details>
+<summary>
+Berat Damar
+</summary>
+
+Date: 21.03.2022
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Attended weekly meeting  | 1 h     | Meeting  | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%233---19.03.2022) |
+| Researched scenario examples from old repositories and mock-up samples.     | 1 h.    | Research | Link|
+| Attended subgroup meeting, discussed our scenario examples and then report that scenario(detailed explanation in the related issue)  | 1.5 h.     | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/34) |
+| Improved communication part(1.1.2) of the requirement page | 1 h.     | Documentation  |[Related Issue](https://github.com/bounswe/bounswe2022group4/issues/38)  |
+| Researched some sidebar templates that is more readable than current wiki sidebar(not completed)| 20 min. | Research | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/35) |
+| Prepared weekly effort page | 10 min. | Documentation | |
+
+</details>
