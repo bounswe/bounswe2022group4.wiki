@@ -1,44 +1,5 @@
-<details>
-<summary>
-Admin Scenario and Mockup
-</summary>
+### SCENARIO I - Sharing An Experience of Physical Discomfort, Gözde Öztürkoğlu
 
+<img src="https://hr.ucdavis.edu/sites/g/files/dgvnsk8016/files/styles/sf_landscape_16x9/public/images/marketing_highlight_horizontal/business-woman-working_925x.jpg?h=ad993f14&itok=36mAbvu-" width="900" height="450">
 
-![](https://i.ibb.co/KqKnQT8/Avatar-14c453312382f4e0d349c81c30ab0938.jpg)
-
-* **Name:** Henry David
-* **Age:** 40
-* **Job:** Software developer
-
-# History:
-* Henry has been working as a software developer for 10 years. 
-* He lost one of his close friends due to a rare disease, which led him to devote himself for healthcare related projects. 
-* As an admin, he aims to prevent propagation of misleading information and provide users a safe medical experience sharing platform.
-
-# Pre-conditions:
-1. Henry is an admin of the application.
-2. He is logged in to the applcation with admin priviliges.
-3. He can access all additional features of the application, which are not open to non-admin users.
-
-# Goals:
-1. He wants to remove an inappropriate content posted by a user.
-2. He wants send a message to the user, who posted the content, explaining why the content is not appropriate and removed.
-
-# Action List:
-1. Henry clicks on the notifications button located in the upper-right section of the homepage.
-2. Henry enters the notifications box and checks if any inappropriate content reported by a user exists.
-3. He sees one report and clicks the relevant link, directing to the reported post.
-4. He concludes that the post is inappropriate and shall be removed.
-5. He clicks on the "more" items located in the upper-right section of the post and selects "Remove post".
-6. A pop-up window is opened asking the message to be sent to the post-owner.
-7. Henry types the reasons why the content is inappropriate and shall be removed.
-8. He clicks the "confirm" button.
-
-# Acceptance criteria:
-1.3.1. Admins shall be able to monitor content and respond to the user-reported inappropriate posts.
-
-# Mockup:
-
-!! MOCKUP HERE !!
-
-</details>
+***
