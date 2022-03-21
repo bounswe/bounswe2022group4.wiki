@@ -89,7 +89,7 @@
 * He is not well known among patients as he has just graduated.
 * He has many relatives who communicate over the phone to consult in the field of orthopedics and most of his advices has worked for his relatives.
 * He realized that he can help patients and become known among patients via online platforms.
-* He decided to register our medical application.
+* He decided to register to our medical application.
 
 ### Pre-conditions
 
