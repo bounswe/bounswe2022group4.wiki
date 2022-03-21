@@ -66,7 +66,7 @@ Date: 21.03.2022
 | Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
 | Attended weekly meeting  | 1 h     | Meeting  | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%233---19.03.2022) |
-| Attended subgroup meeting, discussed our scenario examples and then report that scenario | 1.5 h.     | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/34) |
+| Attended subgroup meeting, discussed our scenario examples and then report that scenario | 1.5 h.     | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/36) |
 | Prepared weekly effort page | 10 min. | Documentation | |
 
 </details>
