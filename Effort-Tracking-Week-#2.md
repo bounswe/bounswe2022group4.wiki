@@ -106,7 +106,7 @@ Date: 15.03.2022
 | Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
 | Reading Project Description, Make Research For Requirements and Listing Authentication Requirements for User Requirements  | 2 h    | Research and Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/22)|
-| Attending Weekly Meeting     | 1.5 h   | Meeting   | [Related Issue](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022) |
+| Attending Weekly Meeting     | 1.5 h   | Meeting   | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022) |
 | Adding Some Questions   | 30 min.   | Research and Documentation  | [Question Page](https://github.com/bounswe/bounswe2022group4/wiki/Questions) |
 | Preparing Weekly Effort Page    | 15 min.   | Documentation  |  |
 </details>
