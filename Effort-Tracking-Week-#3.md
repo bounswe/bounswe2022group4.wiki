@@ -24,6 +24,10 @@ Date: 21.03.2022
 | Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
 | Preparing Weekly Notes #3 Page  | 1.5 hours     | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/32) |
-| writehere     | writehere    | writehere   | writehere|
+| Attending Weekly Meeting     | 1 h.    | Meeting   | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%233---19.03.2022)|
+| Attending subgroup meeting, preparing the details of the admin scenario, and opening related issues about it | 1.5 h.     | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/36) |
+| Preparing user scenarios template and filling details of the admin scenario into that template. | 1.5 h.     | Documentation  | [Scenario II](https://github.com/bounswe/bounswe2022group4/wiki/User-Scenarios) - [Template Related Issue](https://github.com/bounswe/bounswe2022group4/issues/37) |
+| Adding More Requirements | 10 min. | Documentation | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/24) |
+| ----------- | ----------- | ----------- | ----------- |
 
 </details>
