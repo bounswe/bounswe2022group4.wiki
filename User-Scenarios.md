@@ -1,8 +1,10 @@
 ### SCENARIO I - Sharing An Experience of Physical Discomfort, Gözde Öztürkoğlu
 
-<img src="https://hr.ucdavis.edu/sites/g/files/dgvnsk8016/files/styles/sf_landscape_16x9/public/images/marketing_highlight_horizontal/business-woman-working_925x.jpg?h=ad993f14&itok=36mAbvu-" width="900" height="450">
+<img src="https://hr.ucdavis.edu/sites/g/files/dgvnsk8016/files/styles/sf_landscape_16x9/public/images/marketing_highlight_horizontal/business-woman-working_925x.jpg?h=ad993f14&itok=36mAbvu-" width="600" height="350">
 
 ***
+* **Age:** 36
+* **Job:** Human Resources Specialist
 
 ### SCENARIO II - Removing an Inappropriate Content(Admin Scenario), Henry David
 
