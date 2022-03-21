@@ -72,7 +72,7 @@
   * **1.3.1.** *Admins shall be able to monitor content and respond to the user-reported inappropriate posts.*
   * **1.3.2.** *Admins shall be able to ban users from the system.*
   * **1.3.3.** *Admins shall be able to remove a post from the system.*
-
+       * **1.3.3.1** *Admins shall be able to send a message about the reason for removal to the user in message removing functionality.*
 </details>
 </ul>
 
