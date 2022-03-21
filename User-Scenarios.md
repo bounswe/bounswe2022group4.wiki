@@ -1,4 +1,4 @@
-### SCENARIO I - Sharing An Experience of Physical Discomfort, Gözde Öztürkoğlu
+### SCENARIO I - Sharing An Experience of Physical Discomfort, Sarah Debons
 
 <img src="https://hr.ucdavis.edu/sites/g/files/dgvnsk8016/files/styles/sf_landscape_16x9/public/images/marketing_highlight_horizontal/business-woman-working_925x.jpg?h=ad993f14&itok=36mAbvu-" width="600" height="350">
 
@@ -7,7 +7,7 @@
 * **Job:** Human Resources Specialist
 
 # History
-* Gözde has been working as a human resources specialist for 12 years in the industry. 
+* Sarah has been working as a human resources specialist for 12 years in the industry. 
 * She has a remarkably high emotional intelligence, which makes her successful in her professional career.
 * She loves traveling to new places, exploring new tastes from different food cultures and trying them on her own, and night walks with her friends.
 * However, there is something she wants to change in her lifestyle. In contrast to her ambitiousness in her professional career, she's been extremely lazy when it comes to exercising. That's why she decides to start playing tennis. After enjoying her first week on tennis, she starts feeling a sharp pain in her elbow. 
@@ -18,7 +18,7 @@
 *  She is on the homepage of the application.
 
 # Goals
-* Gözde wants to learn possible reasons for elbow pain and how to relieve it.
+* Sarah wants to learn possible reasons for elbow pain and how to relieve it.
 
 # Action List
 1. She clicks on the search box located in the upper-left section of the homepage.
