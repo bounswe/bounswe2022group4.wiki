@@ -6,16 +6,34 @@
 * **Age:** 36
 * **Job:** Human Resources Specialist
 
-# History:
+# History
 * Gözde has been working as a human resources specialist for 12 years in the industry. 
 * She has a remarkably high emotional intelligence, which makes her successful in her professional career.
 * She loves traveling to new places, exploring new tastes from different food cultures and trying them on her own, and night walks with her friends.
-* However, there is something she wants to change in her lifestyle. In contrast to her ambitiousness in her professional career, she's been extremely lazy when it comes to exercising. That's why she decided to start playing tennis.
+* However, there is something she wants to change in her lifestyle. In contrast to her ambitiousness in her professional career, she's been extremely lazy when it comes to exercising. That's why she decides to start playing tennis. After enjoying her first week on tennis, she starts feeling a sharp pain in her elbow. 
 
-# Pre-conditions:
-1. She is logged in to the application.
-2. He is logged in to the applcation with admin priviliges.
-3. He can access all additional features of the application, which are not open to non-admin users.
+# Pre-conditions
+*  She is registered to the application.
+*  She is logged in to the application.
+*  She is on the homepage of the application.
+
+# Goals
+* Gözde wants to learn possible reasons for elbow pain and how to relieve it.
+
+# Action List
+1. She clicks on the search box located in the upper-left section of the homepage.
+2. She types "elbow pain" on the search box.
+3. She clicks on the top result of those listed given the text prompt.
+4. She starts reading the post and encounters a comment shared by an orthopaedist.
+5. She rates the comment. 
+
+# Acceptance Criteria
+* 2.1.1. The system should accept a list of keywords and return a list of posts whose header, semantic tags or descriptions contain any of the given keywords.
+
+
+
+
+
 
 ### SCENARIO II - Removing an Inappropriate Content, Henry David
 
