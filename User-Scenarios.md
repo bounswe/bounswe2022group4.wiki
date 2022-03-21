@@ -59,7 +59,7 @@
 
 ### SCENARIO III - Helping the patients and be famous, Hagen Loris
 
-<img src="https://cdn.pixabay.com/photo/2021/02/09/06/44/doctor-5997500_1280.jpg" width="5184" height="3456">
+<img src="https://cdn.pixabay.com/photo/2021/02/09/06/44/doctor-5997500_1280.jpg">
 
 ***
 * **Age:** 30
