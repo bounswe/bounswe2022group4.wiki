@@ -27,7 +27,7 @@
 - [X] Hatice Kübra Aksu
 - [X] Yiğit Can Özkaya
 
-## Notes/Highlights
+## Discussion
 
 * Weekly meeting date and hour issues were resolved. 
 * Every Thursday 18.00 - 20.00 PM is determined as the weekly meeting date.
