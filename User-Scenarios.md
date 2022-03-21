@@ -6,7 +6,7 @@
 * **Age:** 36
 * **Job:** Human Resources Specialist
 
-### SCENARIO II - Removing an Inappropriate Content(Admin Scenario), Henry David
+### SCENARIO II - Removing an Inappropriate Content (Admin Scenario), Henry David
 
 
 
