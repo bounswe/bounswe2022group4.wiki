@@ -69,13 +69,13 @@
 7. Henry types the reasons why the content is inappropriate and shall be removed.
 8. He clicks the "confirm" button.
 
-### Acceptance criteria:
+### Acceptance Criteria
 * 1.3.1. Admins shall be able to monitor content and respond to the user-reported inappropriate posts.
 * 1.3.3. Admins shall be able to remove a post from the system.
 * 2.5.4. The system shall send a notification when a user reports an inappropriate post.
 * 1.3.3.1 Admins shall be able to send a message about the reason for removal to the user in message removing functionality.
 
-### SCENARIO III - Helping the patients and be famous, Hagen Loris
+## SCENARIO III - Helping the patients and be famous, Hagen Loris
 
 <img src="https://cdn.pixabay.com/photo/2021/02/09/06/44/doctor-5997500_1280.jpg" height= "427" width= "640">
 
@@ -83,7 +83,7 @@
 * **Age:** 30
 * **Job:** Medical Doctor / Orthopedist
 
-# History:
+### History:
 
 * Hagen is a doctor who has just graduated from his PhD in orthopedics.
 * He is not well known among patients as he has just graduated.
