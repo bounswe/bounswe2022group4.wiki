@@ -57,5 +57,8 @@
 * 2.5.4. The system shall send a notification when a user reports an inappropriate post.
 * 1.3.3.1 Admins shall be able to send a message about the reason for removal to the user in message removing functionality.
 
+### SCENARIO III - , Hagen Loris
+
+<img src="https://cdn.pixabay.com/photo/2021/02/09/06/46/doctor-5997514_1280.jpg" width="600" height="350">
 
 
