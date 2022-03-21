@@ -13,7 +13,7 @@
 * However, there is something she wants to change in her lifestyle. In contrast to her ambitiousness in her professional career, she's been extremely lazy when it comes to exercising. That's why she decided to start playing tennis.
 
 # Pre-conditions:
-1. Henry is an admin of the application.
+1. She is logged in to the application.
 2. He is logged in to the applcation with admin priviliges.
 3. He can access all additional features of the application, which are not open to non-admin users.
 
