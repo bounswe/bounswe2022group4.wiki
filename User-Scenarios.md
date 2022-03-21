@@ -83,12 +83,20 @@
 * **Age:** 30
 * **Job:** Medical Doctor / Orthopedist
 
-### History:
+### History
 
 * Hagen is a doctor who has just graduated from his PhD in orthopedics.
 * He is not well known among patients as he has just graduated.
 * He has many relatives who communicate over the phone to consult in the field of orthopedics and most of his advices has worked for his relatives.
 * He realized that he can help patients and become known among patients via online platforms.
 * He decided to register our medical application.
+
+### Pre-conditions
+
+* Hagen has signed up to the application with his identity and doctor's licence
+
+* His identity and doctor's license are verified in the system.
+
+* He is able to sign in to the system and can comment on the discussions.
 
 
