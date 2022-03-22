@@ -112,7 +112,7 @@
 
 ### Action List
 
-1. Hagen clicks the explore button located in the bottom-center section of the homepage.
+1. Hagen clicks the home button located in the bottom-left section of the homepage.
 2. He slides the screen and browses through the titles and tags of the posts.
 3. He sees a post which has a tag about not commented from a doctor yet.
 4. He clicks the relevant post.
