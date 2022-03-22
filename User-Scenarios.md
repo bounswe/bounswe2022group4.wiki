@@ -60,14 +60,11 @@
 2. He wants send a message to the user, who posted the content, explaining why the content is not appropriate and removed.
 
 ### Action List
-1. Henry clicks on the notifications button located in the upper-right section of the homepage.
-2. Henry enters the notifications box and checks if any inappropriate content reported by a user exists.
-3. He sees one report and clicks the relevant link, directing to the reported post.
-4. He concludes that the post is inappropriate and shall be removed.
-5. He clicks on the "more" items located in the upper-right section of the post and selects "Remove post".
-6. A pop-up window is opened asking the message to be sent to the post-owner.
-7. Henry types the reasons why the content is inappropriate and shall be removed.
-8. He clicks the "confirm" button.
+1. Henry sees an inappropriate post on the timeline and wants to remove the post.
+2. He clicks on the "Remove post" item located in the upper-right section of the post.
+3. A pop-up window is opened asking the message to be sent to the post-owner.
+4. Henry types the reasons why the content is inappropriate and shall be removed.
+5. He clicks the "confirm" button.
 
 ### Acceptance Criteria
 * 1.3.1. Admins shall be able to monitor content and respond to the user-reported inappropriate posts.
