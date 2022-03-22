@@ -120,5 +120,20 @@ Date: 22.03.2022
 | Searched some scenario examples | 20min   | Research    |  -  |
 | Prepared weekly effort page | 10min   | Documentation    |   - |
 
+<details>
+<summary>
+Umut Deniz Şener
+</summary>
 
+Date: 22.03.2022
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Attended weekly meeting  | 1 h     | Meeting  | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%233---19.03.2022) |
+| Examined previous repos and make research on scenarios examples  .     | 1 h    | Research | - |
+| Finding scenario III, creating persona, history, preconditions and goals  | 2 h | Documentation | [Related Page](https://github.com/bounswe/bounswe2022group4/wiki/User-Scenarios) |
+| Prepared weekly effort page | 10 min. | Documentation | |
+
+</details>
 
