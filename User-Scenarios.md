@@ -20,6 +20,9 @@
 ### Goals
 * Sarah wants to learn possible reasons for elbow pain and how to relieve it.
 
+### Acceptance Criteria
+* 2.1.1. The system should accept a list of keywords and return a list of posts whose header, semantic tags or descriptions contain any of the given keywords.
+
 ### Action List
 1. She clicks on the search box located in the upper section of the homepage.
 2. She types "elbow pain" on the search box and searches.
@@ -32,8 +35,6 @@
 | ----------- | ----------- | ----------- | 
 | <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/mobilehomepage.png" height="520"> | <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/mobilesearchpage.png" height="520"> | <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/mobilepostpage.png" height="520">  |
 
-### Acceptance Criteria
-* 2.1.1. The system should accept a list of keywords and return a list of posts whose header, semantic tags or descriptions contain any of the given keywords.
 
 
 
