@@ -90,4 +90,17 @@ Date: 22.03.2022
 
 </details>
 
+<details>
+<summary>
+Sanberk Serbest
+</summary>
 
+Date: 22.03.2022
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Attending Weekly Meeting     | 1 h.    | Meeting   | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%233---19.03.2022)|
+| Attending subgroup meeting related to the details of the admin scenario| 1.5 h.     | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/36) |
+
+</details>
