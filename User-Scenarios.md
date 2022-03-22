@@ -65,7 +65,7 @@
 3. A pop-up window is opened asking the message to be sent to the post-owner.
 4. Henry types the reasons why the content is inappropriate and shall be removed.
 5. He clicks the "confirm" button and deletes the post from the timeline.
-6.
+
 ### Acceptance Criteria
 * 1.3.1. Admins shall be able to monitor content and respond to the user-reported inappropriate posts.
 * 1.3.3. Admins shall be able to remove a post from the system.
