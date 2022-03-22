@@ -110,3 +110,19 @@ Date: 15.03.2022
 | Adding Some Questions   | 30 min.   | Research and Documentation  | [Question Page](https://github.com/bounswe/bounswe2022group4/wiki/Questions) |
 | Preparing Weekly Effort Page    | 15 min.   | Documentation  |  |
 </details>
+
+<details>
+<summary>
+Sanberk Serbest
+</summary>
+
+Date: 15.03.2022
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Preparing chatbot related system requirements  | 30 min.    | Research and Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/28)|
+| Attending Weekly Meeting     | 1.5 h   | Meeting   | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022) |
+| Adding Chatbot-related Questions   | 30 min.   | Research and Documentation  | [Question Page](https://github.com/bounswe/bounswe2022group4/wiki/Questions) |
+| Preparing Weekly Effort Page    | 10 min.   | Documentation  |  |
+</details>
