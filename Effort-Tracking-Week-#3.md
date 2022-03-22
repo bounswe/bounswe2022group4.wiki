@@ -52,6 +52,8 @@ Date: 21.03.2022
 | Improved communication part(1.1.2) of the requirement page(detailed explanation in the related issue ) | 1 h.     | Documentation  |[Related Issue](https://github.com/bounswe/bounswe2022group4/issues/38)  |
 | Researched some sidebar templates that is more readable than current wiki sidebar(not completed)| 20 min. | Research | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/35) |
 | Prepared weekly effort page | 10 min. | Documentation | |
+| Prepared Mock-up Drawings | 1 h. | Documentation |[Related Issue](https://github.com/bounswe/bounswe2022group4/issues/36#issuecomment-1075673217) |
+
 
 </details>
 
