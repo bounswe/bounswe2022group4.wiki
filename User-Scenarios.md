@@ -28,12 +28,14 @@
 5. She starts reading the post and encounters a comment shared by an orthopaedist.
 6. She rates the comment. 
 
-### Acceptance Criteria
-* 2.1.1. The system should accept a list of keywords and return a list of posts whose header, semantic tags or descriptions contain any of the given keywords.
-
 | Action #1 #2 |  Action #3 #4    | Action #5 #6 | 
 | ----------- | ----------- | ----------- | 
 | <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/mobilehomepage.png" height="520"> | <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/mobilesearchpage.png" height="520"> | <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/mobilepostpage.png" height="520">  |
+
+### Acceptance Criteria
+* 2.1.1. The system should accept a list of keywords and return a list of posts whose header, semantic tags or descriptions contain any of the given keywords.
+
+
 
 
 
