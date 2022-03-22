@@ -1,6 +1,6 @@
 ## SCENARIO I - Searching for an Experience of Physical Discomfort, Sarah Debons
 
-<img src="https://hr.ucdavis.edu/sites/g/files/dgvnsk8016/files/styles/sf_landscape_16x9/public/images/marketing_highlight_horizontal/business-woman-working_925x.jpg?h=ad993f14&itok=36mAbvu-" width="600" height="350">
+<img src="https://hr.ucdavis.edu/sites/g/files/dgvnsk8016/files/styles/sf_landscape_16x9/public/images/marketing_highlight_horizontal/business-woman-working_925x.jpg?h=ad993f14&itok=36mAbvu-" height="320">
 
 ***
 * **Age:** 36
@@ -34,10 +34,11 @@
 
 
 
+<br />
 
 ## SCENARIO II - Removing an Inappropriate Content, Henry David
 
-<img src="https://i.ibb.co/KqKnQT8/Avatar-14c453312382f4e0d349c81c30ab0938.jpg" width="450" height="250">
+<img src="https://i.ibb.co/KqKnQT8/Avatar-14c453312382f4e0d349c81c30ab0938.jpg" width="320" height="320">
 
 ***
 
@@ -75,9 +76,15 @@
 * 2.5.4. The system shall send a notification when a user reports an inappropriate post.
 * 1.3.3.1 Admins shall be able to send a message about the reason for removal to the user in message removing functionality.
 
+
+
+
+
+<br />
+
 ## SCENARIO III - Helping The Patients and Being Famous, Hagen Loris
 
-<img src="https://cdn.pixabay.com/photo/2021/02/09/06/44/doctor-5997500_1280.jpg" height= "427" width= "640">
+<img src="https://cdn.pixabay.com/photo/2021/02/09/06/44/doctor-5997500_1280.jpg" height= "320" >
 
 ***
 * **Age:** 30
@@ -106,3 +113,16 @@
 * Hagen would like to examine the comments made by his colleagues in the field of orthopedics.
 
 * He also wants to communicate with patients and comment on their posts about their problems.
+
+### Action List
+
+1. Hagen clicks the explore button located in the bottom-center section of the homepage.
+2. He slides the screen and browses through the titles and tags of the posts.
+3. He sees a post which has a tag about not commented from a doctor yet.
+4. He clicks the relevant post.
+5. He starts reading and leaves comments depending on his doctoral knowledge.
+
+### Acceptance Criteria
+* 2.2.1. The system should give recommendations to doctor.
+* 1.1.2.1.5 A User shall be able to read a post shared by another user.
+* 1.1.2.1.2 A User shall be able to comment other users post and discuss with each other.
