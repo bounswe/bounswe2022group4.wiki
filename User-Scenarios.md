@@ -21,15 +21,19 @@
 * Sarah wants to learn possible reasons for elbow pain and how to relieve it.
 
 ### Action List
-1. She clicks on the search box located in the upper-left section of the homepage.
-2. She types "elbow pain" on the search box.
-3. She clicks on the top result of those listed given the text prompt.
-4. She starts reading the post and encounters a comment shared by an orthopaedist.
-5. She rates the comment. 
+1. She clicks on the search box located in the upper section of the homepage.
+2. She types "elbow pain" on the search box and searches.
+3. She is redirected to the advanced search page. 
+4. She looks for her condition on results of search. Then she click on a post.
+5. She starts reading the post and encounters a comment shared by an orthopaedist.
+6. She rates the comment. 
 
 ### Acceptance Criteria
 * 2.1.1. The system should accept a list of keywords and return a list of posts whose header, semantic tags or descriptions contain any of the given keywords.
 
+| Action #1 #2 |  Action #3 #4    | Action #5 #6 | 
+| ----------- | ----------- | ----------- | 
+| <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/mobilehomepage.png" height="520"> | <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/mobilesearchpage.png" height="520"> | <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/mobilepostpage.png" height="520">  |
 
 
 
