@@ -72,3 +72,22 @@ Date: 21.03.2022
 </details>
 
 
+<details>
+<summary>
+Erdinç Günaydın
+</summary>
+
+Date: 22.03.2022
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Attended weekly meeting  | 1 h     | Meeting  | [Meeting Notes](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%233---19.03.2022) |
+| Browsed some scenerios examples.     | 30 min    | Research | - |
+| Contributed to Scenario III field of User Scenarios| 1 h | Documentation | [Related Page](https://github.com/bounswe/bounswe2022group4/wiki/User-Scenarios) |
+| Contributed to Scenario I field of User Scenarios| 10 min | Documentation | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/39) |
+| Prepared weekly effort page | 10 min. | Documentation | |
+
+</details>
+
+
