@@ -8,6 +8,11 @@
 | ----------- |
 | <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/mobilepostpage.png" height="720" width="480">  |
 
+## SCENARIO III - Helping The Patients and Being Famous, Hagen Loris
+
+| Action #1 #2 #3 |  Action #4 #5  | 
+| ----------- | ----------- |
+| <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/Scenario1-2-3.drawio.png" height="720" width="480"> | <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/Scenario4-5.drawio.png" height="720" width="480"> | 
 
 
 <br />
