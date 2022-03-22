@@ -48,6 +48,6 @@
 | Improving Glossary | Everyone | Wednesday, 23 March 2022, 12:00 AM | Hatice Kübra Aksu, Abdurrahman Emre Yılmaz | Friday, 25 March 2022, 12:00 AM |
 | Improving their assigned requirements sections | Everyone | Wednesday, 23 March 2022, 12:00 AM | [Week #2 Reviewers](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022) | Friday, 25 March 2022, 12:00 AM |
 | Improving wiki sidebar appearance | Berat Damar | Friday, 1 April 2022, 12:00 AM | Miraç Batuhan Malazgirt, Oğuzhan Tok | Sunday, 3 April 2022, 12:00 AM |
-| Preparing week #3 meeting notes | Miraç Batuhan Malazgirt | Wednesday, 23 March 2022, 12:00 AM | Sanberk Serbest| Friday, 25 March 2022, 12:00 AM |
+| Preparing week #3 meeting notes | Miraç Batuhan Malazgirt  | Wednesday, 23 March 2022, 12:00 AM | Sanberk Serbest| Friday, 25 March 2022, 12:00 AM |
 
 
