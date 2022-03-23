@@ -10,9 +10,13 @@
 
 ## SCENARIO II - Removing an Inappropriate Content, Henry David
 
-| Action #1 #2 |  Action #3 #4 #5  |  Action #5  | 
-| ----------- | ----------- | ------------ | 
-|<img src="https://i.ibb.co/4VjDrxD/Untitled-Diagram-drawio-1.png" height="720" width="480"> | <img src="https://i.ibb.co/SJj69tK/Untitled-Diagram-drawio-2.png" height="720" width="480"> |   <img src="https://i.ibb.co/my4t8Sx/Untitled-Diagram-drawio-4.png" height="720" width="480"> | 
+| Action #1 #2 |  Action #3 #4 #5  | 
+| ----------- | ----------- |  
+|<img src="https://i.ibb.co/4VjDrxD/Untitled-Diagram-drawio-1.png" height="720" width="480"> | <img src="https://i.ibb.co/SJj69tK/Untitled-Diagram-drawio-2.png" height="720" width="480"> |    
+
+| Action #5 | 
+| ----------- |
+| <img src="https://i.ibb.co/my4t8Sx/Untitled-Diagram-drawio-4.png" height="720" width="480">  |
 
 
 ## SCENARIO III - Helping The Patients and Being Famous, Hagen Loris
