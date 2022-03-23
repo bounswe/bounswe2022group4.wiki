@@ -57,11 +57,11 @@
   * **1.1.2.1.8** *A User should be able to edit their comments.*
   * **1.1.2.1.9** *A User should be able to delete their comments.*
 
-* **1.1.2.2 Chatting?**
+* **1.1.2.2 Chatting**
 
   * **1.1.2.2.1** *A User should be able to communicate with other users*
 
-* **1.1.2.3 Chat Bot**
+* **1.1.2.3 Chatbot**
   
   * **1.1.2.3.1** *A User shall be able to ask a question to the chatbot at any time.*
   * **1.1.2.3.2** *A User shall be able to ask pre-determined questions suggested by chat bot.*
