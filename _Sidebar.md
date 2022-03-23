@@ -1,22 +1,22 @@
-## Meetings Notes
+## :pencil: Meeting Notes
 
 * [Meeting #1 - 05.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022)
 * [Meeting #2 - 14.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022)
 * [Meeting #3 - 19.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%233,-19.03.2022)
 
-## Project
+## :desktop_computer: Project
 * [Requirements](https://github.com/bounswe/bounswe2022group4/wiki/Requirements)
 * [Questions](https://github.com/bounswe/bounswe2022group4/wiki/Questions)
 * [User Scenarios](https://github.com/bounswe/bounswe2022group4/wiki/User-Scenarios)
 * [Mockups](https://github.com/bounswe/bounswe2022group4/wiki/Mockups)
 
-## Research
+## :mag: Research
 
 * [Git Research](https://github.com/bounswe/bounswe2022group4/wiki/Git-Research)
 * [Github Repository Examples](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples)
 
 
-## Team Members
+## :woman_office_worker::man_office_worker: Team Members
 
 * [Emre Yılmaz](https://github.com/bounswe/bounswe2022group4/wiki/Emre-Y%C4%B1lmaz)
 * [Miraç Batuhan Malazgirt](https://github.com/bounswe/bounswe2022group4/wiki/Mira%C3%A7-Batuhan-Malazgirt)
@@ -29,7 +29,7 @@
 * [Elif Tokluoğlu](https://github.com/bounswe/bounswe2022group4/wiki/Elif-Tokluo%C4%9Flu)
 * [Yiğit Can Özkaya](https://github.com/bounswe/bounswe2022group4/wiki/Yigit-Can-Ozkaya)
 
-## Contributor Manuals
+## :toolbox: Contributor Manuals
 
 * [Communication Plan](https://github.com/bounswe/bounswe2022group4/wiki/Communication-Plan)
 * [Pre-meeting Resources](https://github.com/bounswe/bounswe2022group4/wiki/Pre_meeting-Resources)
@@ -40,7 +40,7 @@
   * [User Scenarios Template](https://github.com/bounswe/bounswe2022group4/wiki/User-Scenarios-Template)
 
 
-## Effort Tracking
+## :clipboard: Effort Tracking
 
 * [Week 1](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%231)
 * [Week 2](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%232)
