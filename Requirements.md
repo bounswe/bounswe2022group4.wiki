@@ -111,21 +111,9 @@
   * **2.2.2.1.** *Recommended posts should be relevant to recently viewed and created post tags by this user.*
 </details>
 
-<details>
-<summary><strong>2.3. Security</strong></summary>
-
-* **2.3.1.** *The system should prevent various cyber attacks by providing SSL certificate to its users (HTTPS).*
-
-* **2.3.2.** *The system should perform input validation properly wherever input is received such as forms, chatbot etc.*
-* **2.3.3.** *The system should provide an access control policy such that users cannot act outside of their intended permission.*
-* **2.3.4.** *The system should use two-factor or multi-factor authentication for users trying to log into their accounts.*
-* **2.3.5.** *The system must properly implement security configurations and perform any necessary hardening.*
-* **2.3.6.** *The system must ensure an ongoing plan for monitoring, triaging, and applying updates or configuration changes for the lifetime of the application.*
-
-</details>
 
 <details>
-<summary><strong>2.4. Chatbot</strong></summary>
+<summary><strong>2.3. Chatbot</strong></summary>
 
 * **2.4.1.** *Chatbot shall understand the general topic of the message.*
 
@@ -146,7 +134,7 @@
 </details>
 
 <details>
-<summary><strong>2.5. Notification</strong></summary>
+<summary><strong>2.4. Notification</strong></summary>
 
 * **2.5.1.** *The system should give users and doctors the option to enable/disable the notification system for themselves.*
 
@@ -169,8 +157,8 @@
 <summary><strong>1. Reliability Requirements(Subject to Further Discussion) </strong></summary>
 
 
-</details>
 
+</details>
 <details>
 <summary><strong>2. Accessibility Requirements(Subject to Further Discussion) </strong></summary>
 
@@ -179,11 +167,17 @@
 </details>
 
 <details>
-<summary><strong>3. Security Requirements(Subject to Further Discussion) </strong></summary>
+<summary><strong>3. Security </strong></summary>
 
+* **2.3.1.** *The system should prevent various cyber attacks by providing SSL certificate to its users (HTTPS).*
+* **2.3.2.** *The system should perform input validation properly wherever input is received such as forms, chatbot etc.*
+* **2.3.3.** *The system should provide an access control policy such that users cannot act outside of their intended permission.*
+* **2.3.4.** *The system should use two-factor or multi-factor authentication for users trying to log into their accounts.*
+* **2.3.5.** *The system must properly implement security configurations and perform any necessary hardening.*
+* **2.3.6.** *The system must ensure an ongoing plan for monitoring, triaging, and applying updates or configuration changes for the lifetime of the application.
 
- 
 </details>
+
 
 <details>
 <summary><strong>4. Standards</strong></summary>
