@@ -31,7 +31,8 @@
 3. She is redirected to the advanced search page. 
 4. She looks for her condition on results of search. Then she click on a post.
 5. She starts reading the post and encounters a comment shared by an orthopaedist.
-6. She rates the comment. 
+6. She replies to the comment shared by the orthopaedist.
+6. She rates the comment.
 
 
 
