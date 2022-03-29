@@ -12,79 +12,82 @@
 * **KVKK:** *The Law on the Protection of Personal Data No. 6698 in Turkey*
 
 
-## Functional Requirements
+## 1.Functional Requirements
 
-### 1. User Requirements
+### 1.1 User Requirements
 
 <ul>
 
-<details>
-<summary><strong>1.1. General User Requirements</strong></summary>
 
 <ul>
 <details>
 
-<summary><strong>1.1.1. Authentication</strong></summary>
+<summary><strong>1.1.1.1 Authentication</strong></summary>
 
-* **1.1.1.1. Sign Up**
+* **1.1.1.1.1 Sign Up**
 
-  * **1.1.1.1.1** *Users should use their official name, surname and date of birth.*
-  * **1.1.1.1.2** *Users should share identity information for verification.*
-  * **1.1.1.1.3** *Users should register with their email accounts and phone numbers.*
-  * **1.1.1.1.4** *Verification codes should be sent to the email accounts and phone numbers.*
-  * **1.1.1.1.5** *Users should set secure password.* 
+  * **1.1.1.1.1.1** *Users shall provide their official name, surname, and date of birth.*
+  * **1.1.1.1.1.2** *Users shall provide a nickname and e-mail account.*
+  * **1.1.1.1.1.3** *Users shall set a password that is longer than 8 characters and contains at least one upper case letter, one lower-case letter, and one number.* 
+  * **1.1.1.1.1.4** *Users shall confirm the password by writing the same password again.* 
+  * **1.1.1.1.1.5** *Verification codes shall be sent to the email accounts after clicking the "Sign Up" button at the end of the registration page.*
+  * **1.1.1.1.1.6** *Users shall write their verification codes to the page that is shown after the Sign-Up button is clicked.*
+  * **1.1.1.1.1.7** *Users shall be able to select whether they want their official name and surnames to be public or private for other users while registering.*
+  * **1.1.1.1.1.8** *Users shall be able to set 125x125 size profile photos while registering.*
+  * **1.1.1.1.1.9** *Doctors shall be able to register via a special Sign-Up page that is shown after selecting the "I am a doctor" button that is at below the "Sign Up" button.*
+  * **1.1.1.1.1.10** *Doctors shall not be able to select their official names and surnames as private for other users.*
+  * **1.1.1.1.1.11** *Doctors shall provide the same information that users provide.*
+  * **1.1.1.1.1.12** *Doctors shall provide their medical school diploma photo and national ID information for verification.*
+  * **1.1.1.1.1.13** *Doctors shall write the verification code that is sent to their e-mails.*
+  * **1.1.1.1.1.14** *Admins shall be able to validate doctors' information after sign-up is done.*
+  * **1.1.1.1.1.15** *Doctors shall be able to access their accounts after the validation.*
 
-* **1.1.1.2. Sign In**
+* **1.1.1.1.2. Sign In**
 
-  * **1.1.1.2.1** *Users should use their phone numbers and passwords to sign in to application.*
-  * **1.1.1.2.1** *Users should be able to reset their passwords when they forgot.*
+  * **1.1.1.1.2.1** *Users shall provide their e-mails and passwords for signing in.*
+  * **1.1.1.1.2.2** *Users shall get a warning message which is " Your e-mail or password is wrong." after the provided e-mail or password is wrong.*
+  * **1.1.1.1.2.2** *Users shall see the main page after signing in successfully.*
+  * **1.1.1.1.2.2** *Users shall be able to reset their passwords when they forgot using the "I forgot my password" mechanism.*
+
+* **1.1.1.1.3. Reset Password**
+
+  * **1.1.1.1.3.1** *Users shall provide their e-mail accounts for resetting their passwords.*
+  * **1.1.1.1.3.2** *Users shall be able to select a new password after verifying the code that is sent to their emails.*
 
 </details>
 
 <details>
-<summary><strong>1.1.2. Communication / Messaging</strong></summary>
+<summary><strong>1.1.1.2. Communication / Messaging</strong></summary>
 
-* **1.1.2.1 Forum**
+* **1.1.1.2.1 Forum**
 
-  * **1.1.2.1.1** *A User shall be able to post text, images, and videos related to medical issues.*
-  * **1.1.2.1.2** *A User shall be able to comment other users post and discuss with each other.*
-  * **1.1.2.1.3** *A User shall be able to ask questions to doctors publicly.*
-  * **1.1.2.1.4** *A User shall be able to share location in their post.*
-  * **1.1.2.1.5** *A User shall be able to read a post shared by another user.*
-  * **1.1.2.1.6** *A User should be able to rate a comment out of 10.*
-  * **1.1.2.1.7** *A User should be able to edit their posts.*
-  * **1.1.2.1.7** *A User should be able to delete their posts.*
-  * **1.1.2.1.8** *A User should be able to edit their comments.*
-  * **1.1.2.1.9** *A User should be able to delete their comments.*
+  * **1.1.1.2.1.1** *User shall be able to create discussion threads.*
+  * **1.1.1.2.1.2** *User shall be able to comment other users post and discuss with each other.*
+  * **1.1.1.2.1.3** *User shall be able to ask questions to doctors publicly.*
+  * **1.1.1.2.1.4** *User shall be able to share location in their post.*
+  * **1.1.1.2.1.5** *User shall be able to read a post shared by another user.*
+  * **1.1.1.2.1.6** *User should be able to rate a comment out of 10.*
+  * **1.1.1.2.1.7** *User should be able to edit their posts.*
+  * **1.1.1.2.1.7** *User should be able to delete their posts using "X" button at the lower right of their posts.*
+  * **1.1.1.2.1.8** *User should be able to edit their comments.*
+  * **1.1.1.2.1.9** *User should be able to delete their comments.*
 
-* **1.1.2.2 Chatting**
+* **1.1.1.2.2 Chatting**
 
-  * **1.1.2.2.1** *A User should be able to communicate with other users*
+  * **1.1.1.2.2.1** *A User should be able to communicate with other users*
 
-* **1.1.2.3 Chatbot**
+* **1.1.1.2.3 Chatbot**
   
-  * **1.1.2.3.1** *A User shall be able to ask a question to the chatbot at any time.*
-  * **1.1.2.3.2** *A User shall be able to ask pre-determined questions suggested by chat bot.*
+  * **1.1.1.2.3.1** *A User shall be able to ask a question to the chatbot at any time.*
+  * **1.1.1.2.3.2** *A User shall be able to ask pre-determined questions suggested by chat bot.*
 
 
 
 </details>
 <\ul>
-</details>
-<details>
-<summary><strong>1.2. Doctor Requirements</strong></summary>
 
-* **1.2.1**  *Doctors shall be able to verify their identities on the system.*
 
-</details>
-<details>
-<summary><strong>1.3. Admin Requirements</strong></summary>
 
-  * **1.3.1.** *Admins shall be able to monitor content and respond to the user-reported inappropriate posts.*
-  * **1.3.2.** *Admins shall be able to ban users from the system.*
-  * **1.3.3.** *Admins shall be able to remove a post from the system.*
-       * **1.3.3.1** *Admins shall be able to send a message about the reason for removal to the user in message removing functionality.*
-</details>
 </ul>
 
 ### 2. System Requirements
