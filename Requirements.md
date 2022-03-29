@@ -57,20 +57,26 @@
 </details>
 
 <details>
-<summary><strong>1.1.1.2. Communication / Messaging</strong></summary>
+<summary><strong>1.1.1.2. User Interactions</strong></summary>
 
 * **1.1.1.2.1 Forum**
 
-  * **1.1.1.2.1.1** *User shall be able to create discussion threads.*
-  * **1.1.1.2.1.2** *User shall be able to comment other users post and discuss with each other.*
-  * **1.1.1.2.1.3** *User shall be able to ask questions to doctors publicly.*
-  * **1.1.1.2.1.4** *User shall be able to share location in their post.*
-  * **1.1.1.2.1.5** *User shall be able to read a post shared by another user.*
-  * **1.1.1.2.1.6** *User should be able to rate a comment out of 10.*
-  * **1.1.1.2.1.7** *User should be able to edit their posts.*
-  * **1.1.1.2.1.7** *User should be able to delete their posts using "X" button at the lower right of their posts.*
-  * **1.1.1.2.1.8** *User should be able to edit their comments.*
-  * **1.1.1.2.1.9** *User should be able to delete their comments.*
+  * **1.1.1.2.1.1** *Users shall be able to create discussion threads.*
+  * **1.1.1.2.1.2** *Users shall be able to comment under other users post and comments.*
+  * **1.1.1.2.1.3** *Users shall add a title while creating discussion threads.*
+  * **1.1.1.2.1.4** *Users shall add body text to their posts and comments.*
+  * **1.1.1.2.1.5** *Users shall be able to add images to their posts and comments..*
+  * **1.1.1.2.1.6** *Users shall select category of their posts from a specified set of categories.*
+  * **1.1.1.2.1.7** *Users shall be able to share location in their post and comments..*
+  * **1.1.1.2.1.8** *Users shall be able to read a post shared by another user.*
+  * **1.1.1.2.1.9** *Users shall be able to edit their posts and comments.*
+  * **1.1.1.2.1.10** *Users shall be able to delete their posts and comments.*
+  * **1.1.1.2.1.11** *Users shall be able to report another users' posts and comments.*
+  * **1.1.1.2.1.12** *Users shall be able to upvote another users' posts and comments.*
+  * **1.1.1.2.1.13** *Admins shall be able to delete any post or comment.*
+  * **1.1.1.2.1.14** *Doctors shall be able to change categories of any post.*
+  * **1.1.1.2.1.15** *Users shall be able to see all discussion threads.*
+  * **1.1.1.2.1.16** *Users shall be able to refer an external link in their posts or comments using hyperlinks.*
 
 * **1.1.1.2.2 Chatting**
 
@@ -157,13 +163,13 @@
 <ul>
 
 <details>
-<summary><strong>1. Reliability Requirements(Subject to Further Discussion) </strong></summary>
+<summary><strong>1. Reliability Requirements </strong></summary>
 
 
 
 </details>
 <details>
-<summary><strong>2. Accessibility Requirements(Subject to Further Discussion) </strong></summary>
+<summary><strong>2. Availability and Accessibility Requirements </strong></summary>
 
 
 
