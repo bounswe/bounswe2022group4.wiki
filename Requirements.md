@@ -210,12 +210,16 @@
 <details>
 <summary><strong>1.2.6. Admin Features</strong></summary>
 
-* **1.2.6.1.** *System shall provide a searching mechanism that all users can use to search.*
+* **1.2.6.1.** *Admins shall be able to see reported posts and comments.*
 
-* **1.2.6.2.** *The system should accept a list of keywords and return a list of posts whose header, semantic tags, or descriptions contain any of the given keywords*
-* **1.2.6.3.** *The system should provide a filtering mechanism by considering the semantic tags and radius of the given geolocation.*
-* **1.2.6.4.** *System shall provide functionality for searching by the names of the doctors.*
-* **1.2.6.5.** *Search results shall be able to be reordered by like counts.*
+* **1.2.6.2.** *Admins shall be able to ban users from the system temporarily or permanently.*
+
+* **1.2.6.3.** *Admins shall be able to delete posts and comments.*
+
+* **1.2.6.4.** *Admins shall be able to see registeration requests from doctors.*
+
+* **1.2.6.5.** *Admins shall be able to accept registeration requests from doctors.*
+
 </details>
 
 </ul>
