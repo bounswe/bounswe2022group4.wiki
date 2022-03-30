@@ -13,10 +13,11 @@
 
 
 ## 1.Functional Requirements
+<ul>
 
 ### 1.1 User Requirements
 
-<ul>
+
 
 
 <ul>
@@ -61,67 +62,70 @@
 </details>
 
 <details>
-<summary><strong>1.1.1.2. User Interactions</strong></summary>
+<summary><strong>1.1.2. User Interactions</strong></summary>
 
-* **1.1.1.2.1 Forum**
+* **1.1.2.1 Forum**
 
-  * **1.1.1.2.1.1** *Users shall be able to create discussion threads.*
+  * **1.1.2.1.1** *Users shall be able to create discussion threads.*
 
-  * **1.1.1.2.1.2** *Users shall be able to comment under other users' post and comments.*
-  * **1.1.1.2.1.3** *Users shall add a title while creating discussion threads.*
-  * **1.1.1.2.1.4** *Users shall add body text to their posts and comments.*
-  * **1.1.1.2.1.5** *Users shall be able to add images to their posts and comments..*
-  * **1.1.1.2.1.6** *Users shall select categories of their posts from a specified set of categories.*
-  * **1.1.1.2.1.7** *Users shall be able to share location in their posts and comments..*
-  * **1.1.1.2.1.8** *Users shall be able to read a post shared by another user.*
-  * **1.1.1.2.1.9** *Users shall be able to edit their posts and comments.*
-  * **1.1.1.2.1.10** *Users shall be able to delete their posts and comments.*
-  * **1.1.1.2.1.11** *Users shall be able to report other users' posts and comments.*
-  * **1.1.1.2.1.12** *Users shall be able to upvote other users' posts and comments.*
-  * **1.1.1.2.1.13** *Admins shall be able to delete any post or comment.*
-  * **1.1.1.2.1.14** *Doctors shall be able to change the categories of any post.*
-  * **1.1.1.2.1.15** *Users shall be able to see all discussion threads.*
-  * **1.1.1.2.1.16** *Users shall be able to refer to an external link in their posts or comments using hyperlinks.*
-  * **1.1.1.2.1.17** *Users shall get a notification after their posts are commented, upvoted, or deleted.*
-  * **1.1.1.2.1.18** *Admins shall get a notification after a post is reported.*
-  * **1.1.1.2.1.19** *Users shall see doctors' comments on posts as top comments.*
+  * **1.1.2.1.2** *Users shall be able to comment under other users' post and comments.*
+  * **1.1.2.1.3** *Users shall add a title while creating discussion threads.*
+  * **1.1.2.1.4** *Users shall add body text to their posts and comments.*
+  * **1.1.2.1.5** *Users shall be able to add images to their posts and comments..*
+  * **1.1.2.1.6** *Users shall select categories of their posts from a specified set of categories.*
+  * **1.1.2.1.7** *Users shall be able to share location in their posts and comments..*
+  * **1.1.2.1.8** *Users shall be able to read a post shared by another user.*
+  * **1.1.2.1.9** *Users shall be able to edit their posts and comments.*
+  * **1.1.2.1.10** *Users shall be able to delete their posts and comments.*
+  * **1.1.2.1.11** *Users shall be able to report other users' posts and comments.*
+  * **1.1.2.1.12** *Users shall be able to upvote other users' posts and comments.*
+  * **1.1.2.1.13** *Admins shall be able to delete any post or comment.*
+  * **1.1.2.1.14** *Doctors shall be able to change the categories of any post.*
+  * **1.1.2.1.15** *Users shall be able to see all discussion threads.*
+  * **1.1.2.1.16** *Users shall be able to refer to an external link in their posts or comments using hyperlinks.*
+  * **1.1.2.1.17** *Users shall get a notification after their posts are commented, upvoted, or deleted.*
+  * **1.1.2.1.18** *Admins shall get a notification after a post is reported.*
+  * **1.1.2.1.19** *Users shall see doctors' comments on posts as top comments.*
 
-* **1.1.1.2.2 Chatting**
+* **1.1.2.2 Chatting**
 
-  * **1.1.1.2.2.1** *Users shall be able to send text messages to other users via chat.*
+  * **1.1.2.2.1** *Users shall be able to send text messages to other users via chat.*
 
-  * **1.1.1.2.2.2** *Users shall be able to send images to other users via chat.*
-  * **1.1.1.2.2.3** *Users shall be able to send locations to other users via chat.*
-  * **1.1.1.2.2.4** *Users shall be able to see only chat messages of themselves, not other users.*
+  * **1.1.2.2.2** *Users shall be able to send images to other users via chat.*
+  * **1.1.2.2.3** *Users shall be able to send locations to other users via chat.*
+  * **1.1.2.2.4** *Users shall be able to see only chat messages of themselves, not other users.*
 
-* **1.1.1.2.3 Chatbot**
+* **1.1.2.3 Chatbot**
   
-  * **1.1.1.2.3.1** *Users shall be able to ask a question to the chatbot at any time.*
+  * **1.1.2.3.1** *Users shall be able to ask a question to the chatbot at any time.*
 
-  * **1.1.1.2.3.2** *Users shall be able to ask pre-determined questions suggested by chat bot.*
-  * **1.1.1.2.3.3** *Users shall be able to see their previous messages to chatbot.*
+  * **1.1.2.3.2** *Users shall be able to ask pre-determined questions suggested by chat bot.*
+  * **1.1.2.3.3** *Users shall be able to see their previous messages to chatbot.*
 
-* **1.1.1.2.4 Profile Pages**
+* **1.1.2.4 Profile Pages**
   
-  * **1.1.1.2.4.1** *Users shall have a profile page.*
+  * **1.1.2.4.1** *Users shall have a profile page.*
 
-  * **1.1.1.2.4.2** *Users shall be able to log out from their profile pages.*
-  * **1.1.1.2.4.3** *Users shall see other users' user type from their profile pages.*
-  * **1.1.1.2.4.4** *Users shall see other users' avatars from their profile pages.*
-  * **1.1.1.2.4.5** *Users shall see other users' past comments and post from their profile pages.*
-  * **1.1.1.2.4.6** *Users shall have their nicknames visible on their profile pages.*
-  * **1.1.1.2.4.7** *Doctors shall have their real names visible on their profile pages.*
-  * **1.1.1.2.4.8** *Users shall have a label above their avatars that indicates they are general users.*
-  * **1.1.1.2.4.9** *Doctors shall have a label above their avatars that indicates they are doctors.*
-  * **1.1.1.2.4.10** *Admins shall have a label above their avatars that indicates they are admins.*
+  * **1.1.2.4.2** *Users shall be able to log out from their profile pages.*
+  * **1.1.2.4.3** *Users shall see other users' user type from their profile pages.*
+  * **1.1.2.4.4** *Users shall see other users' avatars from their profile pages.*
+  * **1.1.2.4.5** *Users shall see other users' past comments and post from their profile pages.*
+  * **1.1.2.4.6** *Users shall have their nicknames visible on their profile pages.*
+  * **1.1.2.4.7** *Doctors shall have their real names visible on their profile pages.*
+  * **1.1.2.4.8** *Users shall have a label above their avatars that indicates they are general users.*
+  * **1.1.2.4.9** *Doctors shall have a label above their avatars that indicates they are doctors.*
+  * **1.1.2.4.10** *Admins shall have a label above their avatars that indicates they are admins.*
 </details>
 <\ul>
 
 
 
 </ul>
+</ul>
 
-### 1.2. System Requirements
+<ul>
+
+### 1.2 System Requirements
 
 <ul>
 
@@ -165,7 +169,7 @@
 
 * **1.2.4.5.** *Chatbot shall understand the context even if the message is too complex.*
 
-* **1.2.4.7.** *Chatbot shall record statistics of users' interactions with the chatbot in order to improve the chatbot performance.*
+* **1.2.4.6.** *Chatbot shall record statistics of users' interactions with the chatbot in order to improve the chatbot performance.*
 
 </details>
 
@@ -226,6 +230,7 @@
 
 </ul>
 
+</ul>
 
 
 ## 2.Non-Functional Requirements
@@ -281,14 +286,14 @@
 </details>
 
 <details>
-<summary><strong>5. Legal Requirements </strong></summary>
+<summary><strong>2.5. Legal Requirements </strong></summary>
 
-* **5.1:** *The system should contain a comprehensive, clear, and accessible privacy policy.*
-  * **5.1.1.** *The system shall comply with the Law on the Protection of Personal Data No. 6698 (KVKK).*
+* **2.5.1:** *The system should contain a comprehensive, clear, and accessible privacy policy.*
+  * **2.5.1.1.** *The system shall comply with the Law on the Protection of Personal Data No. 6698 (KVKK).*
 <!--
-  * **5.1.2.** *temp*
-* **6.2 temp.**
-  * **6.2.1.** *temp*
+  * **2.5.1.2.** *temp*
+* **2.6.2 temp.**
+  * **2.6.2.1.** *temp*
  -->
 
 
