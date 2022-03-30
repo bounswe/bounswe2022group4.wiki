@@ -245,7 +245,7 @@
 
 * **2.1.1.** *The system language shall be English. *
 * **2.1.2.** *The system shall have a native Android application and web application available in Chrome and Firefox.*
-* **2.1.3.** *The system shall provide the same features both in web and android applications. *
+* **2.1.3.** *The system shall provide the same features both in web and android applications.*
 
 </details>
 
