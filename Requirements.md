@@ -146,7 +146,9 @@
   * **1.2.2.1.2.** *Recommended posts should be relevant to recently replied post tags by this doctor.*
 
 * **1.2.2.2.** *The system should give recommendations to user:*
-  * **1.2.2.2.1.** *Recommended posts should be relevant to recently viewed and created post tags by this user.*
+  * **1.2.2.2.1.** *Recommended posts should be relevant to recently viewed and created post categories by this user.*
+  * **1.2.2.2.2.** *The system shall recommend posts from followed users or doctors.*
+  * **1.2.2.2.3.** *The system shall recommend top posts from the categories.*
 </details>
 
 
