@@ -22,9 +22,6 @@
 7. She rates the comment.
  <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/MOCKUP1-Page-4.drawio.png" height="720" width="1080"> 
 
-| Action #5 #6 | 
-| ----------- |
-| <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/mobilepostpage.png" height="720" width="480">  |
 
 ## SCENARIO II - Removing an Inappropriate Content, Henry David
 ### Action List
