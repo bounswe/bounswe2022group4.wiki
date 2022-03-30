@@ -54,7 +54,7 @@
 2. He slides the screen and browses through the titles and tags of the posts.
 3. He sees a post which has a tag about not commented from a doctor yet.
 
-<img src="https://user-images.githubusercontent.com/69752782/160862401-a1899140-ddc8-4279-b999-8f9e414040e4.png"  width="520"> 
+<img src="https://user-images.githubusercontent.com/69752782/160868047-bb5cdcad-89d5-40d9-b656-6b4cc107518c.png"  width="520"> 
 
 4. He clicks the relevant post.
 
@@ -63,6 +63,7 @@
 5. He starts reading and leaves comments depending on his doctoral knowledge.
 
 <img src="https://user-images.githubusercontent.com/69752782/160864097-3730a8a9-ed31-4700-bbbf-e4da3b79d274.png"  width="520"> 
+
 
 
 
