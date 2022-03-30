@@ -93,6 +93,19 @@
   * **1.1.1.2.3.1** *Users shall be able to ask a question to the chatbot at any time.*
   * **1.1.1.2.3.2** *Users shall be able to ask pre-determined questions suggested by chat bot.*
   * **1.1.1.2.3.3** *Users shall be able to see their previous messages to chatbot.*
+
+* **1.1.1.2.4 Profile Pages**
+  
+  * **1.1.1.2.4.1** *Users shall have a profile page.*
+  * **1.1.1.2.4.2** *Users shall be able to log out from their profile pages.*
+  * **1.1.1.2.4.3** *Users shall see other users' user type from their profile pages.*
+  * **1.1.1.2.4.4** *Users shall see other users' avatars from their profile pages.*
+  * **1.1.1.2.4.5** *Users shall see other users' past comments and post from their profile pages.*
+  * **1.1.1.2.4.6** *Users shall have their nicknames visible on their profile pages.*
+  * **1.1.1.2.4.7** *Doctors shall have their real names visible on their profile pages.*
+  * **1.1.1.2.4.8** *Users shall have a label above their avatars that indicates they are general users.
+  * **1.1.1.2.4.8** *Doctors shall have a label above their avatars that indicates they are doctors.*
+  * **1.1.1.2.4.9** *Admins shall have a label above their avatars that indicates they are admins.*
 </details>
 <\ul>
 
