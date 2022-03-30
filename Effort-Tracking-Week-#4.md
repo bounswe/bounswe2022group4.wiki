@@ -13,3 +13,17 @@ Yusuf Bayındır
 
 </details>
 
+<details>
+<summary>
+Miraç Batuhan Malazgirt
+</summary>
+
+Date: 30.03.2022
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Attending the weekly meeting   |  1.5 h   | Meeting  | [Meeting](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%234,-24.03.2022) |
+| Added and Revised more than 70+ requirements according to TA feedback and weekly meeting decisions   | 7 hours    | Documentation   | [Revision History](https://github.com/bounswe/bounswe2022group4/wiki/Requirements/_compare/f37a11022ccd4a3d2091d59cc822f8ef8964291a...b555a3956d4496a90f37e44dc5d4f9f5ed064bb0?diff=split)  and [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/48)|
+| Mockup Modification and Revision Scenario #2| 1h | Documentation | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/46) |
+
+</details>
