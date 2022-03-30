@@ -226,25 +226,25 @@
 
 
 
-## Non-Functional Requirements
+## 2.Non-Functional Requirements
 
 <ul>
 
 <details>
-<summary><strong>1. Reliability Requirements </strong></summary>
+<summary><strong>2.1 Reliability Requirements </strong></summary>
 
 
 
 </details>
 <details>
-<summary><strong>2. Availability and Accessibility Requirements </strong></summary>
+<summary><strong>2.2 Availability and Accessibility Requirements </strong></summary>
 
 
 
 </details>
 
 <details>
-<summary><strong>3. Security </strong></summary>
+<summary><strong>2.3 Security </strong></summary>
 
 * **2.3.1.** *The system should prevent various cyber attacks by providing SSL certificate to its users (HTTPS).*
 * **2.3.2.** *The system should perform input validation properly wherever input is received such as forms, chatbot etc.*
@@ -257,9 +257,9 @@
 
 
 <details>
-<summary><strong>4. Standards</strong></summary>
+<summary><strong>2.4 Standards</strong></summary>
 
-* **4.1.** *The annotations should be compliant with the [W3C Web Annotation Data Model.](https://www.w3.org/TR/annotation-model/)*
+* **2.4.1.** *The annotations should be compliant with the [W3C Web Annotation Data Model.](https://www.w3.org/TR/annotation-model/)*
 
 <!---
 
