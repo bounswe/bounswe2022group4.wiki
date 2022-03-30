@@ -62,22 +62,22 @@
 * **1.1.1.2.1 Forum**
 
   * **1.1.1.2.1.1** *Users shall be able to create discussion threads.*
-  * **1.1.1.2.1.2** *Users shall be able to comment under other users post and comments.*
+  * **1.1.1.2.1.2** *Users shall be able to comment under other users' post and comments.*
   * **1.1.1.2.1.3** *Users shall add a title while creating discussion threads.*
   * **1.1.1.2.1.4** *Users shall add body text to their posts and comments.*
   * **1.1.1.2.1.5** *Users shall be able to add images to their posts and comments..*
-  * **1.1.1.2.1.6** *Users shall select category of their posts from a specified set of categories.*
-  * **1.1.1.2.1.7** *Users shall be able to share location in their post and comments..*
+  * **1.1.1.2.1.6** *Users shall select categories of their posts from a specified set of categories.*
+  * **1.1.1.2.1.7** *Users shall be able to share location in their posts and comments..*
   * **1.1.1.2.1.8** *Users shall be able to read a post shared by another user.*
   * **1.1.1.2.1.9** *Users shall be able to edit their posts and comments.*
   * **1.1.1.2.1.10** *Users shall be able to delete their posts and comments.*
-  * **1.1.1.2.1.11** *Users shall be able to report another users' posts and comments.*
-  * **1.1.1.2.1.12** *Users shall be able to upvote another users' posts and comments.*
+  * **1.1.1.2.1.11** *Users shall be able to report other users' posts and comments.*
+  * **1.1.1.2.1.12** *Users shall be able to upvote other users' posts and comments.*
   * **1.1.1.2.1.13** *Admins shall be able to delete any post or comment.*
-  * **1.1.1.2.1.14** *Doctors shall be able to change categories of any post.*
+  * **1.1.1.2.1.14** *Doctors shall be able to change the categories of any post.*
   * **1.1.1.2.1.15** *Users shall be able to see all discussion threads.*
-  * **1.1.1.2.1.16** *Users shall be able to refer an external link in their posts or comments using hyperlinks.*
-  * **1.1.1.2.1.17** *Users shall get a notification after their posts are commented, upvoted or deleted.*
+  * **1.1.1.2.1.16** *Users shall be able to refer to an external link in their posts or comments using hyperlinks.*
+  * **1.1.1.2.1.17** *Users shall get a notification after their posts are commented, upvoted, or deleted.*
   * **1.1.1.2.1.18** *Admins shall get a notification after a post is reported.*
   * **1.1.1.2.1.19** *Users shall see doctors' comments on posts as top comments.*
 
@@ -199,13 +199,13 @@
 </details>
 
 <details>
-<summary><strong>1.2.1. Admin Features</strong></summary>
+<summary><strong>1.2.6. Admin Features</strong></summary>
 
-* **1.2.1.1.** *System shall provide a searching mechanism that all users can use to search.*
-* **1.2.1.2.** *The system should accept a list of keywords and return a list of posts whose header, semantic tags, or descriptions contain any of the given keywords*
-* **1.2.1.3.** *The system should provide a filtering mechanism by considering the semantic tags and radius of the given geolocation.*
-* **1.2.1.4.** *System shall provide functionality for searching by the names of the doctors.*
-* **1.2.1.5.** *Search results shall be able to be reordered by like counts.*
+* **1.2.6.1.** *System shall provide a searching mechanism that all users can use to search.*
+* **1.2.6.2.** *The system should accept a list of keywords and return a list of posts whose header, semantic tags, or descriptions contain any of the given keywords*
+* **1.2.6.3.** *The system should provide a filtering mechanism by considering the semantic tags and radius of the given geolocation.*
+* **1.2.6.4.** *System shall provide functionality for searching by the names of the doctors.*
+* **1.2.6.5.** *Search results shall be able to be reordered by like counts.*
 </details>
 
 </ul>
