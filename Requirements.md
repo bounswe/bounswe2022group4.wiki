@@ -77,18 +77,22 @@
   * **1.1.1.2.1.14** *Doctors shall be able to change categories of any post.*
   * **1.1.1.2.1.15** *Users shall be able to see all discussion threads.*
   * **1.1.1.2.1.16** *Users shall be able to refer an external link in their posts or comments using hyperlinks.*
+  * **1.1.1.2.1.17** *Users shall get a notification after their posts are commented, upvoted or deleted.*
+  * **1.1.1.2.1.18** *Admins shall get a notification after a post is reported.*
+  * **1.1.1.2.1.19** *Users shall see doctors' comments on posts as top comments.*
 
 * **1.1.1.2.2 Chatting**
 
-  * **1.1.1.2.2.1** *A User should be able to communicate with other users*
+  * **1.1.1.2.2.1** *Users shall be able to send text messages to other users via chat.*
+  * **1.1.1.2.2.2** *Users shall be able to send images to other users via chat.*
+  * **1.1.1.2.2.3** *Users shall be able to send locations to other users via chat.*
+  * **1.1.1.2.2.4** *Users shall be able to see only chat messages of themselves, not other users.*
 
 * **1.1.1.2.3 Chatbot**
   
-  * **1.1.1.2.3.1** *A User shall be able to ask a question to the chatbot at any time.*
-  * **1.1.1.2.3.2** *A User shall be able to ask pre-determined questions suggested by chat bot.*
-
-
-
+  * **1.1.1.2.3.1** *Users shall be able to ask a question to the chatbot at any time.*
+  * **1.1.1.2.3.2** *Users shall be able to ask pre-determined questions suggested by chat bot.*
+  * **1.1.1.2.3.3** *Users shall be able to see their previous messages to chatbot.*
 </details>
 <\ul>
 
@@ -96,67 +100,90 @@
 
 </ul>
 
-### 2. System Requirements
+### 1.2. System Requirements
 
 <ul>
 
 <details>
-<summary><strong>2.1. Search</strong></summary>
+<summary><strong>1.2.1. Search</strong></summary>
 
-* **2.1.1.** *The system should accept a list of keywords and return a list of posts whose header, semantic tags or descriptions contain any of the given keywords*
+* **1.2.1.1.** *The system should accept a list of keywords and return a list of posts whose header, semantic tags or descriptions contain any of the given keywords*
 
-* **2.1.2.** *The system should provide a filtering mechanism by considering the semantic tags and radius of a given geolocation.*
-
-</details>
-
-<details>
-<summary><strong>2.2. Recommendation</strong></summary>
-
-* **2.2.1.** *The system should give recommendations to doctor:*
-  * **2.2.1.1.** *Recommended posts should be relevant to the doctoral field*
-  * **2.2.1.2.** *Recommended posts should be relevant to recently replied post tags by this doctor.*
-
-* **2.2.2.** *The system should give recommendations to user:*
-  * **2.2.2.1.** *Recommended posts should be relevant to recently viewed and created post tags by this user.*
-</details>
-
-
-<details>
-<summary><strong>2.3. Chatbot</strong></summary>
-
-* **2.4.1.** *Chatbot shall understand the general topic of the message.*
-
-* **2.4.2.** *Chatbot shall lead to the most relevant page.*
-
-* **2.4.3.** *Chatbot shall be available in the language that is used in the overall app.*
-
-* **2.4.4.** *Chatbot shall not produce a wrong information.*
-
-* **2.4.5.** *Chatbot shall understand the context even if the message is too complex.*
-
-* **2.4.6.** *Chatbot shall be easy to use.*
-
-* **2.4.7.** *Chatbot shall record some statistics in order to improve the chatbot performance.*
-
-* **2.4.8.** *Chatbot shall ask right questions in order to lead the user to be more understandable.*
+* **1.2.1.2.** *The system should provide a filtering mechanism by considering the semantic tags and radius of a given geolocation.*
 
 </details>
 
 <details>
-<summary><strong>2.4. Notification</strong></summary>
+<summary><strong>1.2.2. Recommendation</strong></summary>
 
-* **2.5.1.** *The system should give users and doctors the option to enable/disable the notification system for themselves.*
+* **1.2.2.1.** *The system should give recommendations to doctor:*
+  * **1.2.2.1.1** *Recommended posts should be relevant to the doctoral field*
+  * **1.2.2.1.2.** *Recommended posts should be relevant to recently replied post tags by this doctor.*
 
-* **2.5.2.** *The system should send a notification to the user/doctor when new post created with followed tags.*
+* **1.2.2.2.** *The system should give recommendations to user:*
+  * **1.2.2.2.1.** *Recommended posts should be relevant to recently viewed and created post tags by this user.*
+</details>
 
-* **2.5.3.** *The system should have a notification settings about created, replied and followed posts.*
-  * **2.5.3.1.** *Notification settings should include notify only a doctor replied and notify when any person replied conditions.*
-  * **2.5.3.2.** *Notification settings should have a option about stop getting notifications from that post*
 
-* **2.5.4.** *The system shall send a notification when a user reports an inappropriate post*
+<details>
+<summary><strong>1.2.3. Chatbot</strong></summary>
+
+* **1.2.4.1.** *Chatbot shall understand the general topic of the message.*
+
+* **1.2.4.2.** *Chatbot shall lead to the most relevant page related to the questions of users.*
+
+* **1.2.4.3.** *Chatbot shall be available in the language that is used in the overall app.*
+
+* **1.2.4.4.** *Chatbot shall not produce wrong information, which means the chatbot should not lead users to non-relevant pages.*
+
+* **1.2.4.5.** *Chatbot shall understand the context even if the message is too complex.*
+
+* **1.2.4.7.** *Chatbot shall record statistics of users' interactions with the chatbot in order to improve the chatbot performance.*
+
+</details>
+
+<details>
+<summary><strong>1.2.4. Notification</strong></summary>
+
+* **1.2.5.1.** *The system should give users and doctors the option to enable/disable the notification system for themselves.*
+
+* **1.2.5.2.** *The system should send a notification to the user/doctor when new post created with followed tags.*
+
+* **1.2.5.3.** *The system should have a notification settings about created, replied and followed posts.*
+  * **1.2.5.3.1.** *Notification settings should include notify only a doctor replied and notify when any person replied conditions.*
+  * **1.2.5.3.2.** *Notification settings should have a option about stop getting notifications from that post*
+
+* **1.2.5.4.** *The system shall send a notification when a user reports an inappropriate post*
+
+</details>
+
+<details>
+<summary><strong>1.2.5. Forum</strong></summary>
+
+* **1.2.5.1.** *The system shall show the number of upvotes given to a post or comment at the lower right corner of every post or comment.*
+
+* **1.2.5.2.** *The system shall show the number of comments made to a post or comment at the lower right corner of every post or comment.*
+
+* **1.2.5.3.** *The system shall show the category of a post at the lower-left corner of every post.*
+
+* **1.2.5.4.** *The system shall recommend posts from followed doctors or users or top liked posts.*
+
+* **1.2.5.5.** *The system shall delete the whole discussion thread if the main post is deleted.*
+
+* **1.2.5.6.** *The system shall indicate as [deleted] if a comment is deleted.*
+
+* **1.2.5.7.** *The system shall not delete linked comments of a deleted comment.*
+
+* **1.2.5.8.** *The system shall highlight doctors' comments on posts and display doctors' comments as top comments.*
+
+* **1.2.5.9.** *The system shall provide categories related to healthcare to users.*
+
+* **1.2.5.10.** *The system shall display the top posts of the current category.*
 
 </details>
 </ul>
+
+
 
 ## Non-Functional Requirements
 
