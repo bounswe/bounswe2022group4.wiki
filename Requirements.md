@@ -197,6 +197,17 @@
 * **1.2.5.10.** *The system shall display the top posts of the current category.*
 
 </details>
+
+<details>
+<summary><strong>1.2.1. Admin Features</strong></summary>
+
+* **1.2.1.1.** *System shall provide a searching mechanism that all users can use to search.*
+* **1.2.1.2.** *The system should accept a list of keywords and return a list of posts whose header, semantic tags, or descriptions contain any of the given keywords*
+* **1.2.1.3.** *The system should provide a filtering mechanism by considering the semantic tags and radius of the given geolocation.*
+* **1.2.1.4.** *System shall provide functionality for searching by the names of the doctors.*
+* **1.2.1.5.** *Search results shall be able to be reordered by like counts.*
+</details>
+
 </ul>
 
 
