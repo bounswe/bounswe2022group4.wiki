@@ -27,7 +27,9 @@
 * **1.1.1.1.1 Sign Up**
 
   * **1.1.1.1.1.1** *Users shall provide their official name, surname, and date of birth.*
+
   * **1.1.1.1.1.2** *Users shall provide a nickname and e-mail account.*
+
   * **1.1.1.1.1.3** *Users shall set a password that is longer than 8 characters and contains at least one upper case letter, one lower-case letter, and one number.* 
   * **1.1.1.1.1.4** *Users shall confirm the password by writing the same password again.* 
   * **1.1.1.1.1.5** *Verification codes shall be sent to the email accounts after clicking the "Sign Up" button at the end of the registration page.*
@@ -45,6 +47,7 @@
 * **1.1.1.1.2. Sign In**
 
   * **1.1.1.1.2.1** *Users shall provide their e-mails and passwords for signing in.*
+
   * **1.1.1.1.2.2** *Users shall get a warning message which is " Your e-mail or password is wrong." after the provided e-mail or password is wrong.*
   * **1.1.1.1.2.2** *Users shall see the main page after signing in successfully.*
   * **1.1.1.1.2.2** *Users shall be able to reset their passwords when they forgot using the "I forgot my password" mechanism.*
@@ -52,6 +55,7 @@
 * **1.1.1.1.3. Reset Password**
 
   * **1.1.1.1.3.1** *Users shall provide their e-mail accounts for resetting their passwords.*
+
   * **1.1.1.1.3.2** *Users shall be able to select a new password after verifying the code that is sent to their emails.*
 
 </details>
@@ -62,6 +66,7 @@
 * **1.1.1.2.1 Forum**
 
   * **1.1.1.2.1.1** *Users shall be able to create discussion threads.*
+
   * **1.1.1.2.1.2** *Users shall be able to comment under other users' post and comments.*
   * **1.1.1.2.1.3** *Users shall add a title while creating discussion threads.*
   * **1.1.1.2.1.4** *Users shall add body text to their posts and comments.*
@@ -84,6 +89,7 @@
 * **1.1.1.2.2 Chatting**
 
   * **1.1.1.2.2.1** *Users shall be able to send text messages to other users via chat.*
+
   * **1.1.1.2.2.2** *Users shall be able to send images to other users via chat.*
   * **1.1.1.2.2.3** *Users shall be able to send locations to other users via chat.*
   * **1.1.1.2.2.4** *Users shall be able to see only chat messages of themselves, not other users.*
@@ -91,12 +97,14 @@
 * **1.1.1.2.3 Chatbot**
   
   * **1.1.1.2.3.1** *Users shall be able to ask a question to the chatbot at any time.*
+
   * **1.1.1.2.3.2** *Users shall be able to ask pre-determined questions suggested by chat bot.*
   * **1.1.1.2.3.3** *Users shall be able to see their previous messages to chatbot.*
 
 * **1.1.1.2.4 Profile Pages**
   
   * **1.1.1.2.4.1** *Users shall have a profile page.*
+
   * **1.1.1.2.4.2** *Users shall be able to log out from their profile pages.*
   * **1.1.1.2.4.3** *Users shall see other users' user type from their profile pages.*
   * **1.1.1.2.4.4** *Users shall see other users' avatars from their profile pages.*
@@ -121,6 +129,7 @@
 <summary><strong>1.2.1. Search</strong></summary>
 
 * **1.2.1.1.** *System shall provide a searching mechanism that all users can use to search.*
+
 * **1.2.1.2.** *The system should accept a list of keywords and return a list of posts whose header, semantic tags or descriptions contain any of the given keywords*
 * **1.2.1.3.** *The system should provide a filtering mechanism by considering the semantic tags and radius of a given geolocation.*
 * **1.2.1.4.** *System shall provide a functionality for searching by the names of the doctors.*
@@ -202,6 +211,7 @@
 <summary><strong>1.2.6. Admin Features</strong></summary>
 
 * **1.2.6.1.** *System shall provide a searching mechanism that all users can use to search.*
+
 * **1.2.6.2.** *The system should accept a list of keywords and return a list of posts whose header, semantic tags, or descriptions contain any of the given keywords*
 * **1.2.6.3.** *The system should provide a filtering mechanism by considering the semantic tags and radius of the given geolocation.*
 * **1.2.6.4.** *System shall provide functionality for searching by the names of the doctors.*
