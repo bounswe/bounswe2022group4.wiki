@@ -25,7 +25,9 @@
 
 <summary><strong>1.1.1 Authentication</strong></summary>
 
-* **1.1.1.1 Sign Up**
+<details>
+
+<summary>* **1.1.1.1 Sign Up**</summary>
 
   * **1.1.1.1.1** *Users shall provide their official name, surname, and date of birth.*
 
@@ -44,6 +46,8 @@
   * **1.1.1.1.13** *Doctors shall write the verification code that is sent to their e-mails.*
   * **1.1.1.1.14** *Admins shall be able to validate doctors' information after sign-up is done.*
   * **1.1.1.1.15** *Doctors shall be able to access their accounts after the validation.*
+
+</details>
 
 * **1.1.1.2. Sign In**
 
@@ -288,7 +292,7 @@
 <details>
 <summary><strong>2.5. Legal Requirements </strong></summary>
 
-* **2.5.1:** *The system should contain a comprehensive, clear, and accessible privacy policy.*
+* **2.5.1** *The system should contain a comprehensive, clear, and accessible privacy policy.*
   * **2.5.1.1.** *The system shall comply with the Law on the Protection of Personal Data No. 6698 (KVKK).*
 <!--
   * **2.5.1.2.** *temp*
