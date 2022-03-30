@@ -22,41 +22,41 @@
 <ul>
 <details>
 
-<summary><strong>1.1.1.1 Authentication</strong></summary>
+<summary><strong>1.1.1 Authentication</strong></summary>
 
-* **1.1.1.1.1 Sign Up**
+* **1.1.1.1 Sign Up**
 
-  * **1.1.1.1.1.1** *Users shall provide their official name, surname, and date of birth.*
+  * **1.1.1.1.1** *Users shall provide their official name, surname, and date of birth.*
 
-  * **1.1.1.1.1.2** *Users shall provide a nickname and e-mail account.*
+  * **1.1.1.1.2** *Users shall provide a nickname and e-mail account.*
 
-  * **1.1.1.1.1.3** *Users shall set a password that is longer than 8 characters and contains at least one upper case letter, one lower-case letter, and one number.* 
-  * **1.1.1.1.1.4** *Users shall confirm the password by writing the same password again.* 
-  * **1.1.1.1.1.5** *Verification codes shall be sent to the email accounts after clicking the "Sign Up" button at the end of the registration page.*
-  * **1.1.1.1.1.6** *Users shall write their verification codes to the page that is shown after the Sign-Up button is clicked.*
-  * **1.1.1.1.1.7** *Users shall be able to select whether they want their official name and surnames to be public or private for other users while registering.*
-  * **1.1.1.1.1.8** *Users shall be able to set 125x125 size profile photos while registering.*
-  * **1.1.1.1.1.9** *Doctors shall be able to register via a special Sign-Up page that is shown after selecting the "I am a doctor" button that is at below the "Sign Up" button.*
-  * **1.1.1.1.1.10** *Doctors shall not be able to select their official names and surnames as private for other users.*
-  * **1.1.1.1.1.11** *Doctors shall provide the same information that users provide.*
-  * **1.1.1.1.1.12** *Doctors shall provide their medical school diploma photo and national ID information for verification.*
-  * **1.1.1.1.1.13** *Doctors shall write the verification code that is sent to their e-mails.*
-  * **1.1.1.1.1.14** *Admins shall be able to validate doctors' information after sign-up is done.*
-  * **1.1.1.1.1.15** *Doctors shall be able to access their accounts after the validation.*
+  * **1.1.1.1.3** *Users shall set a password that is longer than 8 characters and contains at least one upper case letter, one lower-case letter, and one number.* 
+  * **1.1.1.1.4** *Users shall confirm the password by writing the same password again.* 
+  * **1.1.1.1.5** *Verification codes shall be sent to the email accounts after clicking the "Sign Up" button at the end of the registration page.*
+  * **1.1.1.1.6** *Users shall write their verification codes to the page that is shown after the Sign-Up button is clicked.*
+  * **1.1.1.1.7** *Users shall be able to select whether they want their official name and surnames to be public or private for other users while registering.*
+  * **1.1.1.1.8** *Users shall be able to set 125x125 size profile photos while registering.*
+  * **1.1.1.1.9** *Doctors shall be able to register via a special Sign-Up page that is shown after selecting the "I am a doctor" button that is at below the "Sign Up" button.*
+  * **1.1.1.1.10** *Doctors shall not be able to select their official names and surnames as private for other users.*
+  * **1.1.1.1.11** *Doctors shall provide the same information that users provide.*
+  * **1.1.1.1.12** *Doctors shall provide their medical school diploma photo and national ID information for verification.*
+  * **1.1.1.1.13** *Doctors shall write the verification code that is sent to their e-mails.*
+  * **1.1.1.1.14** *Admins shall be able to validate doctors' information after sign-up is done.*
+  * **1.1.1.1.15** *Doctors shall be able to access their accounts after the validation.*
 
-* **1.1.1.1.2. Sign In**
+* **1.1.1.2. Sign In**
 
-  * **1.1.1.1.2.1** *Users shall provide their e-mails and passwords for signing in.*
+  * **1.1.1.2.1** *Users shall provide their e-mails and passwords for signing in.*
 
-  * **1.1.1.1.2.2** *Users shall get a warning message which is " Your e-mail or password is wrong." after the provided e-mail or password is wrong.*
-  * **1.1.1.1.2.2** *Users shall see the main page after signing in successfully.*
-  * **1.1.1.1.2.2** *Users shall be able to reset their passwords when they forgot using the "I forgot my password" mechanism.*
+  * **1.1.1.2.2** *Users shall get a warning message which is " Your e-mail or password is wrong." after the provided e-mail or password is wrong.*
+  * **1.1.1.2.3** *Users shall see the main page after signing in successfully.*
+  * **1.1.1.2.4** *Users shall be able to reset their passwords when they forgot using the "I forgot my password" mechanism.*
 
-* **1.1.1.1.3. Reset Password**
+* **1.1.1.3. Reset Password**
 
-  * **1.1.1.1.3.1** *Users shall provide their e-mail accounts for resetting their passwords.*
+  * **1.1.1.3.1** *Users shall provide their e-mail accounts for resetting their passwords.*
 
-  * **1.1.1.1.3.2** *Users shall be able to select a new password after verifying the code that is sent to their emails.*
+  * **1.1.1.3.2** *Users shall be able to select a new password after verifying the code that is sent to their emails.*
 
 </details>
 
