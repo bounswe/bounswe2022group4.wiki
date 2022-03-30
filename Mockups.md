@@ -22,6 +22,8 @@
 7. She rates the comment.
  <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/MOCKUP1-Page-4.drawio.png" height="720" width="1080"> 
 
+<br />
+<br />
 
 ## SCENARIO II - Removing an Inappropriate Content, Henry David
 ### Action List
@@ -41,13 +43,29 @@
 <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/mockup_admin3.png" height="720" width="1080"> 
 
 
+<br />
+<br />
 
 
 ## SCENARIO III - Helping The Patients and Being Famous, Hagen Loris
+### Action List
 
-| Action #1 #2 #3 |  Action #4 #5  | 
-| ----------- | ----------- |
-| <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/Scenario1-2-3.drawio.png" height="720" width="480"> | <img src="https://github.com/bounswe/bounswe2022group4/blob/master/docs/img/Scenario4-5.drawio.png" height="720" width="480"> | 
+1. Hagen clicks the home button located in the bottom-left section of the homepage.
+2. He slides the screen and browses through the titles and tags of the posts.
+3. He sees a post which has a tag about not commented from a doctor yet.
+
+<img src="https://user-images.githubusercontent.com/69752782/160862401-a1899140-ddc8-4279-b999-8f9e414040e4.png"  width="520"> 
+
+4. He clicks the relevant post.
+
+<img src="https://user-images.githubusercontent.com/69752782/160863351-06414bdf-f5cb-4f71-8494-56ba6576c0fc.png"  width="520"> 
+
+5. He starts reading and leaves comments depending on his doctoral knowledge.
+
+<img src="https://user-images.githubusercontent.com/69752782/160864097-3730a8a9-ed31-4700-bbbf-e4da3b79d274.png"  width="520"> 
+
+
+
 
 
 <br />
