@@ -103,7 +103,7 @@
   * **1.1.1.2.4.5** *Users shall see other users' past comments and post from their profile pages.*
   * **1.1.1.2.4.6** *Users shall have their nicknames visible on their profile pages.*
   * **1.1.1.2.4.7** *Doctors shall have their real names visible on their profile pages.*
-  * **1.1.1.2.4.8** *Users shall have a label above their avatars that indicates they are general users.
+  * **1.1.1.2.4.8** *Users shall have a label above their avatars that indicates they are general users.*
   * **1.1.1.2.4.9** *Doctors shall have a label above their avatars that indicates they are doctors.*
   * **1.1.1.2.4.10** *Admins shall have a label above their avatars that indicates they are admins.*
 </details>
