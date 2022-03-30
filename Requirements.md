@@ -125,6 +125,8 @@
 * **1.2.1.3.** *The system should provide a filtering mechanism by considering the semantic tags and radius of a given geolocation.*
 * **1.2.1.4.** *System shall provide a functionality for searching by the names of the doctors.*
 * **1.2.1.5.** *Search results shall be able to be reordered by like counts.*
+* **1.2.1.6.** *System shall provide a searching mechanism by the categories of the posts.*
+* **1.2.1.7.** *System shall provide a search history for the users.*
 </details>
 
 <details>
