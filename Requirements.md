@@ -235,6 +235,8 @@
 <details>
 <summary><strong>2.1 Reliability Requirements </strong></summary>
 
+* **2.1.1.** *The system shall always run.*
+* **2.1.2.** *The system shall be portable for website and application.*
 
 
 </details>
