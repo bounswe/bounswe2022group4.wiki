@@ -138,6 +138,7 @@
 <summary><strong>1.2.1. Search</strong></summary>
 
 * **1.2.1.1.** *The system should accept a list of keywords.*
+
 * **1.2.1.2.** *The system shall provide a sort option that reorders posts by their posted date.*
 * **1.2.1.3.** *The system shall provide a sort option that reorders posts by their number of comments.*
 * **1.2.1.4.** *The system shall provide a sort option that reorders posts by their number of upvotes.*
