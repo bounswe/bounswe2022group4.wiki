@@ -88,6 +88,9 @@
   * **1.1.2.1.17** *Users shall get a notification after their posts are commented, upvoted, or deleted.*
   * **1.1.2.1.18** *Admins shall get a notification after a post is reported.*
   * **1.1.2.1.19** *Users shall see doctors' comments on posts as top comments.*
+  * **1.1.2.1.20** *Users shall be able to follow or unfollow other users.*
+  * **1.1.2.1.20** *Users shall be able to block or unblock other users.*
+
 
 * **1.1.2.2 Chatting**
 
