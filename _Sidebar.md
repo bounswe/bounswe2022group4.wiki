@@ -10,6 +10,9 @@
 * [Questions](https://github.com/bounswe/bounswe2022group4/wiki/Questions)
 * [User Scenarios](https://github.com/bounswe/bounswe2022group4/wiki/User-Scenarios)
 * [Mockups](https://github.com/bounswe/bounswe2022group4/wiki/Mockups)
+* [Class Diagram](https://github.com/bounswe/bounswe2022group4/wiki/Class-Diagram)
+* [Use Case Diagram](https://github.com/bounswe/bounswe2022group4/wiki/Use-Case-Diagram)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2022group4/wiki/Sequence-Diagrams)
 
 ## :mag: Research
 
