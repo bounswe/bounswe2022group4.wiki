@@ -137,14 +137,14 @@
 <details>
 <summary><strong>1.2.1. Search</strong></summary>
 
-* **1.2.1.1.** *System shall provide a searching mechanism that all users can use to search.*
-
-* **1.2.1.2.** *The system should accept a list of keywords and return a list of posts whose header, semantic tags or descriptions contain any of the given keywords*
-* **1.2.1.3.** *The system should provide a filtering mechanism by considering the semantic tags and radius of a given geolocation.*
-* **1.2.1.4.** *System shall provide a functionality for searching by the names of the doctors.*
-* **1.2.1.5.** *Search results shall be able to be reordered by like counts.*
-* **1.2.1.6.** *System shall provide a searching mechanism by the categories of the posts.*
-* **1.2.1.7.** *System shall provide a search history for the users.*
+* **1.2.1.1.** *The system should accept a list of keywords.*
+* **1.2.1.2.** *The system shall provide a sort option that reorders posts by their posted date.*
+* **1.2.1.3.** *The system shall provide a sort option that reorders posts by their number of comments.*
+* **1.2.1.4.** *The system shall provide a sort option that reorders posts by their number of upvotes.*
+* **1.2.1.5.** *System shall provide a filtering option that filters posts according to their categories.*
+* **1.2.1.6.** *System shall provide a filtering option that filters posts according to their posted date.*
+* **1.2.1.7.** *System shall provide a filtering option that filters posts according to their owners' user type.*
+* **1.2.1.8.** *System shall provide a search history for the users.*
 </details>
 
 <details>
