@@ -164,17 +164,8 @@
 <details>
 <summary><strong>1.2.3. Chatbot</strong></summary>
 
-* **1.2.4.1.** *Chatbot shall understand the general topic of the message.*
-
-* **1.2.4.2.** *Chatbot shall lead to the most relevant page related to the questions of users.*
-
-* **1.2.4.3.** *Chatbot shall be available in the language that is used in the overall app.*
-
-* **1.2.4.4.** *Chatbot shall not produce wrong information, which means the chatbot should not lead users to non-relevant pages.*
-
-* **1.2.4.5.** *Chatbot shall understand the context even if the message is too complex.*
-
-* **1.2.4.6.** *Chatbot shall record statistics of users' interactions with the chatbot in order to improve the chatbot performance.*
+* **1.2.4.1.** *Chatbot shall provide a set of pre-determined questions that users can select between them.
+* **1.2.4.2.** *Chatbot shall write the correct answer to users after users selected a pre-determined question.
 
 </details>
 
