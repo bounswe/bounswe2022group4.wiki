@@ -39,4 +39,20 @@ Elif Tokluoğlu
 | ----------- | ----------- | ----------- | ----------- |
 | Weekly Meeting     | 1h30min   | Meeting   | [Meeting Notes #4]( )  |
 
+</details>
+
+
 <details>
+<summary>
+Erdinç Günaydın
+</summary>
+
+
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Weekly Meeting     | 1h30min   | Meeting   | [Meeting Notes #4]( )  |
+| Mockup Design for Scenario #3| 2h   | Documentation    |   [Related issue](https://github.com/bounswe/bounswe2022group4/issues/47) |
+
+</details>
