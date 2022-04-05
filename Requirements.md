@@ -92,34 +92,26 @@
   * **1.1.2.1.20** *Users shall be able to block or unblock other users.*
 
 
-* **1.1.2.2 Chatting**
-
-  * **1.1.2.2.1** *Users shall be able to send text messages to other users via chat.*
-
-  * **1.1.2.2.2** *Users shall be able to send images to other users via chat.*
-  * **1.1.2.2.3** *Users shall be able to send locations to other users via chat.*
-  * **1.1.2.2.4** *Users shall be able to see only chat messages of themselves, not other users.*
-
-* **1.1.2.3 Chatbot**
+* **1.1.2.2 Chatbot**
   
-  * **1.1.2.3.1** *Users shall be able to ask a question to the chatbot at any time.*
+  * **1.1.2.2.1** *Users shall be able to ask a question to the chatbot at any time.*
 
-  * **1.1.2.3.2** *Users shall be able to ask pre-determined questions suggested by chat bot.*
-  * **1.1.2.3.3** *Users shall be able to see their previous messages to chatbot.*
+  * **1.1.2.2.2** *Users shall be able to ask pre-determined questions suggested by chat bot.*
+  * **1.1.2.2.3** *Users shall be able to see their previous messages to chatbot.*
 
-* **1.1.2.4 Profile Pages**
+* **1.1.2.3 Profile Pages**
   
-  * **1.1.2.4.1** *Users shall have a profile page.*
+  * **1.1.2.3.1** *Users shall have a profile page.*
 
-  * **1.1.2.4.2** *Users shall be able to log out from their profile pages.*
-  * **1.1.2.4.3** *Users shall see other users' user type from their profile pages.*
-  * **1.1.2.4.4** *Users shall see other users' avatars from their profile pages.*
-  * **1.1.2.4.5** *Users shall see other users' past comments and post from their profile pages.*
-  * **1.1.2.4.6** *Users shall have their nicknames visible on their profile pages.*
-  * **1.1.2.4.7** *Doctors shall have their real names visible on their profile pages.*
-  * **1.1.2.4.8** *Users shall have a label above their avatars that indicates they are general users.*
-  * **1.1.2.4.9** *Doctors shall have a label above their avatars that indicates they are doctors.*
-  * **1.1.2.4.10** *Admins shall have a label above their avatars that indicates they are admins.*
+  * **1.1.2.3.2** *Users shall be able to log out from their profile pages.*
+  * **1.1.2.3.3** *Users shall see other users' user type from their profile pages.*
+  * **1.1.2.3.4** *Users shall see other users' avatars from their profile pages.*
+  * **1.1.2.3.5** *Users shall see other users' past comments and post from their profile pages.*
+  * **1.1.2.3.6** *Users shall have their nicknames visible on their profile pages.*
+  * **1.1.2.3.7** *Doctors shall have their real names visible on their profile pages.*
+  * **1.1.2.3.8** *Users shall have a label above their avatars that indicates they are general users.*
+  * **1.1.2.3.9** *Doctors shall have a label above their avatars that indicates they are doctors.*
+  * **1.1.2.3.10** *Admins shall have a label above their avatars that indicates they are admins.*
 </details>
 <\ul>
 
