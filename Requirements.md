@@ -1,7 +1,9 @@
 ## Glossary
 
 * **User:** *A person who uses or interacts with the application.*
-* **Doctor:** *Health care professionals from different specialties.*
+* **Regular User:** *A person who uses or interacts with the application as a registered user.*
+* **Health Professional:** *Health care professionals from different specialties.*
+* **Admin:** *To be updated.*
 * **Patient:** *An individual under certain medical care.*
 * **Disease:** *A pathological process, deviation from a biological norm.*
 * **Illness:** *A feeling or an experience of unhealth which is entirely personal, interior to the person of the patient (No disease can be found.).*
@@ -10,6 +12,7 @@
 * **Authentication:** *The ability to prove that a user is who that person claims to be.*
 * **Forum:** *A medium of open discussion or expression of ideas.*
 * **KVKK:** *The Law on the Protection of Personal Data No. 6698 in Turkey*
+
 
 
 ## 1.Functional Requirements
