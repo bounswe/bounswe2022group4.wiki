@@ -165,8 +165,9 @@
 <details>
 <summary><strong>1.2.3. Chatbot</strong></summary>
 
-* **1.2.4.1.** *Chatbot shall provide a set of pre-determined questions that users can select between them.
-* **1.2.4.2.** *Chatbot shall write the correct answer to users after users selected a pre-determined question.
+* **1.2.4.1.** Chatbot shall provide a set of pre-determined questions that users can select between them.
+
+* **1.2.4.2.** Chatbot shall write the correct answer to users after users selected a pre-determined question.
 
 </details>
 
