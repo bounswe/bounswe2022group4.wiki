@@ -27,3 +27,16 @@ Date: 30.03.2022
 | Mockup Modification and Revision Scenario #2| 1h | Documentation | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/46) |
 
 </details>
+
+
+<details>
+<summary>
+Elif Tokluoğlu
+</summary>
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Weekly Meeting     | 1h30min   | Meeting   | [Meeting Notes #4]( )  |
+
+<details>
