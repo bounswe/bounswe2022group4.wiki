@@ -1,0 +1,12 @@
+<details>
+<summary>
+Elif Tokluoğlu
+</summary>
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Research on Diagrams     | 1h30min   | Research  | [issue#49](https://github.com/bounswe/bounswe2022group4/issues/49), [issue#50](https://github.com/bounswe/bounswe2022group4/issues/50), [issue#51](https://github.com/bounswe/bounswe2022group4/issues/51)  |
+|Preparing UML Diagrams | 4 hours |  |  |
+
+</details>
