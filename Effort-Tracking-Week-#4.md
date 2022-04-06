@@ -56,3 +56,21 @@ Erdinç Günaydın
 | Mockup Design for Scenario #3| 2h   | Documentation    |   [Related issue](https://github.com/bounswe/bounswe2022group4/issues/47) |
 
 </details>
+
+<details>
+<summary>
+Berat Damar
+</summary>
+
+
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Weekly Meeting     | 1h30min   | Meeting   | [Meeting Notes #4]( )  |
+|Documenting Meeting Note |1 h  |Documentation|[Related Issue](https://github.com/bounswe/bounswe2022group4/issues/45) |
+| Mockup Design for Scenario #1| 4h   | Documentation    |   [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/34) |
+|Revised requirements, meeting with Batuhan to add new requirements according to customer feedbacks | 2h |Documentation | [Related](https://github.com/bounswe/bounswe2022group4/wiki/Requirements/_history)|
+
+
+</details>
