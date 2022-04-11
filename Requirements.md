@@ -32,7 +32,7 @@
 
 
 * **1.1.1.1 Sign Up** 
-  * **1.1.1.1.1** *Users shall provide their official name, surname, and date of birth.*
+  * **1.1.1.1.1** *Users shall provide their official name and surname.*
 
   * **1.1.1.1.2** *Users shall provide a nickname and e-mail account.*
 
@@ -55,7 +55,7 @@
 
   * **1.1.1.2.1** *Users shall provide their e-mails and passwords for signing in.*
 
-  * **1.1.1.2.2** *Users shall get a warning message which is " Your e-mail or password is wrong." after the provided e-mail or password is wrong.*
+  * **1.1.1.2.2** *Users shall get a warning message which is " Your e-mail or password is wrong." if the provided e-mail or password is wrong.*
   * **1.1.1.2.3** *Users shall see the main page after signing in successfully.*
   * **1.1.1.2.4** *Users shall be able to reset their passwords when they forgot using the "I forgot my password" mechanism.*
 
@@ -73,7 +73,6 @@
 * **1.1.2.1 Forum**
 
   * **1.1.2.1.1** *Users shall be able to create discussion threads.*
-
   * **1.1.2.1.2** *Users shall be able to comment under other users' post and comments.*
   * **1.1.2.1.3** *Users shall add a title while creating discussion threads.*
   * **1.1.2.1.4** *Users shall add body text to their posts and comments.*
@@ -85,7 +84,7 @@
   * **1.1.2.1.10** *Users shall be able to delete their posts and comments.*
   * **1.1.2.1.11** *Users shall be able to report other users' posts and comments.*
   * **1.1.2.1.12** *Users shall be able to upvote other users' posts and comments.*
-  * **1.1.2.1.13** *Admins shall be able to delete any post or comment.*
+  * **1.1.2.1.13** *Admins shall be able to delete any post or comment if required.*
   * **1.1.2.1.14** *Doctors shall be able to change the categories of any post.*
   * **1.1.2.1.15** *Users shall be able to see all discussion threads.*
   * **1.1.2.1.16** *Users shall be able to refer to an external link in their posts or comments using hyperlinks.*
@@ -94,7 +93,7 @@
   * **1.1.2.1.19** *Users shall see doctors' comments on posts as top comments.*
   * **1.1.2.1.20** *Users shall be able to follow health professionals.*
   * **1.1.2.1.21** *Users shall be able to unfollow health professionals.*
-  * **1.1.2.1.22** *Users shall be able to unfollow categories.*
+  * **1.1.2.1.22** *Users shall be able to follow categories.*
   * **1.1.2.1.23** *Users shall be able to unfollow categories.*
 
 
@@ -109,7 +108,6 @@
 * **1.1.2.3 Profile Pages**
   
   * **1.1.2.3.1** *Users shall have a profile page.*
-
   * **1.1.2.3.2** *Users shall be able to log out from their profile pages.*
   * **1.1.2.3.3** *Users shall see other users' user type from their profile pages.*
   * **1.1.2.3.4** *Users shall see other users' avatars from their profile pages.*
@@ -175,11 +173,11 @@
 
 * **1.2.5.1.** *The system should give users and doctors the option to enable/disable the notification system for themselves.*
 
-* **1.2.5.2.** *The system should send a notification to the user/doctor when new post created with followed tags.*
+* **1.2.5.2.** *The system should send a notification to a user when a new post is created with followed tags.*
 
-* **1.2.5.3.** *The system should have a notification settings about created, replied and followed posts.*
-  * **1.2.5.3.1.** *Notification settings should include notify only a doctor replied and notify when any person replied conditions.*
-  * **1.2.5.3.2.** *Notification settings should have a option about stop getting notifications from that post*
+* **1.2.5.3.** *The system should have notification settings about created, replied, and followed posts.*
+  * **1.2.5.3.1.** *Notification settings should include notifying only a doctor replied and notify when any person replied conditions.*
+  * **1.2.5.3.2.** *Notification settings should have an option to stop getting notifications from a post.*
 
 * **1.2.5.4.** *The system shall send a notification when a user reports an inappropriate post*
 
@@ -194,7 +192,7 @@
 
 * **1.2.5.3.** *The system shall show the category of a post at the lower-left corner of every post.*
 
-* **1.2.5.4.** *The system shall recommend posts from followed doctors or users or top liked posts.*
+* **1.2.5.4.** *The system shall recommend posts from followed users and categories.*
 
 * **1.2.5.5.** *The system shall delete the whole discussion thread if the main post is deleted.*
 
@@ -219,9 +217,8 @@
 
 * **1.2.6.3.** *Admins shall be able to delete posts and comments.*
 
-* **1.2.6.4.** *Admins shall be able to see registeration requests from doctors.*
+* **1.2.6.4.** *Admins shall be able to see validation requests from doctors.*
 
-* **1.2.6.5.** *Admins shall be able to accept registeration requests from doctors.*
 
 </details>
 
@@ -237,29 +234,32 @@
 <details>
 <summary><strong>2.1 Reliability Requirements </strong></summary>
 
-* **2.1.1.** *The system shall always run up to 158.000 users.*
+* **2.1.1.** *The system shall always run up to 2000 users.*
 * **2.1.2.** *The system shall be portable for website and application.*
+* **2.1.3.** *The system shall respond to any user no later than 4 seconds.*
 
 
 </details>
 <details>
-<summary><strong>2.2 Availability and Accessibility Requirements </strong></summary>
+<summary><strong>2.2 Availability Requirements </strong></summary>
 
-* **2.1.1.** *The system language shall be English. *
-* **2.1.2.** *The system shall have a native Android application and web application available in Chrome and Firefox.*
-* **2.1.3.** *The system shall provide the same features both in web and android applications.*
+* **2.1.1.** *The system language shall be English.*
+* **2.1.2.** *The system shall be available as a native web application in browsers.*
+* **2.1.3.** *The system shall be available as a native mobile application on Android platforms.*
+
 
 </details>
 
 <details>
 <summary><strong>2.3 Security </strong></summary>
 
-* **2.3.1.** *The system should prevent various cyber attacks by providing SSL certificate to its users (HTTPS).*
-* **2.3.2.** *The system should perform input validation properly wherever input is received such as forms, chatbot etc.*
+* **2.3.1.** *The system should prevent various cyber-attacks by providing SSL certificates to its users (HTTPS).*
+* **2.3.2.** *The system should perform input validation properly wherever input is received such as forms, chatbot, etc.*
 * **2.3.3.** *The system should provide an access control policy such that users cannot act outside of their intended permission.*
-* **2.3.4.** *The system should use two-factor or multi-factor authentication for users trying to log into their accounts.*
-* **2.3.5.** *The system must properly implement security configurations and perform any necessary hardening.*
-* **2.3.6.** *The system must ensure an ongoing plan for monitoring, triaging, and applying updates or configuration changes for the lifetime of the application.
+* **2.3.4.** *The system should use two-factor authentication for users trying to log into their accounts.*
+* **2.3.5.** *The system should properly implement security configurations and perform any necessary hardening.*
+* **2.3.6.** *The system should ensure an ongoing plan for monitoring, triaging, and applying updates or configuration changes for the lifetime of the application.
+* **2.3.7.** *The system shall use the HTTPS protocol to transfer encrypted data over the web.*
 
 </details>
 
@@ -269,15 +269,7 @@
 
 * **2.4.1.** *The annotations should be compliant with the [W3C Web Annotation Data Model.](https://www.w3.org/TR/annotation-model/)*
 
-<!---
 
-  * **2.1.1.** *temp*
-  * **2.1.2.** *temp*
-  * **2.1.3.** *temp*
- * **2.2 temp.**
-  * **2.2.1.** *temp*
-
--->
 
 
 </details>
@@ -286,12 +278,11 @@
 <summary><strong>2.5. Legal Requirements </strong></summary>
 
 * **2.5.1** *The system should contain a comprehensive, clear, and accessible privacy policy.*
-  * **2.5.1.1.** *The system shall comply with the Law on the Protection of Personal Data No. 6698 (KVKK).*
-<!--
-  * **2.5.1.2.** *temp*
-* **2.6.2 temp.**
-  * **2.6.2.1.** *temp*
- -->
+* **2.5.2.** *The system shall comply with the Law on the Protection of Personal Data No. 6698 (KVKK).*
+* **2.5.3.** *The system shall comply with [GDPR](https://gdpr-info.eu/).*
+* **2.5.4.** *Users shall accept the privacy policy suggested when registering.*
+
+
 
 
 </details>
