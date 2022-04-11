@@ -10,3 +10,17 @@ Elif Tokluoğlu
 |Preparing UML Diagrams | 4 hours |  |  |
 
 </details>
+
+<details>
+<summary>
+Yusuf Bayındır
+</summary>
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+|Preparing UML Class Diagrams | 4 hours | Documentation |  [issue#52](https://github.com/bounswe/bounswe2022group4/issues/52) |
+
+</details>
+
+
