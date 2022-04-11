@@ -1,17 +1,25 @@
 ## Glossary
 
 * **User:** *A person who uses or interacts with the application.*
+* **Guest:** *A person who uses or interacts with the application as an unregistered user.*
 * **Regular User:** *A person who uses or interacts with the application as a registered user.*
 * **Health Professional:** *Health care professionals from different specialties.*
-* **Admin:** *To be updated.*
-* **Category:** *To be updated.*
+* **Admin:** * A  user type that has special privileges to manage the system.*
+
+* **Category:** *Any medical specialty or subspecialty.*
+* **Post:** *Piece of writings with attachments under categories that are intended to share a medical experience or domain-specific knowledge.*
+* **Tag:** *An entity denoting a feature about a post.*
+* **Comment:** *Tool of communication and discussion under a post.*
+* **Tool:** *Some medical tests like BMI calculator, Body Surface Area Calculator, etc.*
+* **Timeline:** *Medium of displaying posts under followed categories and of health professionals.*
+* **Location:** *The physical address of a user.*
 * **Patient:** *An individual under certain medical care.*
 * **Disease:** *A pathological process, deviation from a biological norm.*
 * **Illness:** *A feeling or an experience of unhealth which is entirely personal, interior to the person of the patient (No disease can be found.).*
 * **Symptom:** *Any indication of disease perceived by the patient.*
 * **Drug:** *Any substance, other than food, used in the prevention, diagnosis, alleviation, treatment, or cure of disease.*
 * **Authentication:** *The ability to prove that a user is who that person claims to be.*
-* **Forum:** *A medium of open discussion or expression of ideas.*
+* **Forum:** *A medium for sharing a medical experience or domain-specific knowledge via posts.*
 * **KVKK:** *The Law on the Protection of Personal Data No. 6698 in Turkey*
 
 
