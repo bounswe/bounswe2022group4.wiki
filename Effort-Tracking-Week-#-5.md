@@ -19,7 +19,8 @@ Yusuf Bayındır
 
 | Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
-|Preparing UML Class Diagrams | 4 hours | Documentation |  [issue#52](https://github.com/bounswe/bounswe2022group4/issues/52) |
+|Preparing UML Class Diagrams | 4h | Documentation |  [issue#52](https://github.com/bounswe/bounswe2022group4/issues/52) |
+|Revision of Glossary|  45min |  |  [issue#53](https://github.com/bounswe/bounswe2022group4/issues/53) |
 
 </details>
 
