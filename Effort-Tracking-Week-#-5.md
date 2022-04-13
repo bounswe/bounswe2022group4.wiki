@@ -24,4 +24,17 @@ Yusuf Bayındır
 
 </details>
 
+<details>
+<summary>
+Umut Deniz Şener
+</summary>
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+|Research on UML Diagrams | 4h | Design |  [issue#63] (https://github.com/bounswe/bounswe2022group4/issues/63) |
+|Prepare Use Case Diagram and Update Requirements| 7h | Documentation | [issue#69] (https://github.com/bounswe/bounswe2022group4/issues/69) |
+
+</details>
+
 
