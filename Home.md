@@ -1,5 +1,7 @@
-## About ##
+## 💁  About Project ##
 We're developing a medical experience-sharing platform where users can search for information, share experiences, and read about the experiences of others as a group of Boğaziçi University Computer Engineering students. Here is the wiki index page of our group which includes links to team members.
+
+The detailed information about our projects are listed in below.
 <!--
 # Cmpe 352-451 Group 4
 
@@ -7,16 +9,31 @@ We're developing a medical experience-sharing platform where users can search fo
 -->
 
 
-## Publishments
+## 🔍  Publishments
 
 * [Git Research](https://github.com/bounswe/bounswe2022group4/wiki/Git-Research) - Research on version control systems focused on Git as a distributed VCS.
 * [Github Repository Examples](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples) - Several GitHub repositories to get perspectives on Github repositories, group contributed software development, open-source projects.
 
-## How to Use
+## ⏰ Communication Plan
 
-*One day...*
+* You can find our communication plan [here](https://github.com/bounswe/bounswe2022group4/wiki/Communication-Plan)
 
-## How to Contribute
+## 🖥️  Project
+
+* [Project Requirements](https://github.com/bounswe/bounswe2022group4/wiki/Requirements)
+* [User Scenarios](https://github.com/bounswe/bounswe2022group4/wiki/User-Scenarios)
+* [Mockups](https://github.com/bounswe/bounswe2022group4/wiki/Mockups)
+* [Use Case Diagram](https://github.com/bounswe/bounswe2022group4/wiki/Use-Case-Diagram)
+* [Class Diagram](https://github.com/bounswe/bounswe2022group4/wiki/Class-Diagram)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2022group4/wiki/Sequence-Diagrams)
+
+## 📝 Meeting Notes
+* [Meeting #1 - 05.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022)
+* [Meeting #2 - 14.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022)
+* [Meeting #3 - 19.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%233,-19.03.2022)
+* [Meeting #4 - 24.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%234,-24.03.2022)
+
+## ▶️ How to Contribute
 
 Please follow these steps before contributing to the project.
 
@@ -28,10 +45,6 @@ Please follow these steps before contributing to the project.
 
 ## :information_desk_person: Team Members
 
-<details>
-  <summary>
-    Active Members
-  </summary> 
   
   * [Berat Damar](https://github.com/bounswe/bounswe2022group4/wiki/Berat-Damar)
   * [Umut Deniz Şener](https://github.com/bounswe/bounswe2022group4/wiki/Umut-Deniz-%C5%9Eener)
@@ -45,11 +58,13 @@ Please follow these steps before contributing to the project.
   * Hatice Kübra Aksu
   * [Yiğit Can Özkaya](https://github.com/bounswe/bounswe2022group4/wiki/Yigit-Can-Ozkaya)
   
-</details>
+## 📋  Effort Tracking
 
-<details>
-  <summary>
-    Former Members
-  </summary> 
+* [Week 1](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%231)
+* [Week 2](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%232)
+* [Week 3](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%233)
+* [Week 4](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%234)
+* [Week 5](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%23-5)
+* [Week 6](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%236) 
 </details>
 
