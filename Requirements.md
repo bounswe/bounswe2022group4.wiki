@@ -11,7 +11,7 @@
 * **Tag:** *An entity denoting a feature about a post.*
 * **Comment:** *Tool of communication and discussion under a post.*
 * **Tool:** *Some medical tests like BMI calculator, Body Surface Area Calculator, etc.*
-* **Timeline:** *Medium of displaying posts under followed categories and of health professionals.*
+* **Timeline:** *Medium of displaying posts under followed categories and of followed health professionals.*
 * **Location:** *The physical address of a user.*
 * **Patient:** *An individual under certain medical care.*
 * **Disease:** *A pathological process, deviation from a biological norm.*
