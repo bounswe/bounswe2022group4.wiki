@@ -74,3 +74,17 @@ Berat Damar
 
 
 </details>
+
+<details>
+<summary>
+Umut Deniz Şener
+</summary>
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Attending the weekly meeting   |  1.5 h   | Meeting  | [Meeting](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%234,-24.03.2022) |
+| Make research and update scenario for doctor role| 3 hours    | Documentation   |  [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/33)|
+
+
+</details>
