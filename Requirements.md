@@ -4,12 +4,13 @@
 * **Guest:** *A person who uses or interacts with the application as an unregistered user.*
 * **Regular User:** *A person who uses or interacts with the application as a registered user.*
 * **Health Professional:** *Health care professionals from different specialties.*
-* **Admin:** * A  user type that has special privileges to manage the system.*
+* **Admin:** *A  user type that has special privileges to manage the system.*
 
 * **Category:** *Any medical specialty or subspecialty.*
 * **Chatbot:** *Application that simulates conversation with human users.*
 * **Follow:** *Feature that user can use for tracking the discussion thread.*
 * **Unfollow:** *Feature that user can use for untracking the discussion thread.*
+* **Discussion Thread:** *Series of posts in forum or comment section that revolves around a single focused topic.*
 * **Post:** *Piece of writings with attachments under categories that are intended to share a medical experience or domain-specific knowledge.*
 * **Tag:** *An entity denoting a feature about a post.*
 * **Comment:** *Tool of communication and discussion under a post.*
