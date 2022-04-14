@@ -67,9 +67,9 @@
   * **1.1.1.1.6** *Users shall write their verification codes to the page that is shown after the Sign-Up button is clicked.*
   * **1.1.1.1.7** *Doctors shall be able to register as privileged health professional user.*
   * **1.1.1.1.8** *Doctors shall provide the very same information that users provide.*
-  * **1.1.1.1.9** *Doctors shall provide their medical school diploma photo and national ID information for verification.*
+  * **1.1.1.1.9** *Doctors shall provide their national ID information for verification.*
   * **1.1.1.1.10** *Doctors shall write the verification code that is sent to their e-mails.*
-  * **1.1.1.1.11** *Admins shall be able to validate doctors' information after sign-up is done.*
+  * **1.1.1.1.11** *Doctors shall be verified using their national ID.*
   * **1.1.1.1.12** *Doctors shall be privileged after their accounts validated.*
 
 
