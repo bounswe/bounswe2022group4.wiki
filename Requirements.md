@@ -20,6 +20,7 @@
 * **Homepage:** *The introductory page of the application.*
 * **Search:** *The functionality that enables users to search a content in application.*
 * **Chat:** *Format that allows users to communicate with other users online.*
+* **Upvote:** *Feature that allows users to signal their approval or support for a post.*
 * **Post:** *Piece of writings with attachments under categories that are intended to share a medical experience or domain-specific knowledge.*
 * **Tag:** *An entity denoting a feature about a post.*
 * **Comment:** *Tool of communication and discussion under a post.*
