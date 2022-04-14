@@ -35,3 +35,16 @@ Elif Tokluoğlu
 | [Research on W3C Data Annotation Model](https://github.com/bounswe/bounswe2022group4/wiki/W3C-Web-Annotation-Data-Model) | 1h | Research  | [issue80](https://github.com/bounswe/bounswe2022group4/issues/80)|
 
 </details>
+
+<details>
+<summary>
+Miraç Batuhan Malazgirt
+</summary>
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+|  |  |  | |
+
+
+</details>
