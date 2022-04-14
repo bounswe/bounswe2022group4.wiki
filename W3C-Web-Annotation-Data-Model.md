@@ -2,4 +2,21 @@ The Web Annotation Data Model provides an extensible, interoperable framework fo
 
 An annotation is considered to be a set of connected resources, typically including a body and target, and conveys that the body is related to the target.
 
-<img src="https://commons.wikimedia.org/wiki/File:Web-anno-intro.png" height="320">
+The Web Annotation Data Model is defined using the following basic principles:
+
+* An Annotation is a rooted, directed graph that represents a relationship between resources.
+* There are two primary types of resource that participate in this relationship, Bodies and Targets.
+* Annotations have 0 or more Bodies.
+* Annotations have 1 or more Targets.
+* The content of the Body resources is related to, and typically "about", the content of the Target resources.
+* Annotations, Bodies and Targets may have their own properties and relationships, typically including creation and descriptive information.
+* The intent behind the creation of an Annotation or the inclusion of a particular Body or Target is an important property and represented by a Motivation resource.
+
+
+Basic model of annotation
+
+![](https://www.researchgate.net/profile/Silvio-Domingos-Cardoso/publication/335855691/figure/fig4/AS:803979143430144@1568694973520/W3C-web-annotation-data-model.png)
+
+An example of an annotation model
+
+![image](https://www.w3.org/TR/2014/WD-annotation-model-20141211/images/choice.png)
