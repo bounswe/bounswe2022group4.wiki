@@ -4,7 +4,11 @@
 
 The Web Annotation Data Model provides an extensible, interoperable framework for expressing annotations such that they can easily be shared between platforms, with sufficient richness of expression to satisfy complex requirements while remaining simple enough to also allow for the most common use cases, such as attaching a piece of text to a single web resource.
 
+Annotations can be used to "provide a trace of use; third party commentary; information sharing; information filtering; semantic labeling of document content; and enhanced search". Annotations can help readers discover new content by subscribing to annotation feeds. They can also share annotations, thereby creating communities of common interests. Publishers can use annotations to add value to their content. Many systems are using annotations for online collaboration.
+
 An annotation is considered to be a set of connected resources, typically including a body and target, and conveys that the body is related to the target.
+
+Annotations can be used to link resources together, being referenced as the Body and Target. The Target resource is always an External Web Resource, but the Body may also be embedded within the Annotation. External Web Resources may be separately dereferenced to retrieve a representation of their state, whereas the embedded Body does not need to be dereferenced as the representation is included within the Annotation's representation.
 
 The Web Annotation Data Model is defined using the following basic principles:
 
@@ -38,7 +42,32 @@ An example of an annotation model
 
 </code></pre>
 
+**Example External Web Resources:**
+
+<pre><code>
+
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "http://example.org/anno2",
+  "type": "Annotation",
+  "body": {
+    "id": "http://example.org/analysis1.mp3",
+    "format": "audio/mpeg",
+    "language": "fr"
+  },
+  "target": {
+    "id": "http://example.gov/patent1.pdf",
+    "format": "application/pdf",
+    "language": ["en", "ar"],
+    "textDirection": "ltr",
+    "processingLanguage": "en"
+  }
+}
+
+</code></pre>
+
 # References
 * https://www.w3.org/TR/annotation-model/
 * https://web.hypothes.is/blog/annotation-is-now-a-web-standard/
 * https://en.wikipedia.org/wiki/Annotation
+* https://devopedia.org/web-annotation#summary
