@@ -40,6 +40,6 @@ Q4-) We think that doctors should be identify their naitonal ID information for 
 Q5-) We think that following a user that is not a doctor should not be in our project. It is out of context of the project.Is it?
 * *This is up to you.*
 
-Costomer say that your requirements are not enough for that stage. You should add more specific requirements. You can associate your systems with real system to make easy to design. 
+Costumer say that your requirements are not enough for that stage. You should add more specific requirements. You can associate your systems with real system to make easy to design. 
 
 
