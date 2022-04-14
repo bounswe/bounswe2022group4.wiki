@@ -11,6 +11,7 @@
 * **Follow:** *Feature that user can use for tracking the discussion thread.*
 * **Unfollow:** *Feature that user can use for untracking the discussion thread.*
 * **Discussion Thread:** *Series of posts in forum or comment section that revolves around a single focused topic.*
+* **Notification:** *The action to notify users.*
 * **Post:** *Piece of writings with attachments under categories that are intended to share a medical experience or domain-specific knowledge.*
 * **Tag:** *An entity denoting a feature about a post.*
 * **Comment:** *Tool of communication and discussion under a post.*
