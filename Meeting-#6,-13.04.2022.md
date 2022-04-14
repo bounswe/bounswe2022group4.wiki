@@ -38,7 +38,7 @@
 
 | Task | Assignees | Deadline | Reviewers | Review Deadline |
 |-|-|-|-|-|
-| Preparing Title Page and Index | Miraç Batuhan Malazgirt, Oğuzhan Tok | Friday, 15 April 2022, 10:00 AM | Erdinç Günaydın | Friday, 15 April 2022, 20:00 AM  |
+| Preparing Title Page and Index | Yusuf Bayındır | Friday, 15 April 2022, 10:00 AM | Erdinç Günaydın | Friday, 15 April 2022, 20:00 AM  |
 | Executive Summary | Yusuf Bayındır, Sanberk Serbest | Friday, 15 April 2022, 10:00 AM | Miraç Batuhan Malazgirt | Friday, 15 April 2022, 20:00 AM  |
 | List and status of deliverables and evaluation of them | Elif Tokluoğlu, Berat Damar | Friday, 15 April 2022, 10:00 AM | Sanberk Serbest | Friday, 15 April 2022, 20:00 AM  |
 | Evaluation of tools | Sanberk Serbest | Friday, 15 April 2022, 10:00 AM | Yusuf Bayındır | Friday, 15 April 2022, 20:00 AM  |
