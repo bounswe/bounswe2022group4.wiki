@@ -56,3 +56,4 @@
 
 ## :pencil: Costumer Meeting Notes
 * [Costumer Meeting 1](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-1)
+* [Costumer Meeting 2](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-2)
