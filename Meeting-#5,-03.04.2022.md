@@ -1,8 +1,10 @@
 ## Agenda
 
 * Improving requirements and the glossary page.
-* Designing new Mock-up based on costumer feedbacks. 
-* Assessing the wiki and sidebar appearance.
+* Research on UML diagrams.
+* Creating Use Case Diagram.
+* Creating Class Diagram.
+* Creating Sequence Diagrams.
 
 ## Meeting Details
 
@@ -14,7 +16,6 @@
 
 ## Attendees/Highlights
 
-- [X] Emre Yılmaz
 - [X] Yusuf Bayındır
 - [X] Berat Damar
 - [X] Erdinç Günaydın
@@ -23,14 +24,13 @@
 - [X] Oğuzhan Tok
 - [X] Sanberk Serbest
 - [X] Elif Tokluoğlu
-- [X] Hatice Kübra Aksu
 - [X] Yiğit Can Özkaya
 
 ## Discussion
 
-* All requirements are examined and determined new requirements based on co-decision in more detail.
-* The mobil appearance of the project is determined.
-* Developing new Mock-ups for new requirements is determined and assigned.
+* Tool for drawing the UML diagrams is determined.
+* Extra resources discussed to learn UML diagrams better.
+* UML diagrams are assigned.
 
 
 
