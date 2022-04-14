@@ -35,3 +35,8 @@ An example of an annotation model
 }
 
 </code></pre>
+
+# References
+* https://www.w3.org/TR/annotation-model/
+* https://web.hypothes.is/blog/annotation-is-now-a-web-standard/
+* https://en.wikipedia.org/wiki/Annotation
