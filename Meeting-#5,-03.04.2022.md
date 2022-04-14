@@ -38,9 +38,9 @@
 
 | Task | Assignees | Deadline | Reviewers | Review Deadline |
 |-|-|-|-|-|
-| Preparing new Mock-up for Admin Role | Miraç Batuhan Malazgirt, Sanberk Serbest, Oğuzhan Tok | Wednesday, 30 March 2022, 11:00 AM | Erdinç Günaydın | Wednesday, 30 March 2022, 12:00 AM  |
-| Preparing new Mock-up for Doctor Role | Umut Deniz Şener, Erdinç Günaydın, Yiğit Can Özkaya| Wednesday, 30 March 2022, 11:00 AM | Yiğit Can Özkaya | Wednesday, 30 March 2022, 12:00 AM |
-| Preparing Mock-up for regular User Role | Yusuf Bayındır, Berat Damar, Elif Tokluoğlu | Wednesday, 30 March 2022, 12:00 AM| Umut Deniz Şener| Friday, 30 March 2022, 12:00 AM |
+| Preparing Use Case Diagram | Everyone | Wednesday, 13 April 2022, 11:00 AM | Miraç Batuhan Malazgirt, Umut Deniz Şener, Berat Damar  | Wednesday, 13 April 2022, 12:00 AM  |
+| Preparing Class Diagram | Everyone | Wednesday, 13 April 2022, 11:00 AM | Yiğit Can Özkaya, Yusuf Bayındır, Elif Tokluoğlu | Wednesday, 13 April 2022, 12:00 AM |
+| Preparing Sequence Diagrams | Everyone | Wednesday, 30 March 2022, 12:00 AM | Erdinç Günaydın, Oğuzhan Tok, Sanberk Serbest | Thursday, 14 April 2022, 12:00 AM |
 | Improving Glossary | Everyone | Wednesday, 30 March 2022, 11:00 AM | Hatice Kübra Aksu, Abdurrahman Emre Yılmaz | Wednesday, 30 March 2022, 12:00 AM |
 | Improving their assigned requirements sections based on customer meeting and ideas of team members | Everyone | Wednesday, 30 March 2022, 11:00 AM | [Week #2 Reviewers](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022) | Wednesday, 30 March 2022, 12:00 AM |
 | Preparing week #4 meeting notes | Berat Damar  | Wednesday, 30 March 2022, 11:00 AM | Sanberk Serbest| Wednesday, 30 March 2022, 12:00 AM |
