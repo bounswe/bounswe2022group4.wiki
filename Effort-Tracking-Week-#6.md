@@ -21,6 +21,17 @@ Erdinç Günaydın
 | ----------- | ----------- | ----------- | ----------- |
 | Research about Sequence Diagrams and Detecting Sequence Diagram Headers | 2h | Research and Arrangement  | [issue55](https://github.com/bounswe/bounswe2022group4/issues/55)|
 
-
 </details>
 
+<details>
+<summary>
+ElifTokluoğlu
+</summary>
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Preparing sequence diagrams | 2h | Design  | |
+
+
+</details>
