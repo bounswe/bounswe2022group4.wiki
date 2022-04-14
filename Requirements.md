@@ -67,7 +67,7 @@
   * **1.1.1.1.6** *Users shall write their verification codes to the page that is shown after the Sign-Up button is clicked.*
   * **1.1.1.1.7** *Doctors shall be able to register as privileged health professional user.*
   * **1.1.1.1.8** *Doctors shall provide the very same information that users provide.*
-  * **1.1.1.1.9** *Doctors shall provide their national ID information for verification.*
+  * **1.1.1.1.9** *Doctors shall provide their national ID information for verification and their proficiency.*
   * **1.1.1.1.10** *Doctors shall write the verification code that is sent to their e-mails.*
   * **1.1.1.1.11** *Doctors shall be verified using their national ID.*
   * **1.1.1.1.12** *Doctors shall be privileged after their accounts validated.*
@@ -117,7 +117,7 @@
   * **1.1.2.1.21** *Users shall be able to unfollow health professionals.*
   * **1.1.2.1.22** *Users shall be able to follow categories.*
   * **1.1.2.1.23** *Users shall be able to unfollow categories.*
-
+  
 
 * **1.1.2.2 Profile Pages**
   
@@ -152,10 +152,10 @@
 * **1.2.1.2.** *The system shall provide a sort option that reorders posts by their posted date.*
 * **1.2.1.3.** *The system shall provide a sort option that reorders posts by their number of comments.*
 * **1.2.1.4.** *The system shall provide a sort option that reorders posts by their number of upvotes.*
-* **1.2.1.5.** *System shall provide a filtering option that filters posts according to their categories.*
-* **1.2.1.6.** *System shall provide a filtering option that filters posts according to their posted date.*
-* **1.2.1.7.** *System shall provide a filtering option that filters posts according to their owners' user type.*
-* **1.2.1.1.** *The system should accept a tag.*
+* **1.2.1.5.** *The system shall provide a filtering option that filters posts according to their categories.*
+* **1.2.1.6.** *The system shall provide a filtering option that filters posts according to their posted date.*
+* **1.2.1.7.** *The system shall provide a filtering option that filters posts according to their owners' user type.*
+* **1.2.1.8.** *The system should provide a option for searching a doctor.*
 
 
 </details>
