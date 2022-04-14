@@ -131,6 +131,15 @@
   * **1.1.2.2.8** *Users shall have a label above their avatars that indicates they are general users.*
   * **1.1.2.2.9** *Doctors shall have a label above their avatars that indicates they are doctors.*
   * **1.1.2.2.10** *Admins shall have a label above their avatars that indicates they are admins.*
+
+* **1.1.2.3 Messaging**
+
+  * **1.1.2.2.1** *Users shall be able to send text messages to each other.*
+  * **1.1.2.2.2** *Users shall be able to block another user.*
+  * **1.1.2.2.3** *Users shall be able to unblock a user that they blocked.*
+  * **1.1.2.2.4** *Users shall be able to send messages to another users who block them.*
+  * **1.1.2.2.5** *Users shall not be able to receive messages from another users who they block.*
+
 </details>
 <\ul>
 
