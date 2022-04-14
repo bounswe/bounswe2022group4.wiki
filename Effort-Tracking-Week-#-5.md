@@ -38,3 +38,15 @@ Umut Deniz Şener
 </details>
 
 
+<details>
+<summary>
+Miraç Batuhan Malazgirt 
+</summary>
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+
+
+</details>
+
