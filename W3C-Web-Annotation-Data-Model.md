@@ -1,3 +1,5 @@
+## W3C Web Annotation Data Model
+
 **What is Web Annotation Data Model?**
 
 The Web Annotation Data Model provides an extensible, interoperable framework for expressing annotations such that they can easily be shared between platforms, with sufficient richness of expression to satisfy complex requirements while remaining simple enough to also allow for the most common use cases, such as attaching a piece of text to a single web resource.
