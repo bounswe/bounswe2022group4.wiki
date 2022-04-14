@@ -22,6 +22,7 @@
 * **Chat:** *Format that allows users to communicate with other users online.*
 * **Upvote:** *Feature that allows users to signal their approval or support for a post.*
 * **Validate:** *Check the accuracy of a document.*
+* **Sort:** *Put the data in a certain place or rank according to a class.*
 * **Post:** *Piece of writings with attachments under categories that are intended to share a medical experience or domain-specific knowledge.*
 * **Tag:** *An entity denoting a feature about a post.*
 * **Comment:** *Tool of communication and discussion under a post.*
