@@ -7,6 +7,9 @@
 * **Admin:** * A  user type that has special privileges to manage the system.*
 
 * **Category:** *Any medical specialty or subspecialty.*
+* **Chatbot:** *Application that simulates conversation with human users.*
+* **Follow:** *Feature that user can use for tracking the discussion thread.*
+* **Unfollow:** *Feature that user can use for untracking the discussion thread.*
 * **Post:** *Piece of writings with attachments under categories that are intended to share a medical experience or domain-specific knowledge.*
 * **Tag:** *An entity denoting a feature about a post.*
 * **Comment:** *Tool of communication and discussion under a post.*
