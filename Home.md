@@ -33,6 +33,8 @@ The detailed information about our projects are listed in below.
 * [Meeting #2 - 14.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022)
 * [Meeting #3 - 19.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%233,-19.03.2022)
 * [Meeting #4 - 24.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%234,-24.03.2022)
+* [Meeting #5 - 03.04.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%235,-03.04.2022)
+* [Meeting #6 - 13.04.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%236,-13.04.2022)
 
 ## :pencil: Costumer Meeting Notes
 * [Costumer Meeting #1 - 23.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-1)
