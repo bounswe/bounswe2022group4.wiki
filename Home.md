@@ -13,6 +13,7 @@ The detailed information about our projects are listed in below.
 
 * [Git Research](https://github.com/bounswe/bounswe2022group4/wiki/Git-Research) - Research on version control systems focused on Git as a distributed VCS.
 * [Github Repository Examples](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples) - Several GitHub repositories to get perspectives on Github repositories, group contributed software development, open-source projects.
+* [W3C Web Annotation Data Model](https://github.com/bounswe/bounswe2022group4/wiki/W3C-Web-Annotation-Data-Model) - Research on web annotation data model, basic examples.
 
 ## ⏰ Communication Plan
 
