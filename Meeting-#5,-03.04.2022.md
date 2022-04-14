@@ -42,5 +42,5 @@
 | Preparing Use Case Diagram | Everyone | Wednesday, 13 April 2022, 11:00 AM | Miraç Batuhan Malazgirt, Umut Deniz Şener, Berat Damar  | Thursday, 14 April 2022, 12:00 AM  |
 | Preparing Class Diagram | Everyone | Wednesday, 13 April 2022, 11:00 AM | Yiğit Can Özkaya, Yusuf Bayındır, Elif Tokluoğlu | Thursday, 14 April 2022, 12:00 AM |
 | Preparing Sequence Diagrams | Everyone | Wednesday, 30 March 2022, 12:00 AM | Erdinç Günaydın, Oğuzhan Tok, Sanberk Serbest | Thursday, 14 April 2022, 12:00 AM |
-| Improving their assigned requirements sections based on customer meeting and ideas of team members | Everyone | Wednesday, 13 April 2022, 11:00 AM | [Week #2 Reviewers](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022) | Thursday, 14 April 2022, 12:00 AM |
+| Improving their assigned requirements sections based on customer meeting and ideas of team members | Everyone | Wednesday, 13 April 2022, 11:00 AM | Miraç Batuhan Malazgirt | Thursday, 14 April 2022, 12:00 AM |
 | Preparing week #5 meeting notes | Umut Deniz Şener  | Wednesday, 13 April 2022, 11:00 AM | Yusuf Bayındır | Thursday, 14 April 2022, 12:00 AM |
