@@ -10,7 +10,7 @@
 |-|-|
 | Meeting Time | 18.00 - 19.30 |
 | Location | Teams Meeting |
-| Note Taker | Berat Damar |
+| Note Taker | Umut Deniz Şener |
 
 ## Attendees/Highlights
 
