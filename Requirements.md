@@ -119,25 +119,18 @@
   * **1.1.2.1.23** *Users shall be able to unfollow categories.*
 
 
-
-* **1.1.2.2 Chatbot**
+* **1.1.2.2 Profile Pages**
   
-  * **1.1.2.2.1** *Users shall be able to enter a keyword summarizing their problem to the chatbot at any time.*
-  * **1.1.2.2.2** *Users shall be able to see their previous messages to chatbot.*
-
-
-* **1.1.2.3 Profile Pages**
-  
-  * **1.1.2.3.1** *Users shall have a profile page.*
-  * **1.1.2.3.2** *Users shall be able to log out from their profile pages.*
-  * **1.1.2.3.3** *Users shall see other users' user type from their profile pages.*
-  * **1.1.2.3.4** *Users shall see other users' avatars from their profile pages.*
-  * **1.1.2.3.5** *Users shall see other users' past comments and post from their profile pages.*
-  * **1.1.2.3.6** *Users shall have their nicknames visible on their profile pages.*
-  * **1.1.2.3.7** *Doctors shall have their real names visible on their profile pages.*
-  * **1.1.2.3.8** *Users shall have a label above their avatars that indicates they are general users.*
-  * **1.1.2.3.9** *Doctors shall have a label above their avatars that indicates they are doctors.*
-  * **1.1.2.3.10** *Admins shall have a label above their avatars that indicates they are admins.*
+  * **1.1.2.2.1** *Users shall have a profile page.*
+  * **1.1.2.2.2** *Users shall be able to log out from their profile pages.*
+  * **1.1.2.2.3** *Users shall see other users' user type from their profile pages.*
+  * **1.1.2.2.4** *Users shall see other users' avatars from their profile pages.*
+  * **1.1.2.2.5** *Users shall see other users' past comments and post from their profile pages.*
+  * **1.1.2.2.6** *Users shall have their nicknames visible on their profile pages.*
+  * **1.1.2.2.7** *Doctors shall have their real names visible on their profile pages.*
+  * **1.1.2.2.8** *Users shall have a label above their avatars that indicates they are general users.*
+  * **1.1.2.2.9** *Doctors shall have a label above their avatars that indicates they are doctors.*
+  * **1.1.2.2.10** *Admins shall have a label above their avatars that indicates they are admins.*
 </details>
 <\ul>
 
@@ -184,9 +177,13 @@
 <details>
 <summary><strong>1.2.3. Chatbot</strong></summary>
 
-* **1.2.4.1.** Chatbot shall provide a set of pre-determined questions that users can select between them.
+* **1.2.3.1.** Chatbot shall provide a set of pre-determined questions that users can select between them.
 
-* **1.2.4.2.** Chatbot shall write the correct answer to users after users selected a pre-determined question.
+* **1.2.3.2.** Chatbot shall have a set of follow-up questions for every pre-determined question.
+
+* **1.2.3.3.** Chatbot shall ask follow-up pre-determined questions after user select a question.
+
+* **1.2.3.4.** Chatbot shall include answers for pre-determined questions about how users can use a functionality of application.
 
 </details>
 
