@@ -26,7 +26,7 @@
 - [X] Sanberk Serbest
 - [X] Elif Tokluoğlu
 - [ ] Hatice Kübra Aksu
-- [ ] Yiğit Can Özkaya
+- [X] Yiğit Can Özkaya
 
 ## Discussion
 
