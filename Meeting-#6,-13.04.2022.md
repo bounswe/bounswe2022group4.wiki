@@ -39,9 +39,9 @@
 | Task | Assignees | Deadline | Reviewers | Review Deadline |
 |-|-|-|-|-|
 | Preparing Title Page and Index | Yusuf Bayındır | Friday, 15 April 2022, 10:00 AM | Erdinç Günaydın | Friday, 15 April 2022, 20:00 AM  |
-| Executive Summary | Yusuf Bayındır, Sanberk Serbest | Friday, 15 April 2022, 10:00 AM | Miraç Batuhan Malazgirt | Friday, 15 April 2022, 20:00 AM  |
-| List and status of deliverables and evaluation of them | Elif Tokluoğlu, Berat Damar, Miraç Batuhan Malazgirt | Friday, 15 April 2022, 10:00 AM | Sanberk Serbest | Friday, 15 April 2022, 20:00 AM  |
-| Evaluation of tools | Sanberk Serbest | Friday, 15 April 2022, 10:00 AM | Yusuf Bayındır | Friday, 15 April 2022, 20:00 AM  |
+| Executive Summary | Yusuf Bayındır | Friday, 15 April 2022, 10:00 AM | Miraç Batuhan Malazgirt | Friday, 15 April 2022, 20:00 AM  |
+| List and status of deliverables and evaluation of them | Miraç Batuhan Malazgirt | Friday, 15 April 2022, 10:00 AM | Sanberk Serbest | Friday, 15 April 2022, 20:00 AM  |
+| Evaluation of tools | Berat Damar | Friday, 15 April 2022, 10:00 AM | Yusuf Bayındır | Friday, 15 April 2022, 20:00 AM  |
 | Preparing up to date wiki pages and Requirements for Milestone I| Berat Damar, Elif Toklu, Umut Deniz Şener, Miraç Batuhan Malazgirt | Friday, 15 April 2022, 10:00 AM | Elif Tokluoğlu| Friday, 15 April 2022, 20:00 AM  |
 | Preparing Design Diagrams for Milestone I| Yiğit Can Özkaya | Friday, 15 April 2022, 10:00 AM | Berat Damar| Friday, 15 April 2022, 20:00 AM  |
 | Preparing Project Plan| Hatice Kübra Aksu | Friday, 15 April 2022, 10:00 AM | Erdinç Günaydın| Friday, 15 April 2022, 20:00 AM  |
