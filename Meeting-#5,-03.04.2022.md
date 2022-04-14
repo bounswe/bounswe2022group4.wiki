@@ -16,6 +16,7 @@
 
 ## Attendees/Highlights
 
+- [ ] Emre Yılmaz
 - [X] Yusuf Bayındır
 - [X] Berat Damar
 - [X] Erdinç Günaydın
@@ -24,7 +25,8 @@
 - [X] Oğuzhan Tok
 - [X] Sanberk Serbest
 - [X] Elif Tokluoğlu
-- [X] Yiğit Can Özkaya
+- [ ] Hatice Kübra Aksu
+- [ ] Yiğit Can Özkaya
 
 ## Discussion
 
