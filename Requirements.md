@@ -183,7 +183,9 @@
 
 * **1.2.3.3.** Chatbot shall ask follow-up pre-determined questions after user select a question.
 
-* **1.2.3.4.** Chatbot shall include answers for pre-determined questions about how users can use a functionality of application.
+* **1.2.3.4.** Chatbot shall include  pre-determined questions about how users can use a functionality of application.
+
+* **1.2.3.5.** Chatbot shall give a information related to questions selected by user.
 
 </details>
 
