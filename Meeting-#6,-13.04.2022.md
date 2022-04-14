@@ -44,7 +44,8 @@
 | Evaluation of tools | Sanberk Serbest | Friday, 15 April 2022, 10:00 AM | Yusuf Bayındır | Friday, 15 April 2022, 20:00 AM  |
 | Preparing up to date wiki pages and Requirements for Milestone I| Umut Deniz Şener | Friday, 15 April 2022, 10:00 AM | Elif Tokluoğlu| Friday, 15 April 2022, 20:00 AM  |
 | Preparing Design Diagrams for Milestone I| Yiğit Can Özkaya | Friday, 15 April 2022, 10:00 AM | Berat Damar| Friday, 15 April 2022, 20:00 AM  |
-| Preparing RAM and Project Plan| Hatice Kübra Aksu | Friday, 15 April 2022, 10:00 AM | Erdinç Günaydın| Friday, 15 April 2022, 20:00 AM  |
+| Preparing RAM and Project Plan Templates| Hatice Kübra Aksu | Friday, 15 April 2022, 10:00 AM | Erdinç Günaydın| Friday, 15 April 2022, 20:00 AM  |
+| Filling the related part of yourself| Everyone | Friday, 15 April 2022, 10:00 AM | Everyone| Friday, 15 April 2022, 20:00 AM  |
 
 
 
