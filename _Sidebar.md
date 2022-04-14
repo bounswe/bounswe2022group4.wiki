@@ -19,6 +19,7 @@
 
 * [Git Research](https://github.com/bounswe/bounswe2022group4/wiki/Git-Research)
 * [Github Repository Examples](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples)
+* [W3C Web Annotation Data Model](https://github.com/bounswe/bounswe2022group4/wiki/W3C-Web-Annotation-Data-Model)
 
 
 ## :woman_office_worker::man_office_worker: Team Members
