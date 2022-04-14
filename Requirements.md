@@ -1,3 +1,4 @@
+
 ## Glossary
 
 * **User:** *A person who uses or interacts with the application.*
@@ -47,7 +48,7 @@
 
 
 * **1.1.1.1 Sign Up** 
-  * **1.1.1.1.1** *Users shall provide their official name and surname.*
+  * **1.1.1.1.1** *Users shall provide their  name and surname.*
 
   * **1.1.1.1.2** *Users shall provide a nickname and e-mail account.*
 
@@ -55,15 +56,12 @@
   * **1.1.1.1.4** *Users shall confirm the password by writing the same password again.* 
   * **1.1.1.1.5** *Verification codes shall be sent to the email accounts after clicking the "Sign Up" button at the end of the registration page.*
   * **1.1.1.1.6** *Users shall write their verification codes to the page that is shown after the Sign-Up button is clicked.*
-  * **1.1.1.1.7** *Users shall be able to select whether they want their official name and surnames to be public or private for other users while registering.*
-  * **1.1.1.1.8** *Users shall be able to set 125x125 size profile photos while registering.*
-  * **1.1.1.1.9** *Doctors shall be able to register via a special Sign-Up page that is shown after selecting the "I am a doctor" button that is at below the "Sign Up" button.*
-  * **1.1.1.1.10** *Doctors shall not be able to select their official names and surnames as private for other users.*
-  * **1.1.1.1.11** *Doctors shall provide the same information that users provide.*
-  * **1.1.1.1.12** *Doctors shall provide their medical school diploma photo and national ID information for verification.*
-  * **1.1.1.1.13** *Doctors shall write the verification code that is sent to their e-mails.*
-  * **1.1.1.1.14** *Admins shall be able to validate doctors' information after sign-up is done.*
-  * **1.1.1.1.15** *Doctors shall be able to access their accounts after the validation.*
+  * **1.1.1.1.7** *Doctors shall be able to register as privileged health professional user.*
+  * **1.1.1.1.8** *Doctors shall provide the very same information that users provide.*
+  * **1.1.1.1.9** *Doctors shall provide their medical school diploma photo and national ID information for verification.*
+  * **1.1.1.1.10** *Doctors shall write the verification code that is sent to their e-mails.*
+  * **1.1.1.1.11** *Admins shall be able to validate doctors' information after sign-up is done.*
+  * **1.1.1.1.12** *Doctors shall be privileged after their accounts validated.*
 
 
 * **1.1.1.2. Sign In**
@@ -71,7 +69,7 @@
   * **1.1.1.2.1** *Users shall provide their e-mails and passwords for signing in.*
 
   * **1.1.1.2.2** *Users shall get a warning message which is " Your e-mail or password is wrong." if the provided e-mail or password is wrong.*
-  * **1.1.1.2.3** *Users shall see the main page after signing in successfully.*
+  * **1.1.1.2.3** *Users shall see the home page after signing in successfully.*
   * **1.1.1.2.4** *Users shall be able to reset their passwords when they forgot using the "I forgot my password" mechanism.*
 
 * **1.1.1.3. Reset Password**
@@ -87,11 +85,11 @@
 
 * **1.1.2.1 Forum**
 
-  * **1.1.2.1.1** *Users shall be able to create discussion threads.*
+  * **1.1.2.1.1** *Users shall be able to create posts.*
   * **1.1.2.1.2** *Users shall be able to comment under other users' post and comments.*
-  * **1.1.2.1.3** *Users shall add a title while creating discussion threads.*
+  * **1.1.2.1.3** *Users shall add a title while creating posts.*
   * **1.1.2.1.4** *Users shall add body text to their posts and comments.*
-  * **1.1.2.1.5** *Users shall be able to add images to their posts and comments..*
+  * **1.1.2.1.5** *Users shall be able to add images to their posts and comments.*
   * **1.1.2.1.6** *Users shall select categories of their posts from a specified set of categories.*
   * **1.1.2.1.7** *Users shall be able to share location in their posts and comments..*
   * **1.1.2.1.8** *Users shall be able to read a post shared by another user.*
@@ -101,7 +99,7 @@
   * **1.1.2.1.12** *Users shall be able to upvote other users' posts and comments.*
   * **1.1.2.1.13** *Admins shall be able to delete any post or comment if required.*
   * **1.1.2.1.14** *Doctors shall be able to change the categories of any post.*
-  * **1.1.2.1.15** *Users shall be able to see all discussion threads.*
+  * **1.1.2.1.15** *Users shall be able to see all posts.*
   * **1.1.2.1.16** *Users shall be able to refer to an external link in their posts or comments using hyperlinks.*
   * **1.1.2.1.17** *Users shall get a notification after their posts are commented, upvoted, or deleted.*
   * **1.1.2.1.18** *Admins shall get a notification after a post is reported.*
@@ -115,10 +113,9 @@
 
 * **1.1.2.2 Chatbot**
   
-  * **1.1.2.2.1** *Users shall be able to ask a question to the chatbot at any time.*
+  * **1.1.2.2.1** *Users shall be able to enter a keyword summarizing their problem to the chatbot at any time.*
+  * **1.1.2.2.2** *Users shall be able to see their previous messages to chatbot.*
 
-  * **1.1.2.2.2** *Users shall be able to ask pre-determined questions suggested by chat bot.*
-  * **1.1.2.2.3** *Users shall be able to see their previous messages to chatbot.*
 
 * **1.1.2.3 Profile Pages**
   
