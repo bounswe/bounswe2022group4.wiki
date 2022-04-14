@@ -15,6 +15,7 @@
 * **Notification:** *The action to notify users.*
 * **Username:** *Identification used by the users to access application.*
 * **Password:** *Secret word or phrase that must be used to access application.*
+* **Ban:** *Prohibit the access of the user from the application.*
 * **Post:** *Piece of writings with attachments under categories that are intended to share a medical experience or domain-specific knowledge.*
 * **Tag:** *An entity denoting a feature about a post.*
 * **Comment:** *Tool of communication and discussion under a post.*
