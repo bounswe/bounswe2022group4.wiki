@@ -39,7 +39,7 @@ Berat Damar
 |Research on UML Diagrams | 4h | Design |  [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/63) |
 |Preparing assigned Use Case Diagram | 2h | Documentation | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/71) |
 |Preparing assigned Class Diagram | 1h | Documentation | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/61) |
-|Preparing assigned Sequence Diagram | 2h | Documentation | [Related Issue] |
+|Preparing assigned Sequence Diagram | 2h | Documentation | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/58) |
 </details>
 
 
