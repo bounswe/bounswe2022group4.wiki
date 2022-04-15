@@ -1,4 +1,4 @@
-[Class Diagram in Lucidchart](https://lucid.app/lucidchart/fb372251-89e4-48d5-a79d-beae5b5cd5b3/edit?invitationId=inv_0014a2c9-552e-4204-b22d-abad13166cd0&page=WyB8EWl1Yuwn#).
+[Sequence Diagram in Lucidchart](https://lucid.app/lucidchart/fb372251-89e4-48d5-a79d-beae5b5cd5b3/edit?invitationId=inv_0014a2c9-552e-4204-b22d-abad13166cd0).
 
 Report a Post:
 
