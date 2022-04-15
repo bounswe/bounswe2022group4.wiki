@@ -27,7 +27,7 @@
 * **Post:** *Piece of writings with attachments under categories that are intended to share a medical experience or domain-specific knowledge.*
 * **Tag:** *An entity denoting a feature about a post.*
 * **Comment:** *Tool of communication and discussion under a post.*
-* **Tool:** *Some medical tests like BMI calculator, Body Surface Area Calculator, etc.*
+* **Tool:** *Some medical tests like BMI calculator, Body Surface Area Calculator, Pregnancy Due Date Calculator etc.*
 * **Timeline:** *Medium of displaying posts under followed categories and of followed health professionals.*
 * **Location:** *The physical address of a user.*
 * **Patient:** *An individual under certain medical care.*
