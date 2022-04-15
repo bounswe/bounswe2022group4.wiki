@@ -116,7 +116,7 @@
 
 ### Goals
 
-* Hagen would like to examine the comments made by his colleagues in the field of orthopedics.
+* Hagen would like to navigate in the homepage in order to see some posts.
 
 * He also wants to communicate with patients and comment on their posts about their problems.
 
