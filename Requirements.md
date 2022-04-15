@@ -286,9 +286,9 @@
 <details>
 <summary><strong>2.2 Availability Requirements </strong></summary>
 
-* **2.1.1.** *The system language shall be English.*
-* **2.1.2.** *The system shall be available as a native web application in browsers.*
-* **2.1.3.** *The system shall be available as a native mobile application on Android platforms.*
+* **2.2.1.** *The system language shall be English.*
+* **2.2.2.** *The system shall be available as a native web application in browsers.*
+* **2.2.3.** *The system shall be available as a native mobile application on Android platforms.*
 
 
 </details>
