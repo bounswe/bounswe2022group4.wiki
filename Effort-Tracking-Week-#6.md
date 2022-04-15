@@ -8,7 +8,12 @@ Yusuf Bayındır
 | ----------- | ----------- | ----------- | ----------- |
 | Class Diagram: User Types | 5h | Design  | [issue54](https://github.com/bounswe/bounswe2022group4/issues/54)|
 | Sequence Diagram: Delete a Comment | 1h | Design  | [issue98](https://github.com/bounswe/bounswe2022group4/issues/98)|
+| Use Case: Determine Admin Use Cases | 1h | Design  | [issue71](https://github.com/bounswe/bounswe2022group4/issues/71)|
 | Milestone Report I: Executive Summary | 3h | Documentation | [issue100](https://github.com/bounswe/bounswe2022group4/issues/100)|
+| Milestone Report I: Preparation of Scenarios&Mockups | 1h | Documentation |  |
+| Milestone Report I: Preparation of Sequence Diagrams| 30min | Documentation |  |
+| Milestone Report I: Preparation of Project Plan| 45min | Documentation |  |
+
 
 
 </details>
