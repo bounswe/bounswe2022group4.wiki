@@ -78,10 +78,9 @@
 5. He clicks the "confirm" button and deletes the post from the timeline.
 
 ### Acceptance Criteria
-* 1.3.1. Admins shall be able to monitor content and respond to the user-reported inappropriate posts.
-* 1.3.3. Admins shall be able to remove a post from the system.
-* 2.5.4. The system shall send a notification when a user reports an inappropriate post.
-* 1.3.3.1 Admins shall be able to send a message about the reason for removal to the user in message removing functionality.
+* 1.1.2.1.13 Admins shall be able to delete any post or comment if required.
+* 1.1.2.1.14 Admins shall send a message to the post owner when a post is deleted.
+* 1.2.6.3. Admins shall be able to delete posts and comments.
 
 
 
