@@ -57,7 +57,7 @@
 
 
 * **1.1.1.1 Sign Up** 
-  * **1.1.1.1.1** *Users shall provide their  name and surname.*
+  * **1.1.1.1.1** *Users shall provide their name and surname.*
 
   * **1.1.1.1.2** *Users shall provide a nickname and e-mail account.*
 
@@ -132,13 +132,26 @@
   * **1.1.2.2.9** *Doctors shall have a label above their avatars that indicates they are doctors.*
   * **1.1.2.2.10** *Admins shall have a label above their avatars that indicates they are admins.*
 
-* **1.1.2.3 Messaging**
+* **1.1.2.3 Chatting**
 
   * **1.1.2.2.1** *Users shall be able to send text messages to each other.*
   * **1.1.2.2.2** *Users shall be able to block another user.*
   * **1.1.2.2.3** *Users shall be able to unblock a user that they blocked.*
-  * **1.1.2.2.4** *Users shall be able to send messages to another users who block them.*
-  * **1.1.2.2.5** *Users shall not be able to receive messages from another users who they block.*
+  * **1.1.2.2.4** *Users shall be able to send messages to another user who blocks them.*
+  * **1.1.2.2.5** *Users shall not be able to receive messages from another user who they block.*
+
+* **1.1.2.4 Tool**
+
+  * **1.1.2.4.1** *Users shall be able to access Tools from the homepage.*
+  * **1.1.2.4.2** *Users shall be able to pass input if required by the tool.*
+
+* **1.1.2.5 Timeline**
+   * **1.1.2.5.1** *Users shall be able to see followed health professionals.*
+   * **1.1.2.5.2** *Users shall be able to see followed categories.*
+   * **1.1.2.5.3** *Users shall be able to see posts from followed health professionals with filtering and sorting options.*
+   * **1.1.2.5.4** *Users shall be able to see posts from followed categories with filtering and sorting options.*
+
+
 
 </details>
 <\ul>
