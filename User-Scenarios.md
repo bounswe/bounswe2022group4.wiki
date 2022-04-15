@@ -21,10 +21,19 @@
 * Sarah wants to learn possible reasons for elbow pain and how to relieve it.
 
 ### Acceptance Criteria
-* 1.2.1.1. System shall provide a searching mechanism that all users can use to search.
-* 1.2.1.2. The system should accept a list of keywords and return a list of posts whose header, semantic tags or descriptions contain any of the given keywords
-* 1.2.1.5. Search results shall be able to be reordered by like counts
-* 1.1.2.1.5 A User shall be able to read a post shared by another user.
+* 1.1.2.1.8 Users shall be able to read a post shared by another user.
+* 1.1.2.1.15 Users shall be able to see all posts.
+* 1.2.1.2. The system shall enable users to search a tag.
+* 1.2.1.3. The system shall enable users to make an advanced search based on a keyword and/or a date and/or a location.
+* 1.2.1.4. The system shall provide a sort option that reorders posts by their posted date.
+* 1.2.1.5. The system shall provide a sort option that reorders posts by their number of comments.
+* 1.2.1.6. The system shall provide a sort option that reorders posts by their number of upvotes.
+* 1.2.1.7. The system shall provide a filtering option that filters posts according to their categories.
+* 1.2.1.8. The system shall provide a filtering option that filters posts according to their posted date.
+* 1.2.1.9. The system shall provide a filtering option that filters posts according to their owners' user type.
+* 2.1.2. The system shall be portable for website and application.
+* 2.1.2. The system shall be available as a native web application in browsers.
+
 
 ### Action List
 1. She clicks on the search box located in the upper section of the homepage.
