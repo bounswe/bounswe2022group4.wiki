@@ -27,7 +27,7 @@
 * **Post:** *Piece of writings with attachments under categories that are intended to share a medical experience or domain-specific knowledge.*
 * **Tag:** *An entity denoting a feature about a post.*
 * **Comment:** *Tool of communication and discussion under a post.*
-* **Tool:** *Some medical tests like BMI calculator, Body Surface Area Calculator, etc.*
+* **Tool:** *Some medical tests like BMI calculator, Body Surface Area Calculator, Pregnancy Due Date Calculator etc.*
 * **Timeline:** *Medium of displaying posts under followed categories and of followed health professionals.*
 * **Location:** *The physical address of a user.*
 * **Patient:** *An individual under certain medical care.*
@@ -134,13 +134,25 @@
   * **1.1.2.2.9** *Health professionals shall have a label above their avatars that indicates they are health professionals.*
   * **1.1.2.2.10** *Admins shall have a label above their avatars that indicates they are admins.*
 
-* **1.1.2.3 Messaging**
+* **1.1.2.3 Chatting**
 
   * **1.1.2.2.1** *Users shall be able to send text messages to each other.*
   * **1.1.2.2.2** *Users shall be able to block another user.*
   * **1.1.2.2.3** *Users shall be able to unblock a user that they blocked.*
   * **1.1.2.2.4** *Users shall not be able to send messages to users who blocked them.*
   * **1.1.2.2.5** *Users shall not be able to receive messages from users who blocked them.*
+
+* **1.1.2.4 Tool**
+
+  * **1.1.2.4.1** *Users shall be able to access Tools from the homepage.*
+  * **1.1.2.4.2** *Users shall be able to pass input if required by the tool.*
+
+* **1.1.2.5 Timeline**
+
+   * **1.1.2.5.1** *Users shall be able to see followed health professionals.*
+   * **1.1.2.5.2** *Users shall be able to see followed categories.*
+   * **1.1.2.5.3** *Users shall be able to see posts from followed health professionals with filtering and sorting options.*
+   * **1.1.2.5.4** *Users shall be able to see posts from followed categories with filtering and sorting options.*
 
 </details>
 <\ul>
