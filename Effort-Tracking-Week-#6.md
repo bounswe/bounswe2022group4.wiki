@@ -7,6 +7,8 @@ Yusuf Bayındır
 | Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
 | Class Diagram: User Types | 5h | Design  | [issue54](https://github.com/bounswe/bounswe2022group4/issues/54)|
+| Sequence Diagram: Delete a Comment | not completed yet | Design  | [issue98](https://github.com/bounswe/bounswe2022group4/issues/98)|
+| Milestone Report I: Executive Summary | 3h | Documentation | [issue100](https://github.com/bounswe/bounswe2022group4/issues/100)|
 
 
 </details>
