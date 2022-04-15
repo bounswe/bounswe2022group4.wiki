@@ -82,7 +82,7 @@ Sanberk Serbest
 | ----------- | ----------- | ----------- | ----------- |
 | UML diagrams | 6h 30min | Documentation and Design  | [To be added]()|
 | Milestone Report I | 3h | Documentation | [Meeting Notes #6](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%236,-13.04.2022)|
-
+| Modification in Requirements | 2h | Documentation | [issue #101](https://github.com/bounswe/bounswe2022group4/issues/101)|
 
 </details>
 
