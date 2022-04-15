@@ -1,3 +1,5 @@
+[Class Diagram in Lucidchart](https://lucid.app/lucidchart/fb372251-89e4-48d5-a79d-beae5b5cd5b3/edit?invitationId=inv_0014a2c9-552e-4204-b22d-abad13166cd0&page=WyB8EWl1Yuwn#).
+
 Report a Post:
 
 ![Sequence diagram - Report a Post](https://user-images.githubusercontent.com/56595636/163601128-c5177e91-c75a-4c3e-b0a3-057b487a2a01.png)
