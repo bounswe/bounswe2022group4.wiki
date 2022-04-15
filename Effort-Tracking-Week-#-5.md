@@ -1,3 +1,7 @@
+
+
+</details>
+
 <details>
 <summary>
 Elif Tokluoğlu
@@ -61,7 +65,9 @@ Miraç Batuhan Malazgirt
 
 | Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
-
+|Research on UML Diagrams | 3h | Design |  [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/63) |
+|Preparing assigned Sequence Diagram | 2h | Documentation | [Related Issue_1](https://github.com/bounswe/bounswe2022group4/issues/85) and [Related Issue_2](https://github.com/bounswe/bounswe2022group4/issues/55#issuecomment-1099138521) |
+|Preparing assigned Class Diagram Comment Entity | 1h | Documentation | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/70#issuecomment-1099285763) |
+|Drawing the Use Case Diagram and Preparing User Use Case Diagram Entities| 2h | Documentation and Design | [Related Issue_1](https://github.com/bounswe/bounswe2022group4/issues/74) and [Related Issue_2](https://github.com/bounswe/bounswe2022group4/issues/69)|
 
 </details>
-
