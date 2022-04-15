@@ -109,16 +109,17 @@
   * **1.1.2.1.11** *Users shall be able to report other users' posts and comments.*
   * **1.1.2.1.12** *Users shall be able to upvote other users' posts and comments.*
   * **1.1.2.1.13** *Admins shall be able to delete any post or comment if required.*
-  * **1.1.2.1.14** *Health professionals shall be able to change the categories of any post.*
-  * **1.1.2.1.15** *Users shall be able to see all posts.*
-  * **1.1.2.1.16** *Users shall be able to refer to an external link in their posts or comments using hyperlinks.*
-  * **1.1.2.1.17** *Users shall get a notification after their posts are commented, upvoted, or deleted.*
-  * **1.1.2.1.18** *Admins shall get a notification after a post is reported.*
-  * **1.1.2.1.19** *Users shall see health professionals' comments on posts as top comments.*
-  * **1.1.2.1.20** *Users shall be able to follow health professionals.*
-  * **1.1.2.1.21** *Users shall be able to unfollow health professionals.*
-  * **1.1.2.1.22** *Users shall be able to follow categories.*
-  * **1.1.2.1.23** *Users shall be able to unfollow categories.*
+  * **1.1.2.1.14** *Admins shall send a message to the post owner when a post is deleted.*
+  * **1.1.2.1.15** *Health professionals shall be able to change the categories of any post.*
+  * **1.1.2.1.16** *Users shall be able to see all posts.*
+  * **1.1.2.1.17** *Users shall be able to refer to an external link in their posts or comments using hyperlinks.*
+  * **1.1.2.1.18** *Users shall get a notification after their posts are commented, upvoted, or deleted.*
+  * **1.1.2.1.19** *Admins shall get a notification after a post is reported.*
+  * **1.1.2.1.20** *Users shall see health professionals' comments on posts as top comments.*
+  * **1.1.2.1.21** *Users shall be able to follow health professionals.*
+  * **1.1.2.1.22** *Users shall be able to unfollow health professionals.*
+  * **1.1.2.1.23** *Users shall be able to follow categories.*
+  * **1.1.2.1.24** *Users shall be able to unfollow categories.*
   
 
 * **1.1.2.2 Profile Pages**
