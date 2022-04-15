@@ -22,6 +22,11 @@ Send Message to Another User:
 
 ![Sequence diagram - SendMessagesToAnotherUser](https://user-images.githubusercontent.com/100778825/163601512-902d1fc1-5db1-4570-8a50-7d8bc8acfb51.png)
 
+Change Category of a Post:
+
+![Sequence diagram - ChangeCategoryOfAPost](https://user-images.githubusercontent.com/100778825/163601610-362255fe-08f6-428a-b5a9-d7764fbfbba4.png)
+
+
 
 
 
