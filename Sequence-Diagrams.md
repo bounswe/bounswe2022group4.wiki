@@ -26,8 +26,13 @@ Change Category of a Post:
 
 ![Sequence diagram - ChangeCategoryOfAPost](https://user-images.githubusercontent.com/100778825/163601610-362255fe-08f6-428a-b5a9-d7764fbfbba4.png)
 
+Unblock a User:
 
+![Sequence diagram - Unblock a User](https://user-images.githubusercontent.com/100778825/163601808-8aee616e-8bdd-435e-8343-986131be2912.png)
 
+Block a User:
+
+![Sequence diagram - Block a User](https://user-images.githubusercontent.com/100778825/163601832-f2021fc9-0cca-408d-bba0-8604bea72f7e.png)
 
 
 
