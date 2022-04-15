@@ -32,7 +32,7 @@
 * 1.2.1.8. The system shall provide a filtering option that filters posts according to their posted date.
 * 1.2.1.9. The system shall provide a filtering option that filters posts according to their owners' user type.
 * 2.1.2. The system shall be portable for website and application.
-* 2.1.2. The system shall be available as a native web application in browsers.
+* 2.2.2. The system shall be available as a native web application in browsers.
 
 
 ### Action List
