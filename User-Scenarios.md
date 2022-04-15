@@ -81,7 +81,7 @@
 * 1.1.2.1.13 Admins shall be able to delete any post or comment if required.
 * 1.1.2.1.14 Admins shall send a message to the post owner when a post is deleted.
 * 1.2.6.3. Admins shall be able to delete posts and comments.
-
+* 2.2.2. The system shall be available as a native web application in browsers.
 
 
 
@@ -129,6 +129,13 @@
 5. He starts reading and leaves comments depending on his doctoral knowledge.
 
 ### Acceptance Criteria
-* 2.2.1. The system should give recommendations to doctor.
-* 1.1.2.1.5 A User shall be able to read a post shared by another user.
-* 1.1.2.1.2 A User shall be able to comment other users post and discuss with each other.
+* 1.1.2.1.2 Users shall be able to comment under other users' post and comments.
+* 1.1.2.1.8 Users shall be able to read a post shared by another user.
+* 1.1.2.5.2 Users shall be able to see followed categories.
+* 1.2.2.1. The system shall give recommendations to health professionals:
+* 1.2.5.2. The system shall show the number of comments made to a post or comment at the lower right corner of every post or comment.
+* 1.2.5.3. The system shall show the category of a post at the lower-left corner of every post.
+* 1.2.5.4. The system shall recommend posts from followed users and categories.
+* 1.2.5.8. The system shall highlight health professionals' comments on posts and display them as top comments.
+* 2.1.2. The system shall be portable for website and application.
+* 2.2.3. The system shall be available as a native mobile application on Android platforms.
