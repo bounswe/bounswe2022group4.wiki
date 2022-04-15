@@ -14,7 +14,7 @@
 * [Class Diagram](https://github.com/bounswe/bounswe2022group4/wiki/Class-Diagram)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2022group4/wiki/Use-Case-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2022group4/wiki/Sequence-Diagrams)
-
+* [Milestone Report I](https://github.com/bounswe/bounswe2022group4/wiki/Milestone-Report-I)
 ## :mag: Research
 
 * [Git Research](https://github.com/bounswe/bounswe2022group4/wiki/Git-Research)
