@@ -71,3 +71,18 @@ Miraç Batuhan Malazgirt
 |Drawing the Use Case Diagram and Preparing User Use Case Diagram Entities| 2h | Documentation and Design | [Related Issue_1](https://github.com/bounswe/bounswe2022group4/issues/74) and [Related Issue_2](https://github.com/bounswe/bounswe2022group4/issues/69)|
 
 </details>
+
+<details>
+<summary>
+Sanberk Serbest
+</summary>
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+|Modification of the mockup for scenario 2|  1h30min | Documentation and Design|  [issue #46](https://github.com/bounswe/bounswe2022group4/issues/46)|
+|Research on UML Diagrams|  1h30min | Documentation |  - |
+|Preparing UML Diagrams | 1h | Design |  [Meeting notes #5](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%235,-03.04.2022) |
+
+
+</details>
