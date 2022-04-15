@@ -72,6 +72,18 @@ Berat Damar
 | Reviewing other Diagrams done by other team members | 1h | Review | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/63)|
 </details>
 
+<details>
+<summary>
+Sanberk Serbest
+</summary>
 
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| UML diagrams | 6h 30min | Documentation and Design  | [To be added]()|
+| Milestone Report I | 3h | Documentation | [Meeting Notes #6](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%236,-13.04.2022)|
+
+
+</details>
 
 
