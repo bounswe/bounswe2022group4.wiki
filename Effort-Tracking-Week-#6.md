@@ -49,3 +49,27 @@ Miraç Batuhan Malazgirt
 |  Preparing Evaluation of the status of deliverables | 1h | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/95)|
 
 </details>
+
+<details>
+<summary>
+Berat Damar
+</summary>
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+|  Documenting Costumer Meeting Notes 1 according to notes I took | 1h | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/79)|
+| Documenting Costumer Meeting Notes 2 according to notes I took| 1h | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/81)|
+|  Documenting Costumer Meeting Notes 3 according to notes I took| 1h | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/83)|
+|  Documenting Costumer Meeting Notes 4 according to notes I took| 1h | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/88)|
+|  Preparing Requirements for Milestone I| 1h 30min | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/87)|
+|  Evaluating of tools and processes that we have used to manage our project | 1h | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/89)|
+|  Researching on W3C Web Annotation Data Model and W3C standards | 2h | Documentation and Research | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/80)|
+|  Updating Wiki Home Page for new appearance, I added more explanation about project,links etc. | 30 min | Documentation | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/77) and [Revision History](https://github.com/bounswe/bounswe2022group4/wiki/Home/_compare/1576d5c73d065c570984f5af49069e187ed4be5d...d9a696e8fd4da18a30405984eae3c3b8858af68d)|
+|  Updating README according to project description | 30min | Documentation | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/76)|
+| Reviewing other Diagrams done by other team members | 1h | Review | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/63)|
+</details>
+
+
+
+
