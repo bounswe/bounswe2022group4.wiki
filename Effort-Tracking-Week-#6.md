@@ -85,9 +85,12 @@ Sanberk Serbest
 
 | Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
-| UML diagrams | 6h 30min | Documentation and Design  | [To be added]()|
+| Sequence Diagram | 4h 30min | Documentation and Design  | [Issue #92](https://github.com/bounswe/bounswe2022group4/issues/92), [Issue #93](https://github.com/bounswe/bounswe2022group4/issues/93), [Issue #94](https://github.com/bounswe/bounswe2022group4/issues/94)|
+| Class Diagram | 2h | Documentation and Design  | [Issue #107](https://github.com/bounswe/bounswe2022group4/issues/107)|
+| Use Case Diagram | 1h | Documentation and Design  | [Issue #72](https://github.com/bounswe/bounswe2022group4/issues/72)|
 | Milestone Report I | 3h | Documentation | [Meeting Notes #6](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%236,-13.04.2022)|
 | Modification in Requirements | 2h | Documentation | [issue #101](https://github.com/bounswe/bounswe2022group4/issues/101)|
+| Acceptance Criteria| 1h 30min | Documentation | [issue #108](https://github.com/bounswe/bounswe2022group4/issues/108)|
 
 </details>
 
