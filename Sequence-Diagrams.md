@@ -14,5 +14,16 @@ Follow a Health Professional:
 
 ![Sequence diagram - Follow a Health Professional](https://user-images.githubusercontent.com/100778825/163601349-393fb784-bf2e-412b-8669-221a4fd6892f.png)
 
+Ban a User:
+
+![Sequence diagram - Ban a User](https://user-images.githubusercontent.com/100778825/163601463-01b81482-3db0-47c4-ae6c-8aa9a2f30232.png)
+
+Send Message to Another User:
+
+![Sequence diagram - SendMessagesToAnotherUser](https://user-images.githubusercontent.com/100778825/163601512-902d1fc1-5db1-4570-8a50-7d8bc8acfb51.png)
+
+
+
+
 
 
