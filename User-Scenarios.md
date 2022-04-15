@@ -14,8 +14,8 @@
 
 ### Pre-conditions
 *  She is registered to the application.
-*  She is logged in to the application on her mobile phone.
-*  She uses mobile application and she is on the homepage of the application.
+*  She is logged in to the application on her personal computer.
+*  She uses web interface and she is on the homepage of the application.
 
 ### Goals
 * Sarah wants to learn possible reasons for elbow pain and how to relieve it.
