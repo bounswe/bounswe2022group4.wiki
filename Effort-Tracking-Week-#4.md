@@ -88,3 +88,18 @@ Umut Deniz Şener
 
 
 </details>
+
+<details>
+<summary>
+Sanberk Serbest
+</summary>
+
+
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Weekly Meeting     | 1h30min   | Meeting   | [Meeting Notes #4](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%234,-24.03.2022)  |
+| Scenario design for admin| 1h   | Documentation    |   [related issue](https://github.com/bounswe/bounswe2022group4/issues/36) |
+| Updates on requirements page| 30min   | Documentation    |   [Customer Meeting 2](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-2) |
+</details>
