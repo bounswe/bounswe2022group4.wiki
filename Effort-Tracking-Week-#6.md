@@ -26,9 +26,14 @@ Erdinç Günaydın
 
 | Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
-| Research about Sequence Diagrams and Detecting Sequence Diagram Headers | 2h | Research and Arrangement  | [issue55](https://github.com/bounswe/bounswe2022group4/issues/55)|
+| Research, Detecting, Control and Organizing of Sequence Diagram | 3h | Research and Arrangement  | [issue55](https://github.com/bounswe/bounswe2022group4/issues/55)|
+|Sequence Diagrams | 10h | Design  |[issue62](https://github.com/bounswe/bounswe2022group4/issues/62), [issue64](https://github.com/bounswe/bounswe2022group4/issues/64), [issue65](https://github.com/bounswe/bounswe2022group4/issues/65), [issue66](https://github.com/bounswe/bounswe2022group4/issues/66), [issue67](https://github.com/bounswe/bounswe2022group4/issues/67) |
+|Use Case Diagrams |1h| Design|[issue73](https://github.com/bounswe/bounswe2022group4/issues/73) |
+|Class Diagrams |3h| Design|[issue68](https://github.com/bounswe/bounswe2022group4/issues/68), [issue82](https://github.com/bounswe/bounswe2022group4/issues/82)|
+| Milestone Report I | 3h | Documentation | [Meeting Notes #6](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%236,-13.04.2022)|
 
 </details>
+
 
 <details>
 <summary>
