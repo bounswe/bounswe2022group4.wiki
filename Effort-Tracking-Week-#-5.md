@@ -86,3 +86,17 @@ Sanberk Serbest
 
 
 </details>
+
+<details>
+<summary>
+Erdinç Günaydın
+</summary>
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+|Research on UML Diagrams|  2h | Documentation |  - |
+
+
+
+</details>
