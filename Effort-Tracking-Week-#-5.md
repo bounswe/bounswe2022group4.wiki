@@ -100,3 +100,17 @@ Erdinç Günaydın
 
 
 </details>
+
+<details>
+<summary>
+Sanberk Serbest
+</summary>
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+|Mockup modification for admin scenario|  1h30min | Documentation and Design|  [issue #46](https://github.com/bounswe/bounswe2022group4/issues/46)|
+|Preparing assigned Sequence Diagram | 3h | Documentation | [Related Issue_1](https://github.com/bounswe/bounswe2022group4/issues/58) and [Related Issue_2](https://github.com/bounswe/bounswe2022group4/issues/57) and [Related Issue_2](https://github.com/bounswe/bounswe2022group4/issues/59)
+
+
+</details>
