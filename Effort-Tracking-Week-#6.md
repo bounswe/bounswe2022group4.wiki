@@ -100,3 +100,19 @@ Sanberk Serbest
 </details>
 
 
+<details>
+<summary>
+Oğuzhan Tok
+</summary>
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Sequence Diagram | 4h | Documentation and Design  | [Issue #60](https://github.com/bounswe/bounswe2022group4/issues/60), [Issue #59](https://github.com/bounswe/bounswe2022group4/issues/59), [Issue #58](https://github.com/bounswe/bounswe2022group4/issues/58), [Issue #57](https://github.com/bounswe/bounswe2022group4/issues/57), [Issue #55](https://github.com/bounswe/bounswe2022group4/issues/55)|
+| Class Diagram | 1h30min | Documentation and Design  | [Issue #106](https://github.com/bounswe/bounswe2022group4/issues/106)|
+| Use Case Diagram | 1h | Documentation and Design  | [Issue #73](https://github.com/bounswe/bounswe2022group4/issues/73)|
+| Project Plan for Milestone Report I | 3h | Documentation | [Issue #102](https://github.com/bounswe/bounswe2022group4/issues/102)|
+| Adding Sequence Diagrams to Github | 30min | Documentation | [issue #109](https://github.com/bounswe/bounswe2022group4/issues/109)|
+
+</details>
+
