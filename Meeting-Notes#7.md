@@ -10,8 +10,8 @@
 | | |
 |-|-|
 | Meeting Time | 16.30 - 18.00 |
-| Location | *zoom meeting* |
-| Note Taker | *Hatice Kübra Aksu* |
+| Location | zoom meeting |
+| Note Taker | Hatice Kübra Aksu |
 
 ## Attendees/Highlights
 
