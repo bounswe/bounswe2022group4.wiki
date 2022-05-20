@@ -20,4 +20,4 @@
 
 * **Github:** [ umutdenizsenerr ](https://github.com/umutdenizsenerr)
 
-## Comment API and BMI Calculator API
+## Comment and BMI Calculator System
