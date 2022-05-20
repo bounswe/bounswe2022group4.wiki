@@ -21,7 +21,7 @@
 * [Github Repository Examples](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples)
 * [W3C Web Annotation Data Model](https://github.com/bounswe/bounswe2022group4/wiki/W3C-Web-Annotation-Data-Model)
 
-## :pill: :Practice Application
+## :pill: Practice Application
 
 * [ ]( )
 
