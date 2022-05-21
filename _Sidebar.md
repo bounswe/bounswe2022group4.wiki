@@ -24,7 +24,7 @@
 ## :pill: Practice Application
 
 * [Requirements](https://github.com/bounswe/bounswe2022group4/wiki/--Requirements)
-* [Design]()
+* [Design](https://github.com/bounswe/bounswe2022group4/wiki/--Design)
 
 
 
