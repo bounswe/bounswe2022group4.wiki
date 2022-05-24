@@ -60,6 +60,8 @@
 * [Week 4](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%234)
 * [Week 5](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%23-5)
 * [Week 6](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%236)
+* [Week 8](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%238)
+
 
 ## :pencil: Costumer Meeting Notes
 * [Costumer Meeting 1](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-1)
