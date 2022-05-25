@@ -14,3 +14,13 @@ Erdinç Günaydın
 | Practice App-Contributes as Pull Requests | 12h | Coding | [PR216](https://github.com/bounswe/bounswe2022group4/pull/216),[ PR210](https://github.com/bounswe/bounswe2022group4/pull/210),[ PR201](https://github.com/bounswe/bounswe2022group4/pull/201),[ PR198](https://github.com/bounswe/bounswe2022group4/pull/198),[ PR195](https://github.com/bounswe/bounswe2022group4/pull/195),[ PR185](https://github.com/bounswe/bounswe2022group4/pull/185),[ PR143](https://github.com/bounswe/bounswe2022group4/pull/143),|
 
 </details>
+<details>
+<summary>
+Berat Damar
+</summary>
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+|Studied Git commands and practiced it|4h|Research|[Related Link](https://github.com/bounswe/bounswe2022group4/blob/master/practice_app/berat_PS.txt)|
+</details>
