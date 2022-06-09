@@ -24,3 +24,14 @@ Berat Damar
 | ----------- | ----------- | ----------- | ----------- |
 |Studied Git commands and practiced it|4h|Research|[Related Link](https://github.com/bounswe/bounswe2022group4/blob/master/practice_app/berat_PS.txt)|
 </details>
+
+<details>
+<summary>
+Umut Deniz Şener</summary>
+
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+|Studied Git commands and practiced it|4h|Research|[Related Link](https://github.com/bounswe/bounswe2022group4/blob/master/practice_app/umut_PS.txt)|
+|Make research about Django and Flask|4h|Research||
+</details>
