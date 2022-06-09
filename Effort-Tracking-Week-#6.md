@@ -61,7 +61,19 @@ Miraç Batuhan Malazgirt
 |  Preparing Evaluation of the status of deliverables | 1h | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/95)|
 
 </details>
+<summary>
+Umut Deniz Şener</summary>
 
+
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+|  Preparing Responsibility Assignment Matrix | 6h | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/84)|
+|  Preparing up to date wiki pages, Glossary and Requirements for Milestone I | 3h | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/87)|
+|  Preparing Evaluation of the status of deliverables | 1h | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/95)|
+|  Preparing Class Diagram: Chat, Message | 2h | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/90)|
+|  Documenting Work Done by Me So Far for Milestone Report I | 4h | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/105)|
+
+</details>
 <details>
 <summary>
 Berat Damar
