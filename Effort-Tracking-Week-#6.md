@@ -61,6 +61,8 @@ Miraç Batuhan Malazgirt
 |  Preparing Evaluation of the status of deliverables | 1h | Documentation  | [Related Issue](https://github.com/bounswe/bounswe2022group4/issues/95)|
 
 </details>
+<details>
+
 <summary>
 Umut Deniz Şener</summary>
 
