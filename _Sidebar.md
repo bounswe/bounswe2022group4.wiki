@@ -56,18 +56,18 @@
   * [User Scenarios Template](https://github.com/bounswe/bounswe2022group4/wiki/User-Scenarios-Template)
 
 
-## :clipboard: Effort Tracking
+## :clipboard: Effort Tracking - CMPE352
 
-* [Week 1 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%231)
-* [Week 2 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%232)
-* [Week 3 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%233)
-* [Week 4 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%234)
-* [Week 5 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%23-5)
-* [Week 6 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%236)
-* [Week 8 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%238)
-* [Week 9 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%239)
-* [Week 10 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%2310)
-* [Week 11 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%2311)
+* [Week 1](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%231)
+* [Week 2](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%232)
+* [Week 3](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%233)
+* [Week 4](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%234)
+* [Week 5](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%23-5)
+* [Week 6](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%236)
+* [Week 8](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%238)
+* [Week 9](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%239)
+* [Week 10](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%2310)
+* [Week 11](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%2311)
 
 
 
