@@ -1,4 +1,6 @@
-## :pencil: Meeting Notes
+## :pencil: CMPE451 - Meeting Notes
+* 
+## :pencil: CMPE352 - Meeting Notes
 
 * [Meeting #1 - 05.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022)
 * [Meeting #2 - 14.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-14.03.2022)
@@ -6,6 +8,7 @@
 * [Meeting #4 - 24.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%234,-24.03.2022)
 * [Meeting #5 - 03.04.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%235,-03.04.2022)
 * [Meeting #6 - 13.04.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%236,-13.04.2022)
+
 ## :desktop_computer: Project
 * [Requirements](https://github.com/bounswe/bounswe2022group4/wiki/Requirements)
 * [Questions](https://github.com/bounswe/bounswe2022group4/wiki/Questions)
@@ -27,7 +30,6 @@
 * [Design](https://github.com/bounswe/bounswe2022group4/wiki/--Design)
 
 
-
 ## :woman_office_worker::man_office_worker: Team Members
 
 * [Emre Yılmaz](https://github.com/bounswe/bounswe2022group4/wiki/Emre-Y%C4%B1lmaz)
@@ -36,14 +38,16 @@
 * [Berat Damar](https://github.com/bounswe/bounswe2022group4/wiki/Berat-Damar)
 * [Umut Deniz Şener](https://github.com/bounswe/bounswe2022group4/wiki/Umut-Deniz-%C5%9Eener)
 * [Oğuzhan Tok](https://github.com/bounswe/bounswe2022group4/wiki/Oğuzhan-Tok)
-* [Sanberk Serbest](https://github.com/bounswe/bounswe2022group4/wiki/Sanberk-Serbest)
+* [Sanberk Serbest](https://github.com/bounswe/bounswe2022group4/wiki/Sanberk-Serbest) (**old member**)
 * [Erdinç Günaydın](https://github.com/bounswe/bounswe2022group4/wiki/Erdinç-Günaydın)
 * [Elif Tokluoğlu](https://github.com/bounswe/bounswe2022group4/wiki/Elif-Tokluo%C4%9Flu)
 * [Yiğit Can Özkaya](https://github.com/bounswe/bounswe2022group4/wiki/Yigit-Can-Ozkaya)
 
+
 ## :toolbox: Contributor Manuals
 
 * [Communication Plan](https://github.com/bounswe/bounswe2022group4/wiki/Communication-Plan)
+* [Issue Management]()
 * [Pre-meeting Resources](https://github.com/bounswe/bounswe2022group4/wiki/Pre_meeting-Resources)
 * **Templates**
   * [Contributor Page Template](https://github.com/bounswe/bounswe2022group4/wiki/Contributor-Page)
@@ -54,20 +58,20 @@
 
 ## :clipboard: Effort Tracking
 
-* [Week 1](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%231)
-* [Week 2](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%232)
-* [Week 3](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%233)
-* [Week 4](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%234)
-* [Week 5](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%23-5)
-* [Week 6](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%236)
-* [Week 8](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%238)
-* [Week 9](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%239)
-* [Week 10](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%2310)
-* [Week 11](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%2311)
+* [Week 1 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%231)
+* [Week 2 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%232)
+* [Week 3 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%233)
+* [Week 4 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%234)
+* [Week 5 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%23-5)
+* [Week 6 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%236)
+* [Week 8 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%238)
+* [Week 9 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%239)
+* [Week 10 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%2310)
+* [Week 11 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%2311)
 
 
 ## :pencil: Costumer Meeting Notes
-* [Costumer Meeting 1](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-1)
-* [Costumer Meeting 2](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-2)
-* [Costumer Meeting 3](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-3)
-* [Costumer Meeting 4](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-4)
+* [Costumer Meeting 1 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-1)
+* [Costumer Meeting 2 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-2)
+* [Costumer Meeting 3 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-3)
+* [Costumer Meeting 4 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-4)
