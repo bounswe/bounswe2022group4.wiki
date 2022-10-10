@@ -156,9 +156,6 @@
    * **1.1.2.5.4** *Users shall be able to see posts from followed categories with filtering and sorting options.*
 
 </details>
-<\ul>
-
-
 
 </ul>
 </ul>
