@@ -1,6 +1,7 @@
 ## Agenda
 
-* 
+* Revision of requirements.
+* Formation of teams.
 
 ## Meeting Details
 
@@ -22,7 +23,8 @@
 
 ## Discussion
 
-*  
+* Group members revisited requirements. Controversial ones were determined and will be discussed in the following meeting for final decisions.
+* Group members shared their past experiences. The backend, frontend, and mobile teams were partially formed. It's planned to form exact teams in the following group meeting.
 
 
 ## Tasks
