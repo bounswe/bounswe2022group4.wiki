@@ -9,15 +9,9 @@
    </thead>
    <tbody>
       <tr>
-         <td>Teams</td>
+         <td>Zoom</td>
          <td>Talking about weekly progresses, discussing about research, distributing tasks among group members.</td>
          <td>Thursday, 18:00 (GMT+3)</td>
-         <td>All Group Members</td>
-      </tr>
-      <tr>
-         <td>Trello</td>
-         <td>Project management and easy communication about tasks in progess.</td>
-         <td>Any Time</td>
          <td>All Group Members</td>
       </tr>
       <tr>
