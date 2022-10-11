@@ -11,7 +11,7 @@
       <tr>
          <td>Zoom</td>
          <td>Talking about weekly progresses, discussing about research, distributing tasks among group members.</td>
-         <td>Thursday, 18:00 (GMT+3)</td>
+         <td>Thursday, 21:00 (GMT+3)</td>
          <td>All Group Members</td>
       </tr>
       <tr>
