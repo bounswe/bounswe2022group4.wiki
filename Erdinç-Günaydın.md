@@ -1,6 +1,6 @@
 ## About
 
-Hi folks, I am Erdinç. This is my 3rd year in Computer Engineering. I worked on machine learning for a while. For now, I am resting to concentrate on academia with some little projects.
+Hi folks, I am Erdinç. This is my 4th year in Computer Engineering, probably last :( I worked on machine learning for a while. For now, I am continuing to concentrate on academia with some little projects in Flutter. I also interested in distributed systems.
 
 ## Tech Stack
 
@@ -15,6 +15,7 @@ Hi folks, I am Erdinç. This is my 3rd year in Computer Engineering. I worked on
 
 * Machine Learning
 * App Development
+* Distributed Systems
 
 ## Contacts
 
