@@ -67,6 +67,7 @@ Please follow these steps before contributing to the project.
   * [Elif Tokluoğlu](https://github.com/bounswe/bounswe2022group4/wiki/Elif-Tokluo%C4%9Flu)
   * [Hatice Kübra Aksu](https://github.com/bounswe/bounswe2022group4/wiki/Kübra-Aksu)
   * [Yiğit Can Özkaya](https://github.com/bounswe/bounswe2022group4/wiki/Yigit-Can-Ozkaya)
+  * [Halil Salih Orhan](https://github.com/bounswe/bounswe2022group4/wiki/Halil-Salih-Orhan)
   
 ## 📋  Effort Tracking
 
