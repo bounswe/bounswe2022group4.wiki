@@ -1,5 +1,40 @@
 ## :pencil: CMPE451 - Meeting Notes
-* [Meeting #1 - 10.10.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-10.10.2022)
+<details>
+<summary>
+General Meeting Notes
+</summary>
+
+*  [Meeting #1 - 10.10.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-10.10.2022)
+</details>
+
+<details>
+<summary>
+Frontend Team Meeting Notes
+</summary>
+
+* [You can add related meeting notes here ](link to meeting note)
+</details>
+
+<details>
+<summary>
+Backend Team Meeting Notes
+</summary>
+
+* [You can add related meeting notes here ](link to meeting note)
+
+</details>
+
+<details>
+<summary>
+Mobile Team Meeting Notes
+</summary>
+
+* [You can add related meeting notes here ](link to meeting note)
+</details>
+
+
+
+
 ## :pencil: CMPE352 - Meeting Notes
 
 * [Meeting #1 - 05.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022)
