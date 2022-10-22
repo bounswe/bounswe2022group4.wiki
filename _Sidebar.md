@@ -78,7 +78,7 @@ Mobile Team Meeting Notes
 * [Elif Tokluoğlu](https://github.com/bounswe/bounswe2022group4/wiki/Elif-Tokluo%C4%9Flu)
 * [Yiğit Can Özkaya](https://github.com/bounswe/bounswe2022group4/wiki/Yigit-Can-Ozkaya)
 * [Halil Salih Orhan](https://github.com/bounswe/bounswe2022group4/wiki/Halil-Salih-Orhan)
-
+* [İbrahim Melih Aktaş](https://github.com/bounswe/bounswe2022group4/wiki/%C4%B0.Melih-Akta%C5%9F)
 
 ## :toolbox: Contributor Manuals
 
