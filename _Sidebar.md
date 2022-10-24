@@ -17,7 +17,7 @@
 
 <details>
 <summary>
- ⚙️ CMPE451 - Backend Team Meeting Notes (CMPE451)
+ ⚙️ ackend Team Meeting Notes (CMPE451)
 </summary>
 
 * [You can add related meeting notes here ](link to meeting note)
@@ -34,7 +34,7 @@
 
 <details>
 <summary>
-💾 CMPE352 - Meeting Notes
+💾 Meeting Notes (CMPE352)
 </summary>
 
 * [Meeting #1 - 05.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022)
