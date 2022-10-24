@@ -1,7 +1,9 @@
 ## :pencil: Meeting Notes
+
+### CMPE451
 <details>
 <summary>
- 🌐 General Meeting Notes (CMPE451)
+ 🌐 General Meeting Notes
 </summary>
 
 *  [Meeting #1 - 10.10.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-10.10.2022)
@@ -9,7 +11,7 @@
 
 <details>
 <summary>
- 🖥️ Frontend Team Meeting Notes (CMPE451)
+ 🖥️ Frontend Team Meeting Notes
 </summary>
 
 * [You can add related meeting notes here ](link to meeting note)
@@ -26,15 +28,18 @@
 
 <details>
 <summary>
- 📱 Mobile Team Meeting Notes (CMPE451)
+ 📱 Mobile Team Meeting Notes
 </summary>
 
 * [You can add related meeting notes here ](link to meeting note)
 </details>
 
+
+### CMPE352
+
 <details>
 <summary>
-💾 Meeting Notes (CMPE352)
+💾 Meeting Notes
 </summary>
 
 * [Meeting #1 - 05.03.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-05.03.2022)
@@ -98,16 +103,20 @@
   * [User Scenarios Template](https://github.com/bounswe/bounswe2022group4/wiki/User-Scenarios-Template)
 
 
-## :clipboard: Effort Tracking
+## 💪🏼 Effort Tracking
 
-:book:**CMPE451**
+
+### CMPE451
+
 * [Week 1](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-1)
 * [Week 2](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-2)
 * [Week 3](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-3)
 
+
+### CMPE352
 <details>
 <summary>
-CMPE352
+Effort Tables
 </summary>
 
 * [Week 1](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%231)
@@ -123,11 +132,14 @@ CMPE352
 </details>
 
 
-## 🛒 Costumer Meeting Notes 
+## 🛒 Costumer Meetings
+### CMPE451
+* Null
 
+### CMPE352
 <details>
 <summary>
-CMPE352
+Meeting Notes
 </summary>
 
 * [Costumer Meeting 1 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-1)
