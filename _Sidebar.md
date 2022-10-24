@@ -19,7 +19,7 @@
 
 <details>
 <summary>
- ⚙️ ackend Team Meeting Notes (CMPE451)
+ ⚙️ Backend Team Meeting Notes
 </summary>
 
 * [You can add related meeting notes here ](link to meeting note)
@@ -116,7 +116,7 @@
 ### CMPE352
 <details>
 <summary>
-Effort Tables
+📊 Effort Tables
 </summary>
 
 * [Week 1](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%231)
@@ -132,18 +132,18 @@ Effort Tables
 </details>
 
 
-## 🛒 Costumer Meetings
+## 🛒 Customer Meetings
 ### CMPE451
 * Null
 
 ### CMPE352
 <details>
 <summary>
-Meeting Notes
+💾 Meeting Notes
 </summary>
 
-* [Costumer Meeting 1 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-1)
-* [Costumer Meeting 2 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-2)
-* [Costumer Meeting 3 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-3)
-* [Costumer Meeting 4 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-4)
+* [Customer Meeting 1 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-1)
+* [Customer Meeting 2 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-2)
+* [Customer Meeting 3 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-3)
+* [Customer Meeting 4 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-4)
 </details>
