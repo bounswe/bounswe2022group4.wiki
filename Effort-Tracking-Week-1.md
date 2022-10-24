@@ -1,15 +1,10 @@
 <details>
 <summary>
-*name here*
+Erdinç Günaydın
 </summary>
-
-Date: 00.00.0000
-
-*brief words*
 
 | Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
-| writehere   | writehere     | writehere  | writehere |
-| writehere     | writehere    | writehere   | writehere|
+| Orientation with new team members and explanation of the project. | 2 hour  | Social  | - |
 
 </details>
