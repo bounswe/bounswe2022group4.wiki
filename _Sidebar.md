@@ -22,7 +22,7 @@
  ⚙️ Backend Team Meeting Notes
 </summary>
 
-*  [Backend Team Meeting #1 - 20.10.2022]()
+*  [Backend Team Meeting #1 - 20.10.2022](https://github.com/bounswe/bounswe2022group4/wiki/Backend-Team-Meeting-%231,-20.10.2022)
 
 </details>
 
