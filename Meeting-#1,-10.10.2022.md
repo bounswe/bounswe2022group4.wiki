@@ -30,8 +30,8 @@
 ## Tasks
 
 | Task | Assignees | Deadline | Reviewers | Review Deadline |
-|-|-|-|-|-|
-| | |  | |  |
+|Review, analysis, and revision of requirements.|Everyone|31.10.2022, 22.00(GMT+3)||-|
+|Review, analysis, and revision of Class Design. |Yusuf Bayındır, |31.10.2022, 22.00(GMT+3)  | |  |
 
 
 
