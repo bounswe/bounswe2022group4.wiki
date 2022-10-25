@@ -22,7 +22,9 @@
  ⚙️ Backend Team Meeting Notes
 </summary>
 
-* [You can add related meeting notes here ](link to meeting note)
+*  [Backend Team Meeting #1 - 20.10.2022]()
+*  [Backend Team Meeting #2 - 27.10.2022]()
+</details>
 
 </details>
 
