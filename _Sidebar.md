@@ -93,17 +93,6 @@
 * [Sanberk Serbest](https://github.com/bounswe/bounswe2022group4/wiki/Sanberk-Serbest) (**old member**)
 * [Emre Yılmaz](https://github.com/bounswe/bounswe2022group4/wiki/Emre-Y%C4%B1lmaz) (**old member**)
 
-## :toolbox: Contributor Manuals
-
-* [📢 Communication Plan](https://github.com/bounswe/bounswe2022group4/wiki/Communication-Plan)
-* [🚩 Issue Management]()
-* [🕠 Pre-meeting Resources](https://github.com/bounswe/bounswe2022group4/wiki/Pre_meeting-Resources)
-* **🖼️ Templates**
-  * [Contributor Page Template](https://github.com/bounswe/bounswe2022group4/wiki/Contributor-Page)
-  * [Meeting Notes Template](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-Notes)
-  * [Personal Effort Template](https://github.com/bounswe/bounswe2022group4/wiki/Personal-Effort)
-  * [User Scenarios Template](https://github.com/bounswe/bounswe2022group4/wiki/User-Scenarios-Template)
-
 
 ## 💪🏼 Effort Tracking
 
@@ -149,3 +138,15 @@
 * [Customer Meeting 3 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-3)
 * [Customer Meeting 4 - CMPE352](https://github.com/bounswe/bounswe2022group4/wiki/Costumer-Meeting-4)
 </details>
+
+## :toolbox: Contributor Manuals
+
+* [📢 Communication Plan](https://github.com/bounswe/bounswe2022group4/wiki/Communication-Plan)
+* [🚩 Issue Management]()
+* [🕠 Pre-meeting Resources](https://github.com/bounswe/bounswe2022group4/wiki/Pre_meeting-Resources)
+* **🖼️ Templates**
+  * [Contributor Page Template](https://github.com/bounswe/bounswe2022group4/wiki/Contributor-Page)
+  * [Meeting Notes Template](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-Notes)
+  * [Personal Effort Template](https://github.com/bounswe/bounswe2022group4/wiki/Personal-Effort)
+  * [User Scenarios Template](https://github.com/bounswe/bounswe2022group4/wiki/User-Scenarios-Template)
+
