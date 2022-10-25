@@ -23,7 +23,7 @@
 </summary>
 
 *  [Backend Team Meeting #1 - 20.10.2022]()
-*  [Backend Team Meeting #2 - 27.10.2022]()
+
 </details>
 
 </details>
