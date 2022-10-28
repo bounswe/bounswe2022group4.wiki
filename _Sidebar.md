@@ -14,7 +14,7 @@
  🖥️ Frontend Team Meeting Notes
 </summary>
 
-* [You can add related meeting notes here ](link to meeting note)
+* [Meeting #2 - 20.10.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-20.10.2022)
 </details>
 
 <details>
