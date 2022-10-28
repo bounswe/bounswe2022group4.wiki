@@ -97,7 +97,7 @@
 
 * [📢 Communication Plan](https://github.com/bounswe/bounswe2022group4/wiki/Communication-Plan)
 * [🚩 Issue Management]()
-* [   Branch Management]()
+* [:herb:  Branch Management](https://github.com/bounswe/bounswe2022group4/wiki/Branch-Management)
 * [🕠 Pre-meeting Resources](https://github.com/bounswe/bounswe2022group4/wiki/Pre_meeting-Resources)
 * **🖼️ Templates**
   * [Contributor Page Template](https://github.com/bounswe/bounswe2022group4/wiki/Contributor-Page)
