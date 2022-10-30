@@ -7,8 +7,9 @@
 </summary>
 
 *  [Meeting #1 - 10.10.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-10.10.2022)
-</details>
 
+*  [Meeting #2 - 20.10.2022](https://github.com/bounswe/bounswe2022group4/wiki/General-Meeting-%232,-20.10.2022)
+</details>
 <details>
 <summary>
  🖥️ Frontend Team Meeting Notes
