@@ -42,18 +42,96 @@
 
 <details open><summary>Weekly Effort Tables</summary><blockquote>
 
-<details><summary>Week 1</summary>
+
+<details open><summary>Week 1</summary>
+
+| Task        | Duration    | Type of Work | Link(if any) |
+| ----------- | ----------- | ----------- | ----------- |
+| Attended lecture and lab in class   | 3h  | Lecture  | |
+| Creating a new personal wiki page   | 2h  | Documentation  | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/227)|
+| Reading all the requirements and making a list of suggestions to be discussed on Meeting| 2h  | Documentation  | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/226)|
+
+</details>
+
+<details><summary>Week 2</summary>
+
+| Task        | Duration    | Type of Work | Link(if any) |
+| ----------- | ----------- | ----------- | ----------- |
+| Attended to the first meeting with the team  | 2 h    | Meeting  | [Meeting 1](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-10.10.2022) |
+| Attended lecture and lab in class   | 3h  | Lecture  | |
+| Documenting suggestions and changing them after meeting decisions | 2h  | Documentation  | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/226)|
+| Researching about front-end development languages and frameworks| 2h  | Research | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/237)|
+| Documenting research about React| 1h  | Documentation | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/237)|
+| Taking and documenting meeting note for general meeting | 2h  | Meeting and Documentation | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/269)|
+
 
 </details>
 
 
-<details open><summary>Week 2</summary>
+
+
+
+
+
+
+
+<details open><summary>Week 3</summary>
+
+
+| Task        | Duration    | Type of Work | Link(if any) |
+| ----------- | ----------- | ----------- | ----------- |
+| Attended to the second meeting with the team  | 2 h    | Meeting  | [Meeting 2](https://github.com/bounswe/bounswe2022group4/wiki/General-Meeting-%232,-20.10.2022) |
+| Attended to the second meeting with front-end team  |  2h    | Meeting  | [Meeting 2](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-20.10.2022) |
+| Attended lecture and lab in class   | 3h  | Lecture  | |
+| Revision on Use Case Diagram| 1h  | Design | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/235)|
+| Learning HTML and CSS before starting to learn React| 5h  | Research | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/238)|
+| Learning Frontend Development with React | 6h  | Research | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/243)|
+| Adding new tabs to the sidebar for Frontend , Backend and Mobile Team Meetings | 30m  | Documentation | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/234)|
+
+
+
+
+</details>
+
+
+<details open><summary>Week 4</summary>
+
+
+| Task        | Duration    | Type of Work | Link(if any) |
+| ----------- | ----------- | ----------- | ----------- |
+| Attended to the third general meeting with the team | 1h 30m | Meeting | [Corresponding Issue]()|
+| Attended to the third  meeting with the front-end team | 1h 30m | Meeting | [Corresponding Issue]()|
+| Taking and documenting meeting note for front-end team for Front-end Meeting 2 | 1h  | Meeting and Documentation | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/262)|
+| Frontend: Implementation of Login Page without backend connection | 3h  | Implementation | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/259)|
+| Making backend connection of login screen | 2h  | Implementation | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/282)|
+| Solving bug in Login Page (details in related issue) | 1h 30m | Bug | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/268)|
+| Documented my individual contribution report for the Milestone 1 | 1h 30m | Documentation | [Corresponding Issue]()|
+| Reviewing login UI improvement #276 | 30m | Review | [Corresponding PR](https://github.com/bounswe/bounswe2022group4/pull/276)|
+| Reviewing a base for backend connection | 30m | Review | [Corresponding PR](https://github.com/bounswe/bounswe2022group4/pull/271)|
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 </details>
 
 
 
+
+
 </details>
+</details>
+
+
 
 </summary>
 </blockquote></details>
