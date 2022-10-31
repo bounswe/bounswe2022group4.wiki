@@ -16,6 +16,11 @@
 </summary>
 
 * [Meeting #2 - 20.10.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-20.10.2022)
+
+<summary>
+Scenarios
+</summary>
+* [Milestone 1 Scenarios](https://github.com/bounswe/bounswe2022group4/wiki/451-Milestone-1-Scenarios)
 </details>
 
 <details>
