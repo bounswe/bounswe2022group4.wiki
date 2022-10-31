@@ -1,5 +1,50 @@
 ## Web
 
+## SCENARIO I - Searching for an Experience of Physical Discomfort, Musa Arabulucu
+
+***
+* **Age:** 23
+* **Job:** Front-end Developer
+
+### History
+* Musa has been working as a software developer for 2 years in the industry. 
+* He has a remarkably good analytic intelligence , which makes him successful in him professional career.
+* He loves traveling to new places, exploring new tastes from different food cultures and trying them on him own, and night walks with him friends.
+* However, there is something he wants to change in her lifestyle. In contrast to her ambitiousness in her professional career, he's been extremely suffering from neck pain because of constantly sitting for coding. That's why he decides to search an application to find a remarkable idea for any activity or advise that may improve his neck situation.
+
+### Pre-conditions
+*  He is registered to the application.
+*  She is logged in to the application on her personal computer.
+*  She uses web interface and she is on the homepage of the application.
+
+### Goals
+* Sarah wants to learn possible reasons for elbow pain and how to relieve it.
+
+### Acceptance Criteria
+* 1.1.2.1.8 Users shall be able to read a post shared by another user.
+* 1.1.2.1.15 Users shall be able to see all posts.
+* 1.2.1.2. The system shall enable users to search a tag.
+* 1.2.1.3. The system shall enable users to make an advanced search based on a keyword and/or a date and/or a location.
+* 1.2.1.4. The system shall provide a sort option that reorders posts by their posted date.
+* 1.2.1.5. The system shall provide a sort option that reorders posts by their number of comments.
+* 1.2.1.6. The system shall provide a sort option that reorders posts by their number of upvotes.
+* 1.2.1.7. The system shall provide a filtering option that filters posts according to their categories.
+* 1.2.1.8. The system shall provide a filtering option that filters posts according to their posted date.
+* 1.2.1.9. The system shall provide a filtering option that filters posts according to their owners' user type.
+* 2.1.2. The system shall be portable for website and application.
+* 2.2.2. The system shall be available as a native web application in browsers.
+
+
+### Action List
+1. She clicks on the search box located in the upper section of the homepage.
+2. She types "elbow pain" on the search box and searches.
+3. She is redirected to the search results. 
+4. She looks for her condition on the results of a search.Then, she clicks on a post.
+5. She starts reading the post and encounters a comment shared by an orthopaedist.
+6. She replies to the comment shared by the orthopaedist.
+6. She rates the comment.
+
+
 ## Android
 ![login_empty](https://user-images.githubusercontent.com/44064984/199109281-e14111f2-641c-4247-bb5a-ae05aafc4160.png)
 
