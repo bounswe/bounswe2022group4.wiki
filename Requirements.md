@@ -191,7 +191,7 @@
 
 * **1.2.2.2.** *The system shall give recommendations to users:*
   * **1.2.2.2.1.** *Recommended posts shall be relevant to recently viewed and created post categories by the user.*
-  * **1.2.2.2.2.** *The system shall recommend posts from followed users or health professionals.*
+  * **1.2.2.2.2.** *The system shall recommend posts from followed health professionals.*
   * **1.2.2.2.3.** *The system shall recommend top posts from the categories.*
 </details>
 
@@ -235,7 +235,7 @@
 
 * **1.2.5.3.** *The system shall show the category of a post at the lower-left corner of every post.*
 
-* **1.2.5.4.** *The system shall recommend posts from followed users and categories.*
+* **1.2.5.4.** *The system shall recommend posts from followed health professionals and categories.*
 
 * **1.2.5.5.** *The system shall delete the whole discussion thread if the main post is deleted.*
 
