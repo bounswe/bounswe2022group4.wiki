@@ -115,6 +115,8 @@
 * [Week 1](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-1)
 * [Week 2](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-2)
 * [Week 3](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-3)
+* [Week 4](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-4)
+
 
 
 ### CMPE352
