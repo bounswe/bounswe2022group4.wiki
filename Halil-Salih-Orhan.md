@@ -55,6 +55,7 @@ Week 2
 
 
 </details>
+<details>
 <summary>
 Week 3
 </summary>
