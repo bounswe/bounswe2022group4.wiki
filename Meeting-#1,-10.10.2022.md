@@ -31,8 +31,8 @@
 | | | | | |
 |-|-|-|-|-|
 | Task | Assignees | Deadline | Reviewers | Review Deadline |
-|Review, analysis, and revision of requirements.|Everyone|31.10.2022, 22.00(GMT+3)| Yusuf Bayındır  |-|
-|Review, analysis, and revision of Class Design. |Yusuf Bayındır,  |31.10.2022, 22.00(GMT+3)|   |  |
+|Review, analysis, and revision of requirements.|Everyone|31.10.2022, 22.00(GMT+3)| Yusuf Bayındır  |01.11.2022|
+|Review, analysis, and revision of Class Design. |Yusuf Bayındır |31.10.2022, 22.00(GMT+3)|   |  |
 
 
 
