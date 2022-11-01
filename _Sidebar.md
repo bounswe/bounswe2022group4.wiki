@@ -100,6 +100,7 @@
 * [Yiğit Can Özkaya](https://github.com/bounswe/bounswe2022group4/wiki/Yigit-Can-Ozkaya)
 * [Halil Salih Orhan](https://github.com/bounswe/bounswe2022group4/wiki/Halil-Salih-Orhan)
 * [İbrahim Melih Aktaş](https://github.com/bounswe/bounswe2022group4/wiki/%C4%B0.Melih-Akta%C5%9F)
+* [Fatih Akgöz](https://github.com/bounswe/bounswe2022group4/wiki/Fatih-Akg%C3%B6z)
 * [Sanberk Serbest](https://github.com/bounswe/bounswe2022group4/wiki/Sanberk-Serbest) (**old member**)
 * [Emre Yılmaz](https://github.com/bounswe/bounswe2022group4/wiki/Emre-Y%C4%B1lmaz) (**old member**)
 
