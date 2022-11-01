@@ -229,11 +229,11 @@
 <details>
 <summary><strong>1.2.5. Forum</strong></summary>
 
-* **1.2.5.1.** *The system shall show the number of upvotes given to a post or comment at the lower right corner of every post or comment.*
+* **1.2.5.1.** *The system shall show the number of upvotes given to a post or comment.*
 
-* **1.2.5.2.** *The system shall show the number of comments made to a post or comment at the lower right corner of every post or comment.*
+* **1.2.5.2.** *The system shall show the number of comments made to a post or comment.*
 
-* **1.2.5.3.** *The system shall show the category of a post at the lower-left corner of every post.*
+* **1.2.5.3.** *The system shall show the category of a post.*
 
 * **1.2.5.4.** *The system shall recommend posts from followed health professionals and categories.*
 
