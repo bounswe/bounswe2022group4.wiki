@@ -11,7 +11,7 @@ Erdinç Günaydın
 
 <details>
 <summary>
-Erdinç Günaydın
+Oğuzhan Tok
 </summary>
 
 | Task        | Duration    | Type of Work| Related Issues |
