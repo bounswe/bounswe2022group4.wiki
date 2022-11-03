@@ -6,9 +6,15 @@
  🌐 General Meeting Notes
 </summary>
 
-*  [Meeting #1 - 10.10.2022](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-10.10.2022)
+*  [Meeting #1](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%231,-10.10.2022)
 
-*  [Meeting #2 - 20.10.2022](https://github.com/bounswe/bounswe2022group4/wiki/General-Meeting-%232,-20.10.2022)
+*  [Meeting #2](https://github.com/bounswe/bounswe2022group4/wiki/General-Meeting-%232,-13.10.2022)
+
+*  [Meeting #3](https://github.com/bounswe/bounswe2022group4/wiki/General-Meeting-%233,-20.10.2022)
+
+*  [Meeting #4](not implemented)
+
+
 </details>
 <details>
 <summary>
