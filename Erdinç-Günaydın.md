@@ -26,7 +26,7 @@ Hi folks, I am Erdinç. This is my 4th year in Computer Engineering, probably la
 
 ## Weekly Contributions
 
-<details open><summary>Weekly Effort Tables</summary><blockquote>
+
 
 
 <details open><summary>Week 1</summary>
@@ -77,7 +77,6 @@ Hi folks, I am Erdinç. This is my 4th year in Computer Engineering, probably la
 
 <details open><summary>Week 4</summary>
 
-
 | Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
 | Attended weekly meeting | 1 hour  | Meeting  | Meeting#4 notes not added yet |
@@ -90,16 +89,22 @@ Hi folks, I am Erdinç. This is my 4th year in Computer Engineering, probably la
 | Update tests.py  | 10min | Review | [Corresponding PR](https://github.com/bounswe/bounswe2022group4/pull/321)|
 | Heka mobile  | 10min | Review | [Corresponding PR](https://github.com/bounswe/bounswe2022group4/pull/323)|
 
+</details>
 
 
+<details open><summary>Week 5</summary>
 
-
-
-
-
-
-
-
+| Task        | Duration    | Type of Work| Related Issues |
+| ----------- | ----------- | ----------- | ----------- |
+| Attended weekly meeting | 30 min  | Meeting  | [Meeting#5 notes]()|
+| Worked on Fronted Deployment Problem | 1 hour  | Debug  | - |
+| Filling back of the forgotten general meeting notes 2 - 3 | 1h | Documentation | [Meeting#5 notes]() [Meeting#5 notes]() |
+| Research and getting acknowledgment about Kotlin | 4h | Research-Self Study | -|
+| Filling of the forgotten mobile team meeting notes 1 - 2 - 3 | 2h  | Documentation | [Meeting#5 notes]() [Meeting#5 notes]() (https://github.com/bounswe/bounswe2022group4/issues/262)|
+| Working on Android development with Kotlin | 20h  | Implementation | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/262)|
+| Implementation of the profile page of mobile | 5h | Review | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/262)|
+| Update tests.py  | 10min | Review | [Corresponding PR](https://github.com/bounswe/bounswe2022group4/pull/321)|
+| Heka mobile  | 10min | Review | [Corresponding PR](https://github.com/bounswe/bounswe2022group4/pull/323)|
 
 </details>
 
@@ -107,10 +112,3 @@ Hi folks, I am Erdinç. This is my 4th year in Computer Engineering, probably la
 
 
 
-</details>
-</details>
-
-
-
-</summary>
-</blockquote></details>
