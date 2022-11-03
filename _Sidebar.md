@@ -43,7 +43,7 @@
  📱 Mobile Team Meeting Notes
 </summary>
 
-* [You can add related meeting notes here ](link to meeting note)
+* [Mobile Team Meeting #1](https://github.com/bounswe/bounswe2022group4/wiki/Mobile-Meeting-%231)
 </details>
 
 
