@@ -1,13 +1,8 @@
-## Agenda
-
-* Revision of requirements.
-* Formation of teams.
-
 ## Meeting Details
 
 | | |
 |-|-|
-| Meeting Time | *21.00 - 21.30, 10.10.2022 (GMT+3)* |
+| Meeting Time | *21.00 - 21.30, 3.11.2022 (GMT+3)* |
 | Location | *Discord* |
 | Note Taker | *Erdinç Günaydın* |
 
