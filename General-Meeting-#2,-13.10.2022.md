@@ -1,16 +1,13 @@
 ## Agenda
 
-* Making some changes on sub-teams.
 * Determining technologies to use for the project.
-* Determing pages that we will implement for Milestone 1.
-* Dockerization and Deployment of the project.
 
 ## Meeting Details
 
 | | |
 |-|-|
 | Meeting Time | *22.00 - 23.00, 20.10.2022 (GMT+3)* |
-| Location | *Zoom* |
+| Location | *Discord* |
 | Note Taker | *Berat Damar* |
 
 ## Attendees
@@ -23,6 +20,8 @@
 - [X] Fatih Akgöz
 - [X] Halil Salih Orhan
 - [X] Miraç Batuhan Malazgirt
+- [X] Melih Aktaş
+- [X] Yiğit Can Özkaya
 
 ## Discussion
 
@@ -39,13 +38,13 @@
 
 
 ## Tasks
-| | | | | |
-|-|-|-|-|-|
-| Task | Assignees | Deadline | Reviewers | Review Deadline |
-|Learning to use React|Berat Damar, Miraç Batuhan Malazgirt, Yiğit Can Özkaya|25.10.2022, 22.00(GMT+3)|  |-|
-|Learning to use Kotlin | Erdinç Günaydın  |25.10.2022, 22.00(GMT+3)|   |  |
-|Create base of project for frontend | Umut Deniz Şener  |25.10.2022, 22.00(GMT+3)| Berat Damar  |   |
-|Dockerizatin and Deployment Research | Melih Aktaş  |27.10.2022, 22.00(GMT+3)|  |   |
+| | | |
+|-|-|-|
+| Task | Assignees | Deadline ||
+|Learning to use React|Berat Damar, Miraç Batuhan Malazgirt, Yiğit Can Özkaya|25.10.2022, 22.00(GMT+3)|
+|Learning to use Kotlin | Erdinç Günaydın  |25.10.2022, 22.00(GMT+3)|
+|Create base of project for frontend | Umut Deniz Şener  |25.10.2022, 22.00(GMT+3)|
+|Dockerizatin and Deployment Research | Melih Aktaş  |27.10.2022, 22.00(GMT+3)|
 
 
 
