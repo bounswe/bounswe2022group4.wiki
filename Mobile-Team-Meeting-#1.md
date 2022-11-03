@@ -2,7 +2,7 @@
 
 | | |
 |-|-|
-| Meeting Time | *23.00 - 23.20, 20.10.2022 (GMT+3)* |
+| Meeting Time | *23.00 - 23.20, 13.10.2022 (GMT+3)* |
 | Location | *Discord* |
 
 ## Attendees
@@ -23,11 +23,11 @@
 
 
 ## Tasks
-| | | | | |
-|-|-|-|-|-|
-| Task | Assignees | Deadline | Reviewers | Review Deadline |
-|Creating Base Project Templete|Halil Salih Orhan|-|  |-|
-|Learning to use Kotlin | Erdinç Günaydın  |-|   |  |
+| | |
+|-|-|
+| Task | Assignees |
+|Creating Base Project Templete|Halil Salih Orhan|
+|Learning to use Kotlin | Erdinç Günaydın  |
 
 
 
