@@ -4,7 +4,6 @@
 |-|-|
 | Meeting Time | *23.00 - 23.20, 20.10.2022 (GMT+3)* |
 | Location | *Discord* |
-| Note Taker | - |
 
 ## Attendees
 
