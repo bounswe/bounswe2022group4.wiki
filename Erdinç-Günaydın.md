@@ -46,8 +46,8 @@ Hi folks, I am Erdinç. This is my 4th year in Computer Engineering, probably la
 | Attended lecture and lab in class   | 3h  | Lecture  | |
 | Examination of Recommendation Requirements  | 1 hour  | Documentation  | [#228](https://github.com/bounswe/bounswe2022group4/issues/228) |
 | Set-up of new communication channel | 1 hour  | Communication  | [#229](https://github.com/bounswe/bounswe2022group4/issues/229) |
-| Attended weekly meeting | 1 hour  | Meeting  | Meeting#2 notes not added yet |
-| Attended team meeting | 20 min  | Meeting  | TeamMeeting#1 notes not added yet |
+| Attended weekly meeting | 1 hour  | Meeting  | [Meeting#2 notes](https://github.com/bounswe/bounswe2022group4/wiki/General-Meeting-%232,-13.10.2022) |
+| Attended team meeting | 30 min  | Meeting  | [Mobile Team Meeting#1 notes](https://github.com/bounswe/bounswe2022group4/wiki/Mobile-Team-Meeting-%231) |
 
 
 </details>
@@ -66,8 +66,8 @@ Hi folks, I am Erdinç. This is my 4th year in Computer Engineering, probably la
 | Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
 | Revised and arranged the sidebar and related pages according to the new semester needs.| 2 hour  | Documentation  | [#244](https://github.com/bounswe/bounswe2022group4/issues/244) |
-| Attended weekly meeting | 1 hour  | Meeting  | Meeting#3 notes not added yet |
-| Attended team meeting | 30 min  | Meeting  | TeamMeeting#2 notes not added yet |
+| Attended weekly meeting | 1 hour  | Meeting  | [Meeting#3 notes](https://github.com/bounswe/bounswe2022group4/wiki/General-Meeting-%233,-20.10.2022) |
+| Attended team meeting | 30 min  | Meeting  | [Mobile Team Meeting#2 notes](https://github.com/bounswe/bounswe2022group4/wiki/Mobile-Team-Meeting-%232) |
 
 
 
@@ -79,15 +79,15 @@ Hi folks, I am Erdinç. This is my 4th year in Computer Engineering, probably la
 
 | Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
-| Attended weekly meeting | 1 hour  | Meeting  | Meeting#4 notes not added yet |
-| Attended team meeting | 30 min  | Meeting  | TeamMeeting#3 notes not added yet |
+| Attended weekly meeting | 1 hour  | Meeting  | not added yet |
+| Attended team meeting | 30 min  | Meeting  | [Mobile Team Meeting#3](https://github.com/bounswe/bounswe2022group4/wiki/Mobile-Team-Meeting-%233) |
 | Research on Android Development | 5h | Research | -|
 | Research and getting acknowledgment about Kotlin | 4h | Research-Self Study | -|
-| Working on Android development with Kotlin | 20h  | Self Study | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/262)|
-| Working on Android development with Kotlin | 20h  | Implementation | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/262)|
-| Implementation of the profile page of mobile | 5h | Review | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/262)|
-| Update tests.py  | 10min | Review | [Corresponding PR](https://github.com/bounswe/bounswe2022group4/pull/321)|
-| Heka mobile  | 10min | Review | [Corresponding PR](https://github.com/bounswe/bounswe2022group4/pull/323)|
+| Working on Android development with Kotlin | 20h  | Self Study | [Issue-262](https://github.com/bounswe/bounswe2022group4/issues/262)|
+| Working on Android development with Kotlin | 20h  | Implementation | [Issue-262](https://github.com/bounswe/bounswe2022group4/issues/262)|
+| Implementation of the profile page of mobile | 5h | Review | [Issue-262](https://github.com/bounswe/bounswe2022group4/issues/262)|
+| Update tests.py  | 10min | Review | [PR-321](https://github.com/bounswe/bounswe2022group4/pull/321)|
+| Heka mobile  | 10min | Review | [PR-323](https://github.com/bounswe/bounswe2022group4/pull/323)|
 
 </details>
 
@@ -96,16 +96,12 @@ Hi folks, I am Erdinç. This is my 4th year in Computer Engineering, probably la
 
 | Task        | Duration    | Type of Work| Related Issues |
 | ----------- | ----------- | ----------- | ----------- |
-| Attended weekly meeting | 30 min  | Meeting  | [Meeting#5 notes]()|
+| Attended weekly meeting | 30 min  | Meeting  | [Meeting#5 notes](https://github.com/bounswe/bounswe2022group4/wiki/General-Meeting-%235)|
+| Attended team meeting | 2 h  | Meeting  | [Mobile Team Meeting#2 notes](not implemented yet) |
 | Worked on Fronted Deployment Problem | 1 hour  | Debug  | - |
-| Filling back of the forgotten general meeting notes 2 - 3 | 1h | Documentation | [Meeting#5 notes]() [Meeting#5 notes]() |
-| Research and getting acknowledgment about Kotlin | 4h | Research-Self Study | -|
-| Filling of the forgotten mobile team meeting notes 1 - 2 - 3 | 2h  | Documentation | [Meeting#5 notes]() [Meeting#5 notes]() (https://github.com/bounswe/bounswe2022group4/issues/262)|
-| Working on Android development with Kotlin | 20h  | Implementation | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/262)|
-| Implementation of the profile page of mobile | 5h | Review | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/262)|
-| Update tests.py  | 10min | Review | [Corresponding PR](https://github.com/bounswe/bounswe2022group4/pull/321)|
-| Heka mobile  | 10min | Review | [Corresponding PR](https://github.com/bounswe/bounswe2022group4/pull/323)|
-
+| Filling back of the forgotten general meeting notes 2 - 3 | 1h | Documentation | [issue-245](https://github.com/bounswe/bounswe2022group4/issues/245) |
+| Note Taker and arranger of general meeting notes 5 | 1h | Documentation | [issue-327](https://github.com/bounswe/bounswe2022group4/issues/327) |
+| Filling of the forgotten mobile team meeting notes 1 - 2 - 3 | 2h  | Documentation | [issue-326](https://github.com/bounswe/bounswe2022group4/issues/326) |
 </details>
 
 
