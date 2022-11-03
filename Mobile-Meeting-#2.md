@@ -2,7 +2,7 @@
 
 | | |
 |-|-|
-| Meeting Time | *23.00 - 23.30, 27.10.2022 (GMT+3)* |
+| Meeting Time | *23.00 - 23.30, 20.10.2022 (GMT+3)* |
 | Location | *Discord* |
 
 ## Attendees
