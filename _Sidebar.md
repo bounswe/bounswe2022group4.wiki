@@ -54,6 +54,7 @@
 * [Mobile Team Meeting #1](https://github.com/bounswe/bounswe2022group4/wiki/Mobile-Team-Meeting-%231)
 * [Mobile Team Meeting #2](https://github.com/bounswe/bounswe2022group4/wiki/Mobile-Team-Meeting-%232)
 * [Mobile Team Meeting #3](https://github.com/bounswe/bounswe2022group4/wiki/Mobile-Team-Meeting-%233)
+* [Mobile Team Meeting #4](https://github.com/bounswe/bounswe2022group4/wiki/Mobile-Team-Meeting-%234)
 </details>
 
 
