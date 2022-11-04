@@ -80,7 +80,7 @@
 
 | Task        | Duration    | Type of Work | Link(if any) |
 | ----------- | ----------- | ----------- | ----------- |
-| Attended to the second meeting with the team  | 2 h    | Meeting  | [Meeting 2](https://github.com/bounswe/bounswe2022group4/wiki/General-Meeting-%232,-20.10.2022) |
+| Attended to the second meeting with the team  | 2 h    | Meeting  | [Meeting 2](https://github.com/bounswe/bounswe2022group4/wiki/General-Meeting-%232,-13.10.2022) |
 | Attended to the second meeting with front-end team  |  2h    | Meeting  | [Meeting 2](https://github.com/bounswe/bounswe2022group4/wiki/Meeting-%232,-20.10.2022) |
 | Attended lecture and lab in class   | 3h  | Lecture  | |
 | Revision on Use Case Diagram| 1h  | Design | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/235)|
