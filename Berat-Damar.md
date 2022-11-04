@@ -110,7 +110,7 @@
 | Reviewing a base for backend connection | 30m | Review | [Corresponding PR](https://github.com/bounswe/bounswe2022group4/pull/271)|
 | Creating a base for project testing and implementing tests for login bage | 1h 30min | Implementation | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/284)|
 | Reviwing homePage test cases  | 20min | Review | [Corresponding PR](https://github.com/bounswe/bounswe2022group4/pull/290)|
-
+| Milestone 1: Evaluation of tools and processes used to manage team project  | 1h 30m| Documentation | [Corresponding Issue](https://github.com/bounswe/bounswe2022group4/issues/332)|
 
 
 
