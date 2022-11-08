@@ -34,14 +34,16 @@
 * Logo design for mobile application
 * What we will do next?
   * Determining color palette
+  * User instances in backend
   * Doctor sign up page and validation
   * Forgot password page
-  * Search Functionality
+  * Search Functionality (Semantic)
   * Implementing Posts
     * Create Post
     * Delete Post
     * Edit Post
     * Comment Under Post
+    * Upvote-Downvote Post
   * 6-)Determining Categories
 
 
