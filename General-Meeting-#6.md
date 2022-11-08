@@ -29,13 +29,13 @@
 * UI improvement for mobile application
 * Web Application Deployment
 * What we have done so far
-* Anotation
+* Annotation
 * Team member (Fatih) transfer from mobile to backend
 * Logo design for mobile application
 * What we will do next?
-** Determine color palette
-** Doctor sign up page and validation
-** Forgot password page
+* * 1-)Determine color palette
+* * 2-)Doctor sign up page and validation
+* * 3-)Forgot password page
 
 
 
@@ -44,10 +44,10 @@
 | | | |
 |-|-|-|
 | Task | Assignees | Reviewers |
-|Review, analysis, and revision of Requirements. | `Orkan Atasu` || `Fatih`|
-|Learning mobile development with Kotlin. |`Orkan Atasu`|| `Halil Salih Orhan `|
-|Logo design for HEKA| `Erdinç` | |`Yusuf` |
-|Evaluation of the status of deliverables and its impact on your project plan | `Elif and Oğuzhan`| `Halil Salih Orhan and Fatih`|
+|Review, analysis, and revision of Requirements. | `Orkan Atasu` | `Fatih`|
+|Learning mobile development with Kotlin. |`Orkan Atasu`| `Halil Salih Orhan `|
+|Logo design for HEKA| `Erdinç` | `Yusuf` |
+|Determine color palette |`everyone`| `Batuhan`|
 |Evaluation of tools and processes you have used to manage your team project |`Berat and Melih`| `Elif and Oğuzhan` |
 |The requirements addressed in milestone 1 |  `Batuhan and Yiğit` | `Erdinç and Yusuf` |
 |Overall description of responsibilities that are assigned to each member |  `everyone` | `Berat and Melih` |
