@@ -36,7 +36,9 @@
 * * 1-)Determine color palette
 * * 2-)Doctor sign up page and validation
 * * 3-)Forgot password page
-
+* * 4-)Search Functionality
+* * 5-)Implementing Posts
+* * 6-)Determining Categories
 
 
 
@@ -45,12 +47,9 @@
 |-|-|-|
 | Task | Assignees | Reviewers |
 |Review, analysis, and revision of Requirements. | `Orkan Atasu` | `Fatih`|
-|Learning mobile development with Kotlin. |`Orkan Atasu`| `Halil Salih Orhan `|
+|Learning mobile development with Kotlin. |`Orkan Atasu`| `Halil Salih`|
 |Logo design for HEKA| `Erdinç` | `Yusuf` |
 |Determine color palette |`everyone`| `Batuhan`|
-|Evaluation of tools and processes you have used to manage your team project |`Berat and Melih`| `Elif and Oğuzhan` |
-|The requirements addressed in milestone 1 |  `Batuhan and Yiğit` | `Erdinç and Yusuf` |
-|Overall description of responsibilities that are assigned to each member |  `everyone` | `Berat and Melih` |
-|A Summary of work performed by each team member | `everyone`| `Batuhan and Yiğit`|
+
 
 
