@@ -33,13 +33,16 @@
 * Team member (Fatih) transfer from mobile to backend
 * Logo design for mobile application
 * What we will do next?
-* * 1-)Determining color palette
-* * 2-)Doctor sign up page and validation
-* * 3-)Forgot password page
-* * 4-)Search Functionality
-* * 5-)Implementing Posts
-* * 6-)Determining Categories
-
+  * Determining color palette
+  * Doctor sign up page and validation
+  * Forgot password page
+  * Search Functionality
+  * Implementing Posts
+    * Create Post
+    * Delete Post
+    * Edit Post
+    * Comment Under Post
+  * 6-)Determining Categories
 
 
 ## Tasks
