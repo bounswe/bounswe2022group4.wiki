@@ -37,7 +37,7 @@
   * User instances in backend
   * Doctor sign up page and validation
   * Forgot password page
-  * Search Functionality (Semantic)
+  * Semantic Search Functionality (SPARQL)
   * Implementing Posts
     * Create Post
     * Delete Post
