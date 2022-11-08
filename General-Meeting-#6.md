@@ -33,7 +33,7 @@
 * Team member (Fatih) transfer from mobile to backend
 * Logo design for mobile application
 * What we will do next?
-* * 1-)Determine color palette
+* * 1-)Determining color palette
 * * 2-)Doctor sign up page and validation
 * * 3-)Forgot password page
 * * 4-)Search Functionality
