@@ -44,7 +44,7 @@
     * Edit Post
     * Comment Under Post
     * Upvote-Downvote Post
-  * 6-)Determining Categories
+  * Determining Categories
 
 
 ## Tasks
