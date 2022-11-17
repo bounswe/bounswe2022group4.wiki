@@ -70,15 +70,6 @@ Please follow these steps before contributing to the project.
   * [Yiğit Can Özkaya](https://github.com/bounswe/bounswe2022group4/wiki/Yigit-Can-Ozkaya)
   * [Halil Salih Orhan](https://github.com/bounswe/bounswe2022group4/wiki/Halil-Salih-Orhan)
   
-## 📋  Effort Tracking
-
-* [Week 1](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%231)
-* [Week 2](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%232)
-* [Week 3](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%233)
-* [Week 4](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%234)
-* [Week 5](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%23-5)
-* [Week 6](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%236)
-* [Week 8](https://github.com/bounswe/bounswe2022group4/wiki/Effort-Tracking-Week-%238)  
 
 </details>
 
