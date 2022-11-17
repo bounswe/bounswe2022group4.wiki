@@ -13,3 +13,7 @@ Pursuing B.Sc. in Computer Engineering & Physics at Boğaziçi University.
 * **E-Mail: yusufbayindir90@gmail.com** 
 
 * **Github:** [ bayndrysf ]( *link* )
+
+
+## Effort Tracking
+
