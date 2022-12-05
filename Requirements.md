@@ -115,15 +115,14 @@
 * **1.1.2.2 Profile Pages**
   
   * **1.1.2.2.1** *Users shall have a profile page.*
-  * **1.1.2.2.2** *Users shall be able to log out from their profile pages.*
-  * **1.1.2.2.3** *Users shall see other users' user type from their profile pages.*
-  * **1.1.2.2.4** *Users shall see other users' avatars from their profile pages.*
-  * **1.1.2.2.5** *Users shall see other users' past comments and post from their profile pages.*
-  * **1.1.2.2.6** *Users shall have their usernames visible on their profile pages.*
-  * **1.1.2.2.7** *Health professionals shall have their real names visible on their profile pages.*
-  * **1.1.2.2.8** *Users shall have a label above their avatars that indicates they are regular users.*
-  * **1.1.2.2.9** *Health professionals shall have a label above their avatars that indicates they are health professionals.*
-  * **1.1.2.2.10** *Admins shall have a label above their avatars that indicates they are admins.*
+  * **1.1.2.2.2** *Users shall see other users' user type from their profile pages.*
+  * **1.1.2.2.3** *Users shall see other users' avatars from their profile pages.*
+  * **1.1.2.2.4** *Users shall see other users' past comments and post from their profile pages.*
+  * **1.1.2.2.5** *Users shall have their usernames visible on their profile pages.*
+  * **1.1.2.2.6** *Users shall have a label above their avatars that indicates their user type.*
+  * **1.1.2.2.7** *Health professionals shall have a label above their avatars that indicates their user type.*
+  * **1.1.2.2.8** *Health professionals shall have their real names visible on their profile pages.*
+  * **1.1.2.2.9** *Admins shall have a label above their avatars that indicates they are admins.*
 
 * **1.1.2.3 Chatting**
 
