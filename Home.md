@@ -69,7 +69,7 @@ Please follow these steps before contributing to the project.
   * [Hatice Kübra Aksu](https://github.com/bounswe/bounswe2022group4/wiki/Kübra-Aksu)
   * [Yiğit Can Özkaya](https://github.com/bounswe/bounswe2022group4/wiki/Yigit-Can-Ozkaya)
   * [Halil Salih Orhan](https://github.com/bounswe/bounswe2022group4/wiki/Halil-Salih-Orhan)
-  
+  * [Orkan Akısu](https://github.com/bounswe/bounswe2022group4/wiki/Orkan-Akisu)
 
 </details>
 
