@@ -71,17 +71,13 @@
 
 
 * **1.1.1.2. Sign In**
-
   * **1.1.1.2.1** *Users shall provide their e-mails and passwords for signing in.*
-
-  * **1.1.1.2.2** *Users shall get a warning message which is " Your e-mail or password is wrong." if the provided e-mail or password is wrong.*
+  * **1.1.1.2.2** *Users shall get a warning message if the provided e-mail or password is wrong.*
   * **1.1.1.2.3** *Users shall see the home page after signing in successfully.*
-  * **1.1.1.2.4** *Users shall be able to reset their passwords when they forgot using the "I forgot my password" mechanism.*
+  * **1.1.1.2.4** *Users shall be able to reset their passwords.*
 
 * **1.1.1.3. Reset Password**
-
   * **1.1.1.3.1** *Users shall provide their e-mail accounts for resetting their passwords.*
-
   * **1.1.1.3.2** *Users shall be able to select a new password after verifying the code that is sent to their emails.*
 
 </details>
@@ -92,7 +88,7 @@
 * **1.1.2.1 Forum**
 
   * **1.1.2.1.1** *Users shall be able to create posts.*
-  * **1.1.2.1.2** *Users shall be able to comment under other users' post and comments.*
+  * **1.1.2.1.2** *Users shall be able to comment under other users' posts and comments.*
   * **1.1.2.1.3** *Users shall add a title while creating posts.*
   * **1.1.2.1.4** *Users shall add  a body text to their posts and comments.*
   * **1.1.2.1.5** *Users shall be able to add images to their posts and comments.*
