@@ -86,31 +86,30 @@
 <summary><strong>1.1.2. User Interactions</strong></summary>
 
 * **1.1.2.1 Forum**
-
   * **1.1.2.1.1** *Users shall be able to create posts.*
   * **1.1.2.1.2** *Users shall be able to comment under other users' posts and comments.*
   * **1.1.2.1.3** *Users shall add a title while creating posts.*
-  * **1.1.2.1.4** *Users shall add  a body text to their posts and comments.*
+  * **1.1.2.1.4** *Users shall add body text to their posts and comments.*
   * **1.1.2.1.5** *Users shall be able to add images to their posts and comments.*
   * **1.1.2.1.6** *Users shall select categories of their posts from a specified set of categories.*
-  * **1.1.2.1.7** *Users shall be able to share location in their posts and comments.*
+  * **1.1.2.1.7** *Users shall be able to share locations in their posts and comments.*
   * **1.1.2.1.8** *Users shall be able to read a post shared by another user.*
   * **1.1.2.1.9** *Users shall be able to edit their posts and comments.*
   * **1.1.2.1.10** *Users shall be able to delete their posts and comments.*
   * **1.1.2.1.11** *Users shall be able to report other users' posts and comments.*
   * **1.1.2.1.12** *Users shall be able to upvote other users' posts and comments.*
-  * **1.1.2.1.13** *Admins shall be able to delete any post or comment if required.*
-  * **1.1.2.1.14** *Admins shall send a message to the post owner when a post is deleted.*
-  * **1.1.2.1.15** *Health professionals shall be able to change the categories of any post.*
-  * **1.1.2.1.16** *Users shall be able to see all posts.*
-  * **1.1.2.1.17** *Users shall be able to refer to an external link in their posts or comments using hyperlinks.*
-  * **1.1.2.1.18** *Users shall get a notification after their posts are commented, upvoted, or deleted.*
-  * **1.1.2.1.19** *Admins shall get a notification after a post is reported.*
-  * **1.1.2.1.20** *Users shall see health professionals' comments on posts as top comments.*
-  * **1.1.2.1.21** *Users shall be able to follow health professionals.*
-  * **1.1.2.1.22** *Users shall be able to unfollow health professionals.*
-  * **1.1.2.1.23** *Users shall be able to follow categories.*
-  * **1.1.2.1.24** *Users shall be able to unfollow categories.*
+  * **1.1.2.1.13** *Users shall be able to see all posts.*
+  * **1.1.2.1.14** *Users shall be able to refer to an external link in their posts or comments using hyperlinks.*
+  * **1.1.2.1.15** *Users shall get a notification after their posts or comments record an activity.*
+  * **1.1.2.1.16** *Users shall see health professionals' comments on posts as top comments.*
+  * **1.1.2.1.17** *Users shall be able to follow health professionals.*
+  * **1.1.2.1.18** *Users shall be able to unfollow health professionals.*
+  * **1.1.2.1.19** *Users shall be able to follow categories.*
+  * **1.1.2.1.20** *Users shall be able to unfollow categories.*
+  * **1.1.2.1.21** *Health professionals shall be able to change the categories of any post.*
+  * **1.1.2.1.22** *Admins shall get a notification after a post is reported.*
+  * **1.1.2.1.23** *Admins shall be able to delete any post or comment if required.*
+  * **1.1.2.1.24** *Admins shall send a message to the post owner when a post is deleted.*
   
 
 * **1.1.2.2 Profile Pages**
