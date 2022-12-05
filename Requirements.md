@@ -58,21 +58,16 @@
 
 * **1.1.1.1 Sign Up** 
   * **1.1.1.1.1** *Users shall provide their first name and last name.*
-
   * **1.1.1.1.2** *Users shall provide a username and e-mail address that are unique in the system.*
-
-  * **1.1.1.1.3** *Users shall be notified by a message "This username/e-mail address is already in use. Please enter a new username/e-mail address." if they enter a username or email address that is already in use .*
-
-  * **1.1.1.1.4** *Users shall set a password that is longer than 8 characters and contains at least one upper case letter, one lower-case letter, and one number.* 
+  * **1.1.1.1.3** *Users shall be prevented from registration if they enter a username or email address that is already in use .*
+  * **1.1.1.1.4** *Users shall set a password that is longer than 8 characters and contains at least one upper-case letter, one lower-case letter, and one number.* 
   * **1.1.1.1.5** *Users shall confirm the password by writing the same password again.* 
-  * **1.1.1.1.6** *Verification codes shall be sent to the email accounts after clicking the "Sign Up" button at the end of the registration page.*
-  * **1.1.1.1.7** *Users shall write their verification codes to the page that is shown after the Sign-Up button is clicked.*
-  * **1.1.1.1.8** *Health professionals shall be able to register as privileged user.*
-  * **1.1.1.1.9** *Health professionals shall provide all the information that users provide for registration.*
-  * **1.1.1.1.10** *Health professionals shall provide their national ID information for verification and their proficiency.*
-  * **1.1.1.1.11** *Health professionals shall write the verification code that is sent to their e-mails.*
-  * **1.1.1.1.12** *Health professionals shall be verified by a check of their national ID in the database.*
-  * **1.1.1.1.13** *Health professionals shall be privileged after their accounts validated.*
+  * **1.1.1.1.6** *Users shall verify their registration process via email verification.*
+  * **1.1.1.1.7** *Health professionals shall be able to register as privileged users.*
+  * **1.1.1.1.8** *Health professionals shall provide all the information that users provide for registration.*
+  * **1.1.1.1.9** *Health professionals shall provide some additional information regarding their educational backgrounds and professional experience.*
+  * **1.1.1.1.10** *Health professionals shall be verified by administrators.*
+  * **1.1.1.1.11** *Health professionals shall be privileged after their proficiency is verified.*
 
 
 * **1.1.1.2. Sign In**
