@@ -69,7 +69,7 @@ Post Endpoints:
 
 ![image](https://user-images.githubusercontent.com/100778825/206548241-ff4626b5-4c76-4cf8-afaa-317e0e82e844.png)
 
-## Example 5: Create a New Post
+## Example 6: Create a New Post
 ### POST /api/post/create-post
 
 ![image](https://user-images.githubusercontent.com/100778825/206550293-488a8995-6072-42c4-af0b-081777560eb2.png)
