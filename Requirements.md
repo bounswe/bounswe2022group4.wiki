@@ -132,17 +132,12 @@
   * **1.1.2.2.4** *Users shall not be able to send messages to users who blocked them.*
   * **1.1.2.2.5** *Users shall not be able to receive messages from users who blocked them.*
 
-* **1.1.2.4 Tool**
+* **1.1.2.4 Timeline**
 
-  * **1.1.2.4.1** *Users shall be able to access Tools from the homepage.*
-  * **1.1.2.4.2** *Users shall be able to pass input if required by the tool.*
-
-* **1.1.2.5 Timeline**
-
-   * **1.1.2.5.1** *Users shall be able to see followed health professionals.*
-   * **1.1.2.5.2** *Users shall be able to see followed categories.*
-   * **1.1.2.5.3** *Users shall be able to see posts from followed health professionals with filtering and sorting options.*
-   * **1.1.2.5.4** *Users shall be able to see posts from followed categories with filtering and sorting options.*
+   * **1.1.2.4.1** *Users shall be able to see followed health professionals.*
+   * **1.1.2.4.2** *Users shall be able to see followed categories.*
+   * **1.1.2.4.3** *Users shall be able to see posts from followed health professionals with filtering and sorting options.*
+   * **1.1.2.4.4** *Users shall be able to see posts from followed categories with filtering and sorting options.*
 
 </details>
 
@@ -158,10 +153,10 @@
 <details>
 <summary><strong>1.2.1. Search</strong></summary>
 
-* **1.2.1.1.** *The system shall enable users to search a health professional.*
+* **1.2.1.1.** *The system shall enable users to search for a health professional.*
 * **1.2.1.2.** *The system shall enable users to search a tag.*
-* **1.2.1.3.** *The system shall enable users to make an advanced search based on a keyword and/or a date and/or a location.*
-* **1.2.1.4.** *The system shall provide a sort option that reorders posts by their posted date.*
+* **1.2.1.3.** *The system shall enable users to make an advanced search based on a keyword and/or date and/or location.*
+* **1.2.1.4.** *The system shall provide a sorting option that reorders posts by their posted date.*
 * **1.2.1.5.** *The system shall provide a sort option that reorders posts by their number of comments.*
 * **1.2.1.6.** *The system shall provide a sort option that reorders posts by their number of upvotes.*
 * **1.2.1.7.** *The system shall provide a filtering option that filters posts according to their categories.*
@@ -192,11 +187,11 @@
 
 * **1.2.3.2.** Chatbot shall have a set of follow-up questions for every predetermined question.
 
-* **1.2.3.3.** Chatbot shall ask follow-up predetermined questions after user select a question.
+* **1.2.3.3.** Chatbot shall ask follow-up predetermined questions after users select a question.
 
 * **1.2.3.4.** Chatbot shall include predetermined questions about how users can use a specific functionality of the application.
 
-* **1.2.3.5.** Chatbot shall provide an information related to questions selected by the user.
+* **1.2.3.5.** Chatbot shall provide information related to questions selected by the user.
 
 </details>
 
@@ -207,8 +202,8 @@
 
 * **1.2.4.2.** *The system shall send a notification to a user when a new post is created with followed tags.*
 
-* **1.2.4.3.** *The system shall have notification settings about created, replied, and followed posts.*
-  * **1.2.4.3.1.** *Notification settings shall include the options 'notify when a health professional replied' and 'notify when any user replied'.*
+* **1.2.4.3.** *The system shall have notification settings about created, replied to, and followed posts.*
+  * **1.2.4.3.1.** *Notification settings shall include the options 'notify when a health professional replied' and 'notify when any user replied.'*
   * **1.2.4.3.2.** *Notification settings shall have an option to stop getting notifications from a post.*
 
 * **1.2.4.4.** *The system shall send a notification to the admin when a user reports an inappropriate post.*
@@ -218,7 +213,7 @@
 <details>
 <summary><strong>1.2.5. Forum</strong></summary>
 
-* **1.2.5.1.** *The system shall show the number of upvotes given to a post or comment.*
+* **1.2.5.1.** *The system shall show the number of upvotes and downvotes given to a post or comment.*
 
 * **1.2.5.2.** *The system shall show the number of comments made to a post or comment.*
 
@@ -228,15 +223,11 @@
 
 * **1.2.5.5.** *The system shall delete the whole discussion thread if the main post is deleted.*
 
-* **1.2.5.6.** *The system shall indicate as [deleted] if a comment is deleted.*
+* **1.2.5.6.** *The system shall highlight health professionals' comments on posts and display them as top comments.*
 
-* **1.2.5.7.** *The system shall not delete linked comments of a deleted comment.*
+* **1.2.5.7.** *The system shall provide healthcare-related categories to users.*
 
-* **1.2.5.8.** *The system shall highlight health professionals' comments on posts and display them as top comments.*
-
-* **1.2.5.9.** *The system shall provide healthcare-related categories to users.*
-
-* **1.2.5.10.** *The system shall display the top posts of the current category.*
+* **1.2.5.8.** *The system shall display the top posts of the current category.*
 
 </details>
 
