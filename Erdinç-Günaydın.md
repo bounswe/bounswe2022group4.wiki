@@ -106,5 +106,22 @@ Hi folks, I am Erdinç. This is my 4th year in Computer Engineering, probably la
 
 
 
+<details open><summary>In milestone 2</summary>
+
+|Work Title| Related Link |   Duration    | Type of Work|
+| ----------- | ----------- |---------- | ----------- |
+|Attended all customer meetings| - | 2 hour per week | Meeting |
+|Attended all team meetings| - | 1 hour per week | Meeting |
+|Mobile: Forgot Password and Reset Password Pages|[issue](https://github.com/bounswe/bounswe2022group4/issues/344),  [PR](https://github.com/bounswe/bounswe2022group4/pull/458)| 6 hour | Implementation  |
+|Mobile: Timeline Item and Post Detail Page Revision|[issue](https://github.com/bounswe/bounswe2022group4/issues/420), [PR](https://github.com/bounswe/bounswe2022group4/pull/447)| 3 hour | Implementation |
+|Mobile: Edit Profile Page and Profile Page Implementation|[issue](https://github.com/bounswe/bounswe2022group4/issues/478), [PR](https://github.com/bounswe/bounswe2022group4/pull/447)| 8 hour | Implementation |
+|General: Issue Templete Need|[issue](https://github.com/bounswe/bounswe2022group4/issues/482)| 15 min | Managing |
+|Milestone-2 Report: Individual Report|[issue](https://github.com/bounswe/bounswe2022group4/issues/490), [PR](https://github.com/bounswe/bounswe2022group4/pull/491)| 2 hour | Documentation |
+|Management: Executive Summary for Milestone 2 Review|[issue](https://github.com/bounswe/bounswe2022group4/issues/489), [PR](https://github.com/bounswe/bounswe2022group4/pull/492)| 2 hour | Documentation |
+|Mobile: Login Page Instrumental Tests|[test](https://github.com/bounswe/bounswe2022group4/issues/476), [PR](https://github.com/bounswe/bounswe2022group4/pull/477)|
+|Mobile: Double Password Validator Tests|[test](https://github.com/bounswe/bounswe2022group4/issues/475), [PR](https://github.com/bounswe/bounswe2022group4/pull/477)|
+
+</details>
+
 
 
