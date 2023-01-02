@@ -3,6 +3,16 @@
 ### CMPE451
 <details>
 <summary>
+Manuals
+</summary>
+
+* [User Manual](https://github.com/bounswe/bounswe2022group4/wiki/USER-MANUAL)
+
+</details>
+
+
+<details>
+<summary>
  🌐 General Meeting Notes
 </summary>
 
