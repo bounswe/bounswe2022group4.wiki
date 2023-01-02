@@ -60,16 +60,15 @@ Please follow these steps before contributing to the project.
   * [Umut Deniz Şener](https://github.com/bounswe/bounswe2022group4/wiki/Umut-Deniz-%C5%9Eener)
   * [Miraç Batuhan Malazgirt](https://github.com/bounswe/bounswe2022group4/wiki/Mira%C3%A7-Batuhan-Malazgirt)
   * [Yusuf Bayındır(*Old Communicator*)](https://github.com/bounswe/bounswe2022group4/wiki/Yusuf-Bay%C4%B1nd%C4%B1r)
-  * [Emre Yılmaz](https://github.com/bounswe/bounswe2022group4/wiki/Emre-Y%C4%B1lmaz)
   * [Oğuzhan Tok](https://github.com/bounswe/bounswe2022group4/wiki/O%C4%9Fuzhan-Tok)
-  * [Sanberk Serbest](https://github.com/bounswe/bounswe2022group4/wiki/Sanberk-Serbest)
   * [Erdinç Günaydın(*Communicator*)](https://github.com/bounswe/bounswe2022group4/wiki/Erdinç-Günaydın)
   * [Elif Tokluoğlu](https://github.com/bounswe/bounswe2022group4/wiki/Elif-Tokluo%C4%9Flu)
   * [Fatih Akgöz](https://github.com/bounswe/bounswe2022group4/wiki/Fatih-Akg%C3%B6z)
-  * [Hatice Kübra Aksu](https://github.com/bounswe/bounswe2022group4/wiki/Kübra-Aksu)
   * [Yiğit Can Özkaya](https://github.com/bounswe/bounswe2022group4/wiki/Yigit-Can-Ozkaya)
   * [Halil Salih Orhan](https://github.com/bounswe/bounswe2022group4/wiki/Halil-Salih-Orhan)
   * [Orkan Akısu](https://github.com/bounswe/bounswe2022group4/wiki/Orkan-Akisu)
+  * [Sanberk Serbest(Old Member)](https://github.com/bounswe/bounswe2022group4/wiki/Sanberk-Serbest)
+  * [Emre Yılmaz(Old Member)](https://github.com/bounswe/bounswe2022group4/wiki/Emre-Y%C4%B1lmaz)
 
 </details>
 
