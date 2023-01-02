@@ -116,7 +116,6 @@
 ## :toolbox: Contributor Manuals
 
 * [📢 Communication Plan](https://github.com/bounswe/bounswe2022group4/wiki/Communication-Plan)
-* [🚩 Issue Management]()
 * [:herb:  Branch Management](https://github.com/bounswe/bounswe2022group4/wiki/Branch-Management)
 * [🕠 Pre-meeting Resources](https://github.com/bounswe/bounswe2022group4/wiki/Pre_meeting-Resources)
 * **🖼️ Templates**
