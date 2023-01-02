@@ -160,7 +160,6 @@
 
 ## 🛒 Customer Meetings
 ### CMPE451
-* Null
 
 ### CMPE352
 <details>
