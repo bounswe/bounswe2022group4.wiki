@@ -14,6 +14,3 @@ Pursuing B.Sc. in Computer Engineering & Physics at Boğaziçi University.
 
 * **Github:** [ bayndrysf ]( *link* )
 
-
-## Effort Tracking
-
