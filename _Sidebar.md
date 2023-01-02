@@ -95,10 +95,6 @@
 * [😻 Github Repository Examples](https://github.com/bounswe/bounswe2022group4/wiki/Github-Repository-Examples)
 * [🚾 W3C Web Annotation Data Model](https://github.com/bounswe/bounswe2022group4/wiki/W3C-Web-Annotation-Data-Model)
 
-## :pill: Practice Application
-
-* [✅ Requirements](https://github.com/bounswe/bounswe2022group4/wiki/--Requirements)
-* [🎨 Design](https://github.com/bounswe/bounswe2022group4/wiki/--Design)
 
 
 ## :woman_office_worker::man_office_worker: Team Members
