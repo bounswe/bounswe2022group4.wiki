@@ -35,6 +35,8 @@
 </summary>
 
 *  [Milestone 1 Scenarios](https://github.com/bounswe/bounswe2022group4/wiki/451-Milestone-1-Scenarios)
+
+*  [Milestone 3 scenarios](https://github.com/bounswe/bounswe2022group4/wiki/Milestone-III-Scenarios)
 </details>
 
 <details>
