@@ -69,6 +69,36 @@ After accessing the other users profile page by clicking their profile photos un
 
 And last, for logout, user can click the sign-out button on right of the nav-bar. After pressing it, the user will be logged out and be redirected to sign-in page. 
 
+### System Manual
+
+### Minimum Hardware Requirements:
+- Processor: Pentium 4 (or equivalent)
+- 2 GB RAM
+- Hard disk space: 10 GB
+- A connection to the Internet
+
+### Sofware Requirements: Docker, Docker compose
+### OS: Windows, Linux, MacOS
+### Browser: Google Chrome, Chromium, Mozilla Firefox
+
+
+### Run the application
+Download the project on your local machine
+To run backend container please run the following commands:
+
+cd backend/heka/
+docker compose up
+
+
+
+To run front container please run the following commands:
+
+cd heka-front
+docker compose up
+
+
+There are some global environment variables we can not provide on Github. We will contact with the TA and send them.
+
 
 
 
